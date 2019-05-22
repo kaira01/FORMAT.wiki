@@ -1,5 +1,4 @@
-#  USER'S REGISTRATION 
-
+#  User's Registration
 
 ***
 

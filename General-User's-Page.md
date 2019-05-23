@@ -31,8 +31,18 @@ In this page, new users are requested to register a valid email address and pass
 ## Create Account 
 
 <span id="account">
-![inputmail](https://i.gyazo.com/f7b4dd723bccfa545b4708b19c626ae9.png)
-</span>>
+
+<img src="https://i.gyazo.com/2d2425485d04a606030dc14511288d91.png" alt="firstaccount" /> 
+
+</span>
+
+## User Information
+
+//contents here
+
+## Free Trial Registration
+
+
 
 </body>
 </html>

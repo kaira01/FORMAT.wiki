@@ -13,6 +13,8 @@ In this page, new users are requested to register a valid email address and pass
 ![account](https://i.gyazo.com/eb578af9871a744cb2319987975e2efb.png)
 
 
+
+
 </a>
 
 <a name="register-user-information">

@@ -16,4 +16,4 @@ Acronyms and Abbreviations
 </details>
 
 
-[create an anchor](https://github.com/kaira01/format-2/wiki/General-User's-Page)
+[create an anchor](https://english.fdc-inc.com/register)

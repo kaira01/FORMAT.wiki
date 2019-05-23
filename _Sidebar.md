@@ -9,7 +9,7 @@
 ***
 
 <details open>
-<summary><b>Registration</b></summary>
+<summary><b>Student's Registration</b></summary>
 <br>
 <summary>
 
@@ -55,6 +55,23 @@
 <summary>
 
 [Japanese Users](#login-jap-users)
+
+</summary>
+
+</details>
+
+
+***
+
+<details open>
+
+<summary>Student's Register</summary>
+
+<br>
+
+<summary>
+
+[Registration Page](#register)
 
 </summary>
 

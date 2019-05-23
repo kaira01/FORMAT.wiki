@@ -1,11 +1,3 @@
-
-**Overview**
-
-**Purpose**
-
-**Acronyms and Abbreviations**
-
-
 ***
 
 <details open>

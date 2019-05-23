@@ -22,11 +22,15 @@ The purpose of attending a NativeCamp class is to learn more about the English l
 In this page, new users are requested to register a valid email address and password to have a `NativeCamp`account and to enjoy its privileges. The development of this page is set for 2 days which includes all the available features that the users can try.  
 
 
-
+#register-create-account
 
 ## Create Account 
 
 ![account](https://i.gyazo.com/2d2425485d04a606030dc14511288d91.png)
+
+
+
+
 
 ## User Information
 

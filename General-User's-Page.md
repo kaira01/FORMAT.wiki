@@ -1,20 +1,3 @@
-
-## Overview
-**_NativeCamp_** is one of Japan's leading international school that allows Foreign and Japanese individuals, students, employees and basically a lot of people to learn the English language at their own convenience. The best thing about this Online English School is that it's accessible anytime and anywhere. Users can also access their page via mobile, web and other digital platforms.
-
-<br>
-
-## Purpose 
-The purpose of attending a NativeCamp class is to learn more about the English language. Whether a student is a novice or a veteran in the four language skills (_namely speaking, reading, writing and listening_), booking a lesson helps him/her develop proficiency and be, one day, have the confidence to use English on day-to-day conversations, especially when abroad. 
-
-<br>
-
-###  Acronyms and Abbreviations 
-
-//leave this blank for now. 
-
-<br>
-
 ***
 
 # 1. Registration 

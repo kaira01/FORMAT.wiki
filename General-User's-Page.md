@@ -7,12 +7,13 @@
 ## Purpose (目的)
 The purpose of attending a NativeCamp class is to learn more about the English language. Whether a student is a novice or a veteran in the four language skills (_namely speaking, reading, writing and listening_), booking a lesson helps him/her develop proficiency and be, one day, have the confidence to use English on day-to-day conversations, especially when abroad. 
 
+<br>
 
 ###  Acronyms and Abbreviations (頭字語および略語)
 
 //leave this blank for now. 
 
-
+<br>
 
 ***
 

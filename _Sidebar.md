@@ -29,7 +29,7 @@
 
 <summary>
 
-[Free Trial Registration](#register-trial-register)
+[Free Trial Registration](#free-trial-registration)
 
 </summary>
 

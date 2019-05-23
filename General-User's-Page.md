@@ -27,7 +27,7 @@ In this page, new users are requested to register a valid email address and pass
 
 ## Create an Account 
 
-![account](https://i.gyazo.com/2d2425485d04a606030dc14511288d91.png)
+![account](https://i.gyazo.com/eb578af9871a744cb2319987975e2efb.png)
 
 </a>
 

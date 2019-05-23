@@ -45,8 +45,8 @@
 <summary>
 
 [Foreign Users](#login-foreign-users)
- <li> Korean Users</li>
-<li> Thailand Users</li>
+ <li> Korean Users </li>
+<li> Thailand Users </li>
 
 </summary>
 
@@ -65,13 +65,13 @@
 
 <details open>
 
-<summary>Student's Register</summary>
+<summary>Student's Re-registration</summary>
 
 <br>
 
 <summary>
 
-[Registration Page](#register)
+[Re-registration Page](#re-register)
 
 </summary>
 

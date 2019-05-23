@@ -4,7 +4,6 @@ Purpose
 
 Acronyms and Abbreviations
 
-
 <details open>
 <summary>Register</summary>
 <br>

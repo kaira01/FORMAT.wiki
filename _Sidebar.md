@@ -9,7 +9,7 @@
 ***
 
 <details open>
-<summary><b>Register</b></summary>
+<summary><b>Registration</b></summary>
 <br>
 <summary>
 

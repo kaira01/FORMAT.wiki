@@ -40,7 +40,7 @@
 
 
 <details open>
-<summary><b>Login</b></summary>
+<summary><b>Student's Login</b></summary>
 <br>
 <summary>
 

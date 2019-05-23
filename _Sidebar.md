@@ -1,13 +1,13 @@
-Overview
+**Overview**
 
-Purpose
+**Purpose**
 
-Acronyms and Abbreviations
+**Acronyms and Abbreviations**
 
 <details open>
-<summary>Register</summary>
+<summary><b>Register</b></summary>
 <br>
-<summary><a href="#account">Create Account</summary></a>
+<summary>Create Account</summary>
 <br>
 <summary>User Information</summary>
 <br>
@@ -15,7 +15,6 @@ Acronyms and Abbreviations
 <br>
 </details>
 
+
 ### <a id="account"></a>Create Account
-
-
 [create an anchor](https://english.fdc-inc.com/register)

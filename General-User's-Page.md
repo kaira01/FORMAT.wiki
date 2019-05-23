@@ -38,7 +38,7 @@ In this page, new users are requested to register a valid email address and pass
 
 </a>
 
-<a name="register-trial-registration">
+<a name="free-trial-registration">
 
 ## Free Trial Registration
 

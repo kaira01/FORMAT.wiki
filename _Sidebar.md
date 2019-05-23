@@ -8,7 +8,7 @@ Acronyms and Abbreviations
 <details open>
 <summary>Register</summary>
 <br>
-<summary>Create Account</summary>
+<summary><a href="#account">Create Account</summary></a>
 <br>
 <summary>User Information</summary>
 <br>

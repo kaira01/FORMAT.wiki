@@ -28,5 +28,3 @@ In this page, new users are requested to register a valid email address and pass
 
 </a>
 
-
-

@@ -1,9 +1,3 @@
-<!DOCTYPE html>
-<html>
-<head>
-</head>
-<body>
-
 
 
 # 1. Overview 
@@ -42,8 +36,4 @@ In this page, new users are requested to register a valid email address and pass
 
 ## Free Trial Registration
 
-
-
-</body>
-</html>
 

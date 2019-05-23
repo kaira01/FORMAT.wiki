@@ -1,11 +1,10 @@
 <details open>
-<summary>Register</summary>
+<summary>Overview</summary>
 <br>
-<summary>Create Account</summary>
+<summary>Purpose</summary>
 <br>
-<summary>User information</summary>
+<summary>Acronyms and Abbreviations</summary>
 <br>
-<summary>Free trial registration</summary>
 </details>
 
 [create an anchor](https://github.com/kaira01/format-2/wiki/General-User's-Page)

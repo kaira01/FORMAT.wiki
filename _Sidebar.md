@@ -11,7 +11,8 @@
 <details open>
 <summary><b>Register</b></summary>
 <br>
-<summary><a href="account">Create Account</a></summary>
+<summary>[Create an Account](#register-create-account)
+</summary>
 <br>
 <summary>User Information</summary>
 <br>
@@ -19,8 +20,10 @@
 <br>
 </details>
 
-[create an anchor](#register-create-account)
 
-
+# Table of Contents
+1. [Create an Account](#register-create-account)
+2. [User Information](#register-User-information)
+3. [Free Trial Registration](#register-trial-register)
 
 

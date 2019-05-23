@@ -12,6 +12,8 @@ In this page, new users are requested to register a valid email address and pass
 
 ![account](https://i.gyazo.com/eb578af9871a744cb2319987975e2efb.png)
 
+C:/documentation/format-2.wiki/terms%20and%20conditions.html
+
 </a>
 
 <a name="register-user-information">

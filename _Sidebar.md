@@ -31,7 +31,7 @@
 ***
 
 
-<details open>
+<details>
 <summary><b>Student's Login</b></summary>
 <br>
 <summary>
@@ -55,7 +55,7 @@
 
 ***
 
-<details open>
+<details>
 
 <summary>Student's Re-registration</summary>
 

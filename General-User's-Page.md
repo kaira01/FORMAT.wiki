@@ -37,6 +37,10 @@ Every field is required of the correct format to prevent having any of these dis
 |password is > 16 |Password must be in 8 ～16 characters." ("パスワード確認は8文字以上16文字以下で入力してください。) |
 
 
+//URL'S
+//DATABASE
+//CRONJOB
+
 
 </a>
 

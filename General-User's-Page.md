@@ -49,7 +49,9 @@ Every field is required of the correct format to prevent having any of these err
 
 ## User Information 
 
-//contents here
+After completing the first stage, users are required to input their nickname, birthdate and gender. 
+
+![User Information](https://i.gyazo.com/2c8682e11d1e8474ffcb1ad16a7dcd00.png)
 
 </a>
 

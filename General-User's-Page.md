@@ -19,7 +19,7 @@ The first step in having a NativeCamp`account is to fill up the necessary detail
 <br>
 
 
-Every field is required of the correct format to prevent having any of these display messages: 
+Every field is required of the correct format to prevent having any of these error display messages: 
 
 | Email Address Conditions  |   Display Messages |
 |---	             |---	|
@@ -37,7 +37,8 @@ Every field is required of the correct format to prevent having any of these dis
 |password is > 16 |Password must be in 8 ～16 characters." ("パスワード確認は8文字以上16文字以下で入力してください。) |
 
 
-//URL'S
+[Terms of Use](https://english.fdc-inc.com/tos)
+
 //DATABASE
 //CRONJOB
 

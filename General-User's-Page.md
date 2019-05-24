@@ -37,7 +37,7 @@ Every field is required of the correct format to prevent having any of these err
 |password is > 16 |Password must be in 8 ～16 characters." ("パスワード確認は8文字以上16文字以下で入力してください。) |
 
 
-[Terms of Use]()
+[Terms of Use](https://drive.google.com/open?id=1-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU)
 
 //DATABASE
 //CRONJOB

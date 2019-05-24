@@ -4,9 +4,12 @@
 
 In this page, new users are required to register a valid email address and password to have a **NativeCamp** account and to enjoy its privileges. 
 
-<br>
+***
+
+***
 
 <a name="create-an-account">
+
 
 ## Create an Account 
 
@@ -45,6 +48,10 @@ Every field is required of the correct format to prevent having any of these err
 
 </a>
 
+
+***
+
+
 <a name="user-information">
 
 ## User Information 
@@ -56,6 +63,10 @@ After completing the first stage, users are required to input their nickname, bi
 </a>
 
 <a name="free-trial-registration">
+
+
+***
+
 
 ## Free Trial Registration
 

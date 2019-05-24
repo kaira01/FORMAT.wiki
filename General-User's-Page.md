@@ -13,8 +13,9 @@ In this page, new users are required to register a valid email address and passw
 
 ## Create an Account 
 
-The first step in having a NativeCamp`account is to fill up the necessary details on the form. 
-controller_name: /register
+The first step in having a NativeCamp`account is to fill up the necessary details on the form.
+ 
+controller_name: register
 
 <br>
 

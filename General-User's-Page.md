@@ -2,13 +2,22 @@
 
 # 1. Registration 
 
-In this page, new users are requested to register a valid email address and password to have a `NativeCamp`account and to enjoy its privileges. The development of this page is set for 2 days which includes all the available features that the users can try.  
+In this page, new users are required to register a valid email address and password to have a **NativeCamp** account and to enjoy its privileges. 
 
 <br>
 
 <a name="register-create-account">
 
 ## Create an Account 
+
+The first step in having a NativeCamp`account is to fill up the necessary details on the form. Every field is required and must follow the following conditions: 
+
+<br>
+
+
+ 
+
+
 
 ![account](https://i.gyazo.com/eb578af9871a744cb2319987975e2efb.png)
 

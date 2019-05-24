@@ -6,7 +6,7 @@ In this page, new users are required to register a valid email address and passw
 
 <br>
 
-<a name="register-create-account">
+<a name="create-an-account">
 
 ## Create an Account 
 
@@ -45,7 +45,7 @@ Every field is required of the correct format to prevent having any of these err
 
 </a>
 
-<a name="register-user-information">
+<a name="user-information">
 
 ## User Information 
 

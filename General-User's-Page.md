@@ -10,17 +10,31 @@ In this page, new users are required to register a valid email address and passw
 
 ## Create an Account 
 
-The first step in having a NativeCamp`account is to fill up the necessary details on the form. Every field is required and must follow the following conditions: 
+The first step in having a NativeCamp`account is to fill up the necessary details on the form. 
+
+<br>
+
+![account](https://i.gyazo.com/eb578af9871a744cb2319987975e2efb.png)
 
 <br>
 
 
- 
+Every field is required of the correct format to prevent having any of these display messages: 
+
+| Email Address Conditions  |   Display Messages |
+|---	|---	|
+|empty email address | Incorrect email address format or invalid character is entered. (Full-width characters cannot be entered)" ("メールアドレスの形式が正しくないか、使用できない文字が含まれています(全角文字などは設定できません)|
+|invalid format | Incorrect email address format or invalid character is entered. (Full-width characters cannot be entered)" ("メールアドレスの形式が正しくないか、使用できない文字が含まれています(全角文字などは設定できません))|
+|existing account | The specified email address is already in use." ("指定されたメールアドレスは既に使用されています。) |
+
+<br>
 
 
-
-![account](https://i.gyazo.com/eb578af9871a744cb2319987975e2efb.png)
-
+| Password Conditions  |   Display Messages |
+|---	|---	|
+|empty password | "Please enter your password." ("パスワードを入力してください。)|
+|password is < 8 |Please enter a password between 8 and 16 characters." ( "パスワードは8文字以上16文字以下で入力してください)|
+|password is > 16 |Password must be in 8 ～16 characters." ("パスワード確認は8文字以上16文字以下で入力してください。) |
 
 
 
@@ -38,5 +52,6 @@ The first step in having a NativeCamp`account is to fill up the necessary detail
 
 ## Free Trial Registration
 
-</a>
 
+
+</a>

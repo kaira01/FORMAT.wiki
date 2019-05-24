@@ -64,7 +64,6 @@ After completing the first stage, users are required to input their nickname, bi
 
 <a name="free-trial-registration">
 
-
 ***
 
 

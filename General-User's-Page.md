@@ -14,6 +14,7 @@ In this page, new users are required to register a valid email address and passw
 ## Create an Account 
 
 The first step in having a NativeCamp`account is to fill up the necessary details on the form. 
+controller_name: /register
 
 <br>
 
@@ -41,6 +42,10 @@ Every field is required of the correct format to prevent having any of these err
 
 
 [Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D)
+
+[Personal Information Handling]
+
+
 
 //DATABASE
 //CRONJOB

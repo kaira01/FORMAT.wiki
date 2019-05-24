@@ -22,7 +22,7 @@ The first step in having a NativeCamp`account is to fill up the necessary detail
 Every field is required of the correct format to prevent having any of these display messages: 
 
 | Email Address Conditions  |   Display Messages |
-|---	|---	|
+|---	             |---	|
 |empty email address | Incorrect email address format or invalid character is entered. (Full-width characters cannot be entered)" ("メールアドレスの形式が正しくないか、使用できない文字が含まれています(全角文字などは設定できません)|
 |invalid format | Incorrect email address format or invalid character is entered. (Full-width characters cannot be entered)" ("メールアドレスの形式が正しくないか、使用できない文字が含まれています(全角文字などは設定できません))|
 |existing account | The specified email address is already in use." ("指定されたメールアドレスは既に使用されています。) |

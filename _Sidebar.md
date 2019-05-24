@@ -5,7 +5,7 @@
 <br>
 <summary>
 
-[Create an Account](#register-create-account)
+[Create an Account](#create-an-account)
 
 </summary>
 
@@ -13,7 +13,7 @@
 
 <summary>
 
-[User Information](#register-user-information)
+[User Information](#user-information)
 
 </summary>
 
@@ -46,7 +46,7 @@
 
 <summary>
 
-[Japanese Users](#login-jap-users)
+[Japanese Users](#login-japanese-users)
 
 </summary>
 
@@ -63,7 +63,7 @@
 
 <summary>
 
-[Re-registration Page](#re-register)
+[Re-registration Page](#re-registration)
 
 </summary>
 

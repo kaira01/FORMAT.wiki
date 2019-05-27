@@ -5,7 +5,7 @@
 <br>
 <summary>
 
-[Create an Account](#create-an-account)
+[a. Create an Account](#create-an-account)
 
 </summary>
 
@@ -13,7 +13,7 @@
 
 <summary>
 
-[User Information](#user-information)
+[b. User Information](#user-information)
 
 </summary>
 
@@ -21,7 +21,7 @@
 
 <summary>
 
-[Free Trial Registration](#free-trial-registration)
+[c. Free Trial Registration](#free-trial-registration)
 
 </summary>
 
@@ -36,9 +36,9 @@
 <br>
 <summary>
 
-[Foreign Users](#login-foreign-users)
- <li> Korean Users </li>
-<li> Thailand Users </li>
+[a. Foreign Users](#login-foreign-users)
+ <li> i. Korean Users </li>
+<li> ii. Thailand Users </li>
 
 </summary>
 
@@ -46,7 +46,7 @@
 
 <summary>
 
-[Japanese Users](#login-japanese-users)
+[b. Japanese Users](#login-japanese-users)
 
 </summary>
 
@@ -63,7 +63,7 @@
 
 <summary>
 
-[Re-registration Page](#re-registration)
+[a. Re-registration Page](#re-registration)
 
 </summary>
 

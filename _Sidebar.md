@@ -47,6 +47,13 @@
 <summary>
 
 [b. Japanese Users](#login-japanese-users)
+<li> i. Premium Paid and Free Users </li>
+<li> ii. Temporary Users </li>
+<li> iii. Withdrawn Users </li>
+<li> iv. Free Users </li>
+<li> v. Corporate Users </li>
+<li> vi. Family Users </li>
+
 
 </summary>
 

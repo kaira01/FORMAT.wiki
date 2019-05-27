@@ -22,9 +22,10 @@ The first step in having a NativeCamp`account is to fill up the necessary detail
 
 <br>
 
-[Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) - describes the Terms of Use of NativeCamp program. It guides users on everything they need to know from legal concerns to lessons, usage policies, campaign and more. 
+[Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
 
-[Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) - refers to the privacy policy of the company. Its scope involves the use, collection, disclosure, security and correction of personal information. Details about SSH technology and cookies are also presented. 
+
+[Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
 
 <br>
 
@@ -70,9 +71,9 @@ After completing the first stage, the second step requires the users to input th
 
 <br>
 
-[Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) - describes the Terms of Use of NativeCamp program. It guides users on everything they need to know from legal concerns to lessons, usage policies, campaign and more. 
+[Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
 
-[Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) - refers to the privacy policy of the company. Its scope involves the use, collection, disclosure, security and correction of personal information. Details about SSH technology and cookies are also presented. 
+[Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
 
 <br>
 
@@ -109,9 +110,9 @@ This page shows a message that gives 7-day free trial for first time users. When
 
 <br>
 
-[Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) - describes the Terms of Use of NativeCamp program. It guides users on everything they need to know from legal concerns to lessons, usage policies, campaign and more. 
+[Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
 
-[Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) - refers to the privacy policy of the company. Its scope involves the use, collection, disclosure, security and correction of personal information. Details about SSH technology and cookies are also presented. 
+[Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
 
 <br>
 
@@ -141,7 +142,7 @@ For Korean
 
 <br>
 
-![Korean Page](https://i.gyazo.com/7a4d4a95028bae5203f349c327a0c23e.png)
+![Korean Page](https://i.gyazo.com/9f423576d726f9baa161afa9b91cc047.png)
 
 > **Controller Name:** login/for_foreigners
 
@@ -151,7 +152,7 @@ For Thailand
 
 <br>
 
-![Thailand Users](https://i.gyazo.com/6d98b58dd07d014d549f03b4223fc2d7.png)
+![Thailand Users](https://i.gyazo.com/2127ec07c4ef35f880545111ff5fdf12.png)
 
 > **Controller Name:** login/for_foreigners
 
@@ -168,24 +169,39 @@ There are six (6) types of Japanese Users, each lands on their respective pages:
 <br>
 
 i. Premium Paid and Free Users
-![Premium Paid and Free Users](https://i.gyazo.com/20056fee99c5061b64d0213487d4e385.png)
+
+![Premium Paid and Free Users](https://i.gyazo.com/c73b761e0389d5d4bddcb30fb583d1c3.png)
 
 > **Controller Name:** mypage
 
+<br>
+
 ii. Temporary Users
-![Temporary Users](https://i.gyazo.com/942b63f3155f2364cf3287ce45322349.png)
+
+<br>
+
+![Temporary Users](https://i.gyazo.com/91eb9eeb0e6143e361ec90f90dbbdabe.png)
+
+> **Controller Name:** user/login
+
+<br>
+
 
 iii. Withdrawn Users
-![Withdrawn Users](https://i.gyazo.com/914107fc42f434d63818e211e4f3f343.png)
+
+![Withdrawn Users](https://i.gyazo.com/5243758827dfa3d9dfaa13a378725ee9.png)
 
 iv. Free Users
-![Free Users](https://i.gyazo.com/bc7ef0269b27ed4b81fdb74ee288fb32.png)
+
+![Free Users](https://i.gyazo.com/631de19ac953686d8a66747bfc0244a7.png)
 
 v. Corporate Users
-![Corporate Users](https://i.gyazo.com/96fc4a274911c6aab1e855352f9949c0.png)
+
+![Corporate Users](https://i.gyazo.com/aa7f8608266b8cef7528e69b85e96765.png)
 
 vi. Family Users
-![Family Users](https://i.gyazo.com/ef97cf5fbe28fbfb5200a9dab799f242.png)
+
+![Family Users](https://i.gyazo.com/152b8e36f2726510b314b26d65ac9fd3.png)
 
 
 </a>
@@ -193,9 +209,13 @@ vi. Family Users
 ***
 ***
 
+
 # 3. Re-registration 
 
 <br>
+
+<a name="re-registration">
+a. Re-registration/Re-enrollment Page
 
 The reregistration or re-enrollment page allows previous NativeCamp members to once again enroll and use their account given they've entered their previously used mail address and password. _(Note: Both the mail address and password must be previously enrolled in NC and not a new one.)_
 
@@ -209,5 +229,30 @@ The reregistration or re-enrollment page allows previous NativeCamp members to o
 
 > **CronJob:**
 
+</a>
 
 
+1. questionnaires
+
+--after successful registration 
+
+1. pop-ups
+2. request for sms authentication 
+
+--mypage
+1. page where students can search for available teachers 
+
+ First display			
+	Recommand Teacher		
+
+Announcement 			
+	Normal Announcement 
+	Important Announcement 
+Popups			
+	  		
+			
+Search			
+			
+Teachers			
+	Status 		
+	 -using socket  relative teacher		

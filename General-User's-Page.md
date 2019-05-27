@@ -4,10 +4,6 @@
 
 In this page, new users are required to register a valid email address and password to have a **NativeCamp** account and to enjoy its privileges. 
 
-***
-
-***
-
 <a name="create-an-account">
 
 ## a. Create an Account 
@@ -19,6 +15,10 @@ The first step in having a NativeCamp`account is to fill up the necessary detail
 ![account](https://i.gyazo.com/eb578af9871a744cb2319987975e2efb.png)
 
 > **Controller Name:** register 
+
+> **Table Name:**
+
+> **CronJob:**
 
 <br>
 
@@ -64,6 +64,10 @@ After completing the first stage, the second step requires the users to input th
 
 > **Controller Name:** register/profile_input
 
+> **Table Name:**
+
+> **CronJob:**
+
 <br>
 
 [Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) - describes the Terms of Use of NativeCamp program. It guides users on everything they need to know from legal concerns to lessons, usage policies, campaign and more. 
@@ -99,6 +103,10 @@ This page shows a message that gives 7-day free trial for first time users. When
 
 > **Controller Name:** register/credit_form
 
+> **Table Name:**
+
+> **CronJob:**
+
 <br>
 
 [Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) - describes the Terms of Use of NativeCamp program. It guides users on everything they need to know from legal concerns to lessons, usage policies, campaign and more. 
@@ -115,6 +123,7 @@ In order to continue the use of NativeCamp and to enjoy its privileges, users ha
 
 </a>
 
+
 ***
 
 ***
@@ -122,6 +131,9 @@ In order to continue the use of NativeCamp and to enjoy its privileges, users ha
 # 2. Login
 
 In this page, enrolled users can now access the page with **/mypage** as the default page. Since there are different types of users (JPY, Korean and Thailand), the language of the pages might differ. 
+
+
+<a name="login-foreign-users">
 
 ## Foreign Users
 
@@ -143,12 +155,59 @@ For Thailand
 
 > **Controller Name:** login/for_foreigners
 
+</a>
 
 <br>
 
+<a name="login-japanese-users">
+
 ## Japan Users
 
+There are six (6) types of Japanese Users, each lands on their respective pages: 
+
+<br>
+
+i. Premium Paid and Free Users
+![Premium Paid and Free Users](https://i.gyazo.com/20056fee99c5061b64d0213487d4e385.png)
+
+> **Controller Name:** mypage
+
+ii. Temporary Users
+![Temporary Users](https://i.gyazo.com/942b63f3155f2364cf3287ce45322349.png)
+
+iii. Withdrawn Users
+![Withdrawn Users](https://i.gyazo.com/914107fc42f434d63818e211e4f3f343.png)
+
+iv. Free Users
+![Free Users](https://i.gyazo.com/bc7ef0269b27ed4b81fdb74ee288fb32.png)
+
+v. Corporate Users
+![Corporate Users](https://i.gyazo.com/96fc4a274911c6aab1e855352f9949c0.png)
+
+vi. Family Users
+![Family Users](https://i.gyazo.com/ef97cf5fbe28fbfb5200a9dab799f242.png)
+
+
+</a>
 
 ***
-
 ***
+
+# 3. Re-registration 
+
+<br>
+
+The reregistration or re-enrollment page allows previous NativeCamp members to once again enroll and use their account given they've entered their previously used mail address and password. _(Note: Both the mail address and password must be previously enrolled in NC and not a new one.)_
+
+![Re-registration page](https://i.gyazo.com/04310559860db9305be6fa8a043f59ee.png)
+
+<br>
+
+> **Controller Name:** reregister
+
+> **Table Name:**
+
+> **CronJob:**
+
+
+

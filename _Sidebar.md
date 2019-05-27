@@ -1,7 +1,7 @@
 ***
 
 <details open>
-<summary><b>Student's Registration</b></summary>
+<summary><b>1. Student's Registration</b></summary>
 <br>
 <summary>
 
@@ -32,7 +32,7 @@
 
 
 <details>
-<summary><b>Student's Login</b></summary>
+<summary><b>2. Student's Login</b></summary>
 <br>
 <summary>
 
@@ -57,7 +57,7 @@
 
 <details>
 
-<summary>Student's Re-registration</summary>
+<summary><b>3.Student's Re-registration</b></summary>
 
 <br>
 

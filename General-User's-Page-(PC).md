@@ -4,21 +4,22 @@
 
 In this page, new users are required to register a valid email address and password to have a **NativeCamp** account and to enjoy its privileges. 
 
+
 <a name="create-an-account">
 
 ## a. Create an Account 
 
-The first step in having a NativeCamp`account is to fill up the necessary details on the form.
+The first step in having a NativeCamp account is to fill up the necessary details on the form.
  
 <br>
 
 ![account](https://i.gyazo.com/eb578af9871a744cb2319987975e2efb.png)
 
-> **Controller Name:** register 
+> **Controller Name:** `register` 
 
-> **Table Name:** none
+> **Table Name:** `none`
 
-> **CronJob:** none
+> **CronJob:** `none`
 
 <br>
 
@@ -58,11 +59,11 @@ After completing the first stage, the second step requires the users to input th
 
 <br>
 
-> **Controller Name:** register/profile_input
+> **Controller Name:** `register/profile_input`
 
-> **Table Name:** none
+> **Table Name:** `none`
 
-> **CronJob:** none
+> **CronJob:** `none`
 
 <br>
 
@@ -96,11 +97,11 @@ This page shows a message that gives 7-day free trial for first time users. When
 
 ![free trial registration](https://i.gyazo.com/7514b75c64390f6db326fbdb3605908c.png)
 
-> **Controller Name:** register/credit_form
+> **Controller Name:** `register/credit_form`
 
-> **Table Name:** none
+> **Table Name:** `none`
 
-> **CronJob:** none 
+> **CronJob:** `none`
 
 <br>
 
@@ -146,11 +147,11 @@ This is the main login page which will ask a user for a valid mail address and p
 
 <br>
 
-> **Controller Name:** login 
+> **Controller Name:** `login` 
 
-> **Table Name:** none
+> **Table Name:** `none`
 
-> **Cronjob:** none 
+> **Cronjob:** `none` 
 <br>
 
 _<li>The following displays the important conditions which will allow the users to gain access on their account.</li>_ 
@@ -195,7 +196,7 @@ In this page, enrolled users can now access the page with **/mypage** as the def
 
 ![Korean Page](https://i.gyazo.com/9f423576d726f9baa161afa9b91cc047.png)
 
-> **Controller Name:** login/for_foreigners
+> **Controller Name:** `login/for_foreigners`
 
 <br>
 
@@ -205,7 +206,7 @@ In this page, enrolled users can now access the page with **/mypage** as the def
 
 ![Thailand Users](https://i.gyazo.com/2127ec07c4ef35f880545111ff5fdf12.png)
 
-> **Controller Name:** login/for_foreigners
+> **Controller Name:** `login/for_foreigners`
 
 
 </a>
@@ -224,7 +225,7 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 ![Premium Paid and Free Users](https://i.gyazo.com/ba7bfed2c2e03e3d8a5b062a351f1b3f.png)
 
-> **Controller Name:** mypage
+> **Controller Name:** `mypage`
 
 <br>
 
@@ -234,7 +235,7 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 ![Temporary Users](https://i.gyazo.com/520062d9d139d1d7b4ef7177f8b015b1.png)
 
-> **Controller Name:** user/login
+> **Controller Name:** `user/login`
 
 <br>
 
@@ -243,7 +244,7 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 ![Withdrawn Users](https://i.gyazo.com/fe82388fbfbc9573992aaff42f89acd9.png)
 
-> **Controller Name:** user/login
+> **Controller Name:** `user/login`
 
 <br>
 
@@ -251,7 +252,7 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 ![Free Users](https://i.gyazo.com/554cfc3b2c2ab46c3219d4067f623a06.png)
 
-> **Controller Name:** mypage
+> **Controller Name:** `mypage`
 
 <br>
 
@@ -259,7 +260,7 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 ![Corporate Users](https://i.gyazo.com/99026c10aa2411c6aed9bb57b30caeac.png)
 
-> **Controller Name:** mypage
+> **Controller Name:** `mypage`
 
 
 <br>
@@ -268,7 +269,7 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 ![Family Users](https://i.gyazo.com/31c9d043ac34f54160ec33d2db1efd24.png)
 
-> **Controller Name:** mypage
+> **Controller Name:** `mypage`
 
 
 
@@ -292,11 +293,11 @@ The re-registration or re-enrollment page allows previous NativeCamp members to 
 
 <br>
 
-> **Controller Name:** reregister
+> **Controller Name:** `reregister`
 
-> **Table Name:** none 
+> **Table Name:** `none` 
 
-> **CronJob:** none 
+> **CronJob:** `none` 
 
 
 | Mail Add Conditions  |   Display Messages |
@@ -342,13 +343,15 @@ The lesson environment check is performed to determine whether the devices (brow
 
 ![lesson environment check ](https://i.gyazo.com/ae3ca2b2f90731a97fa9b737972c512b.png)
 
-> **Controller Name:** test_connect
+> **Controller Name:** `test_connect`
 
 </a>
 
 <a name="request-sms-auth">
 
 ## c. Request for SMS Authentication 
+
+Users will be ask to input the correct values on both the **_country_** and the **_phone number_** fields. Once they've enrolled a valid phone number (which follows their country code), they will be ask to enter the authentication number next. 
 
 ![request sms auth](https://i.gyazo.com/6346acba7b3b54e5c434bbf487910911.png)
 
@@ -373,9 +376,11 @@ The lesson environment check is performed to determine whether the devices (brow
 
 ## a. Normal Announcements 
 
-> **Controller Name:** announce
+> **Controller Name:** `announce`
 
-> **Table Name:** Announce / **Columns:** Announce.id , Announce.title , Announce.disp_date , Announce.start_time , 'Announce.end_time , Announce.status , Announce.kbn , Announce.device_display , Announce.currency_id , Announce.language_id
+> **Table Name:** `Announce` / **Columns:** `Announce.id , Announce.title , Announce.disp_date , Announce.start_time , 'Announce.end_time , Announce.status , Announce.kbn , Announce.device_display , Announce.currency_id , Announce.language_id`
+
+> **Cronjob:** none
 
 </a>
 
@@ -384,7 +389,6 @@ The lesson environment check is performed to determine whether the devices (brow
 ## b. Important Announcements 
 
 </a>
-
 
 
 ***
@@ -398,10 +402,63 @@ The lesson environment check is performed to determine whether the devices (brow
 
 ## a. Banners
 
+As of May 28,2019 4:36 PM (Philippines Standard Time), there are 8 banners, four of which are campaigns. 
+
+&nbsp; **_i. Regular Banners_**
+
+![family plan](https://i.gyazo.com/843755ebf563321b6044db3c6e5c8f8d.png) 
+> **Controller Name:** `plan/family`
+
+<br>
+
+![e station](https://i.gyazo.com/89f12cd832d6338ef537367f450a4cef.png)
+> **Controller Name:** `e-station`
+
+<br>
+
+![side by side ](https://i.gyazo.com/28e889347cedf646d7fa3818ef2606f7.png)
+> **Controller Name:** `text_description/side_by_side`
+
+<br>
+
+![let's go kids](https://i.gyazo.com/0c862d699bb7bc8dab9188fa1d7ce96d.png)
+> **Controller Name:** `text_description_kids`
+
+<br>
+
+***
+
+&nbsp; **_ii. Campaign Banners_**
+
+
+![coin campaign](https://i.gyazo.com/5441569cd2201f9c0616fdf205a02e32.png)
+> **Controller Name:** `campaign/coin`
+
+<br>
+
+![popular teacher campaign](https://i.gyazo.com/eaac46f7d44de9fdfd80eda80ff7922b.png)
+> **Controller Name:** `campaign/free-popular_teacher`
+
+<br>
+
+![global lesson campaign ](https://i.gyazo.com/95858510e4ae7fbb0000797087315615.png)
+> **Controller Name:** `campaign/global_lesson`
+
+<br>
+
+![invite friends campaign](https://i.gyazo.com/dbc23d91a7d9e67b068f17bb07b6bba2.png)
+> **Controller Name:** `campaign/invite_friends`
+
 </a>
 
 <a name="search-teacher">
 
 ## b. Search Teacher 
+
+![search teacher](https://i.gyazo.com/360a3b7535c53287a0fae5c1ae19110f.png)
+
+> **Controller Name:** `mypage`
+
+
 
 </a>

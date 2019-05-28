@@ -24,7 +24,7 @@ The first step in having a NativeCamp`account is to fill up the necessary detail
 
 [Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;[Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
 
-Every field is required of the correct format to prevent having any of these error display messages: 
+_<li>Every field is required of the correct format to prevent having any of these error display messages:</li>_
 
 
 | Email Address Conditions  |   Display Messages |
@@ -70,14 +70,14 @@ After completing the first stage, the second step requires the users to input th
 
 <br>
 
-New users are requested to input values on these fields. By doing so, they won't run into any error messages and they can also proceed to the next step. Should they fail to follow the set requirements, any of these messages will display on the screen.
+_<li>New users are requested to input values on these fields. By doing so, they won't run into any error messages and they can also proceed to the next step. Should they fail to follow the set requirements, any of these messages will display on the screen.</li>_
 
 <br>
 
 | Nickname Conditions  |   Display Messages |
 |---	|---	|
 |_nickname is empty_ | "Nickname is required."("ニックネームは必須項目です。") |
-|_nickname has special characters_ |"Please enter half-width alphanumeric characters." ("半角英数字でご入力ください。") |
+|_nickname has special character/s_ |"Please enter half-width alphanumeric characters." ("半角英数字でご入力ください。") |
 
 <br>
 
@@ -122,12 +122,13 @@ In order to continue the use of NativeCamp and to enjoy its privileges, users ha
 
 <br>
 
-The screenshot below provides an information as to why users have to input their credit card information:  
+_<li>The screenshot below provides an information as to why users have to input their credit card information:</li>_
 
 ![Why enter credit card information](https://i.gyazo.com/c34554743527b175e3b533df1a9f6335.png)
 
-</a>
+<br>
 
+</a>
 
 ***
 
@@ -135,14 +136,60 @@ The screenshot below provides an information as to why users have to input their
 
 # STUDENT'S LOGIN
 
-In this page, enrolled users can now access the page with **/mypage** as the default page. Since there are different types of users (for example: JPY, Korean and Thailand), the language of the pages might differ. After successful registration, these pages are the first things they'll see. 
+<a name="main-login">
+
+## a. Main Login
+
+This is the main login page which will ask a user for a valid mail address and password before an entry to NC. Same with the register page, there are certain conditions to meet first.
+
+![login page](https://i.gyazo.com/55c90413139eee2babaeb59032569760.png)
+
+<br>
+
+> **Controller Name:** login 
+
+> **Table Name:** none
+
+> **Cronjob:** none 
+<br>
+
+_<li>The following displays the important conditions which will allow the users to gain access on their account.</li>_ 
+
+| Mail Add Conditions  |   Display Messages |
+|---	|---	|
+|_address is empty_ | "Please fill out this field." |
+|_incomplete /inexisting /wrong format_ |"There is an error in the email address or password") |
+
+<br>
+
+| Password Conditions  |   Display Messages |
+|---	|---	|
+|_password is empty_ | "Please fill out this field." |
+|_wrong / incorrect_ |"There is an error in the email address or password" |
+
+<br>
+
+_<li>For users who have forgotten their passwords, a link is provided which will be directed in here</li>_
+
+![forgot password](https://i.gyazo.com/24e9631f7a661c9ced59a431680bb24d.png)
+
+<br>
+
+_<li>For users who have forgotten their mail address, a link is provided which will be directed in here</li>_
+
+![forgot mail address](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)
+</a>
+
 
 
 <a name="login-foreign-users">
 
-## a. Foreign Users
+## b. Foreign Users
 
-&nbsp; For Korean:  
+In this page, enrolled users can now access the page with **/mypage** as the default page. Since there are different types of users (for example: JPY, Korean and Thailand), the language of the pages might differ. After successful registration, these pages are the first things they'll see. 
+
+
+&nbsp; **For Korean:**
 
 <br>
 
@@ -152,7 +199,7 @@ In this page, enrolled users can now access the page with **/mypage** as the def
 
 <br>
 
-&nbsp; For Thailand: 
+&nbsp; **For Thailand:**
 
 <br>
 
@@ -160,52 +207,69 @@ In this page, enrolled users can now access the page with **/mypage** as the def
 
 > **Controller Name:** login/for_foreigners
 
+
 </a>
 
 <br>
 
 <a name="login-japanese-users">
 
-## b. Japan Users
+## c. Japan Users
 
-There are six (6) types of Japanese Users, each lands on their respective pages: 
+On the other hand, there are **_six (6)_** types of Japanese Users, each lands on their respective pages: 
 
 <br>
 
-i. Premium Paid and Free Users
+&nbsp; **i. Premium Paid and Free Users**
 
-![Premium Paid and Free Users](https://i.gyazo.com/c73b761e0389d5d4bddcb30fb583d1c3.png)
+![Premium Paid and Free Users](https://i.gyazo.com/ba7bfed2c2e03e3d8a5b062a351f1b3f.png)
 
 > **Controller Name:** mypage
 
 <br>
 
-ii. Temporary Users
+ &nbsp; **ii. Temporary Users**
 
 <br>
 
-![Temporary Users](https://i.gyazo.com/91eb9eeb0e6143e361ec90f90dbbdabe.png)
+![Temporary Users](https://i.gyazo.com/520062d9d139d1d7b4ef7177f8b015b1.png)
 
 > **Controller Name:** user/login
 
 <br>
 
 
-iii. Withdrawn Users
+&nbsp; **iii. Withdrawn Users**
 
-![Withdrawn Users](https://i.gyazo.com/5243758827dfa3d9dfaa13a378725ee9.png)
+![Withdrawn Users](https://i.gyazo.com/fe82388fbfbc9573992aaff42f89acd9.png)
 
-iv. Free Users
+> **Controller Name:** user/login
 
-![Free Users](https://i.gyazo.com/631de19ac953686d8a66747bfc0244a7.png)
+<br>
 
-v. Corporate Users
+&nbsp; **iv. Free Users**
 
-![Corporate Users](https://i.gyazo.com/aa7f8608266b8cef7528e69b85e96765.png)
+![Free Users](https://i.gyazo.com/554cfc3b2c2ab46c3219d4067f623a06.png)
 
-vi. Family Users
+> **Controller Name:** mypage
 
-![Family Users](https://i.gyazo.com/152b8e36f2726510b314b26d65ac9fd3.png)
+<br>
+
+&nbsp; **v. Corporate Users**
+
+![Corporate Users](https://i.gyazo.com/99026c10aa2411c6aed9bb57b30caeac.png)
+
+> **Controller Name:** mypage
+
+
+<br>
+
+&nbsp; **vi. Family Users**
+
+![Family Users](https://i.gyazo.com/31c9d043ac34f54160ec33d2db1efd24.png)
+
+> **Controller Name:** mypage
+
 
 
 </a>
@@ -220,7 +284,7 @@ vi. Family Users
 
 <a name="re-registration">
 
-a. Re-registration/Re-enrollment Page
+## a. Re-registration/Re-enrollment Page
 
 The re-registration or re-enrollment page allows previous NativeCamp members to once again enroll and use their account given they've entered their previously used mail address and password. _(Note: Both the mail address and password must be previously enrolled in NC and not a new one.)_
 
@@ -230,34 +294,114 @@ The re-registration or re-enrollment page allows previous NativeCamp members to 
 
 > **Controller Name:** reregister
 
-> **Table Name:**
+> **Table Name:** none 
 
-> **CronJob:**
+> **CronJob:** none 
+
+
+| Mail Add Conditions  |   Display Messages |
+|---	|---	|
+|_empty field_ | "Please fill out this field." |
+|_incomplete_ |" Please enter a part following “@”. **_`<value>`_** is incomplete." |
+|_contains special character/s_ |"A part followed by “@” should not contain the symbol **_`<special character>`_** " |
+|_contains wrong/extra letters_ |"The membership registration could not be confirmed at this email address. Please confirm your email address or register as a new member here." |
+|_existing address_ |" There is no need to rejoin. Please login from here" |
+
+<br>
+
+| Password Conditions  |   Display Messages |
+|---	|---	|
+|_empty field_ | "Please fill out this field." |
+|_wrong / contains special character/s_ |" Password is incorrect." |
+
+</a>
+
+***
+
+***
+
+# QUESTIONNAIRE AND POP-UP MODALS 
+
+<a name="questionnaire">
+
+## a. Questionnaire
+
+Since these questions are deemed necessary and important, users need to provide answers. The system will display messages that will prompt the user to answer the questions otherwise. 
+
+![part 1 questionnaire](https://i.gyazo.com/00e657388a458ab8f8b93954dbb02702.png)
+
+![part 2 questionnaire](https://i.gyazo.com/c3588d02e5ccde1c09e549ef57383d29.png)
+
+</a>
+
+<a name="lesson-environment-check">
+
+## b. Lesson Environment Check 
+
+The lesson environment check is performed to determine whether the devices (browser, camera and microphone) are working or not. When all fields are labeled **'ok'**, users can start a lesson anytime. 
+
+![lesson environment check ](https://i.gyazo.com/ae3ca2b2f90731a97fa9b737972c512b.png)
+
+> **Controller Name:** test_connect
+
+</a>
+
+<a name="request-sms-auth">
+
+## c. Request for SMS Authentication 
+
+![request sms auth](https://i.gyazo.com/6346acba7b3b54e5c434bbf487910911.png)
+
+</a>
+
+<a name="enter-auth-number">
+
+## d. Enter Authentication Number
+
+![enter auth number](https://i.gyazo.com/3f3aaf1d6af0cf8bb420acdf3f4f0f77.png)
 
 </a>
 
 
-1. questionnaires
+***
 
---after successful registration 
+***
 
-1. pop-ups
-2. request for sms authentication 
+# ANNOUNCEMENTS
 
---mypage
-1. page where students can search for available teachers 
+<a name="normal-announcements">
 
- First display			
-	Recommand Teacher		
+## a. Normal Announcements 
 
-Announcements 			
-	Normal Announcement 
-	Important Announcement 
-Popups			
-	  		
-			
-Search			
-			
-Teachers			
-	Status 		
-	 -using socket  relative teacher		
+> **Controller Name:** announce
+
+> **Table Name:** Announce / **Columns:** Announce.id , Announce.title , Announce.disp_date , Announce.start_time , 'Announce.end_time , Announce.status , Announce.kbn , Announce.device_display , Announce.currency_id , Announce.language_id
+
+</a>
+
+<a name="important-announcements">
+
+## b. Important Announcements 
+
+</a>
+
+
+
+***
+
+***
+
+
+# User's Homepage
+
+<a name="banners">
+
+## a. Banners
+
+</a>
+
+<a name="search-teacher">
+
+## b. Search Teacher 
+
+</a>

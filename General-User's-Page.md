@@ -1,6 +1,6 @@
 ***
 
-# 1. Registration 
+#  STUDENT'S REGISTRATION
 
 In this page, new users are required to register a valid email address and password to have a **NativeCamp** account and to enjoy its privileges. 
 
@@ -22,7 +22,7 @@ The first step in having a NativeCamp`account is to fill up the necessary detail
 
 <br>
 
-[Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
+[Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;[Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
 
 Every field is required of the correct format to prevent having any of these error display messages: 
 
@@ -66,13 +66,12 @@ After completing the first stage, the second step requires the users to input th
 
 <br>
 
-[Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
-
-[Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
+[Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;[Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
 
 <br>
 
 New users are requested to input values on these fields. By doing so, they won't run into any error messages and they can also proceed to the next step. Should they fail to follow the set requirements, any of these messages will display on the screen.
+
 <br>
 
 | Nickname Conditions  |   Display Messages |
@@ -105,13 +104,11 @@ This page shows a message that gives 7-day free trial for first time users. When
 
 <br>
 
-[Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
-
-[Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
+[Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;[Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D)  
 
 <br>
 
-In order to continue the use of NativeCamp and to enjoy its privileges, users have to enter their credit card information. All fields require a correct and valid input before the user gains access to the next stage. Failure to do so creates some error messages. 
+In order to continue the use of NativeCamp and to enjoy its privileges, users have to enter their credit card information. All fields require a correct and valid input before the user gains access to the next stage. 
 
 <br>
 
@@ -123,12 +120,11 @@ In order to continue the use of NativeCamp and to enjoy its privileges, users ha
 |_expired date_ |"Please enter "expiry date" correctly." ("「有効期限」を正しく入力してください。") |
 |_card name incorrect / empty / has special chars_ |" Card name incorrect. Please enter the name written on the credit card in single-byte alphabets" ("カード名義が正しくありません　クレジットカードに記載されている名前を半角英字で入力してください。") |
 
-
-
 <br>
 
-![Why enter credit card information](https://i.gyazo.com/c34554743527b175e3b533df1a9f6335.png)
+The screenshot below provides an information as to why users have to input their credit card information:  
 
+![Why enter credit card information](https://i.gyazo.com/c34554743527b175e3b533df1a9f6335.png)
 
 </a>
 
@@ -137,16 +133,16 @@ In order to continue the use of NativeCamp and to enjoy its privileges, users ha
 
 ***
 
-# 2. Login
+# STUDENT'S LOGIN
 
-In this page, enrolled users can now access the page with **/mypage** as the default page. Since there are different types of users (JPY, Korean and Thailand), the language of the pages might differ. 
+In this page, enrolled users can now access the page with **/mypage** as the default page. Since there are different types of users (for example: JPY, Korean and Thailand), the language of the pages might differ. After successful registration, these pages are the first things they'll see. 
 
 
 <a name="login-foreign-users">
 
-## Foreign Users
+## a. Foreign Users
 
-For Korean 
+&nbsp; For Korean:  
 
 <br>
 
@@ -156,7 +152,7 @@ For Korean
 
 <br>
 
-For Thailand
+&nbsp; For Thailand: 
 
 <br>
 
@@ -170,7 +166,7 @@ For Thailand
 
 <a name="login-japanese-users">
 
-## Japan Users
+## b. Japan Users
 
 There are six (6) types of Japanese Users, each lands on their respective pages: 
 
@@ -218,14 +214,15 @@ vi. Family Users
 ***
 
 
-# 3. Re-registration 
+# STUDENT'S RE-REGISTRATION 
 
 <br>
 
 <a name="re-registration">
+
 a. Re-registration/Re-enrollment Page
 
-The reregistration or re-enrollment page allows previous NativeCamp members to once again enroll and use their account given they've entered their previously used mail address and password. _(Note: Both the mail address and password must be previously enrolled in NC and not a new one.)_
+The re-registration or re-enrollment page allows previous NativeCamp members to once again enroll and use their account given they've entered their previously used mail address and password. _(Note: Both the mail address and password must be previously enrolled in NC and not a new one.)_
 
 ![Re-registration page](https://i.gyazo.com/04310559860db9305be6fa8a043f59ee.png)
 
@@ -253,7 +250,7 @@ The reregistration or re-enrollment page allows previous NativeCamp members to o
  First display			
 	Recommand Teacher		
 
-Announcement 			
+Announcements 			
 	Normal Announcement 
 	Important Announcement 
 Popups			

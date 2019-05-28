@@ -79,13 +79,13 @@
 
 <details>
 
-<summary><b>Questionnaires & Pop-Up Modals</b></summary>
+<summary><b>Questionnaire & Pop-Up Modals</b></summary>
 
 <br>
 
 <summary>
 
-[a. Questionnaires](#questionnaires)
+[a. Questionnaire](#questionnaire)
  
 </summary>
 

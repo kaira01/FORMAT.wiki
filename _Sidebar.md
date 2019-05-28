@@ -38,7 +38,7 @@
 
 <summary>
 
-[a. Foreign Users](#login-foreign-users)
+[a. Foreign Users (Korean and Thai)](#login-foreign-users)
  
 </summary>
 
@@ -54,28 +54,28 @@
 
 
 ***
+ 
+<details>
 
+<summary><b>Student's Re-registration</b></summary>
 
-[Re-registration Page](#re-registration)
+<br>
 
+[Re-registration Page](#re-registration) 
 
-***
-
-
-[Questionnaires](#questionnaires)
-
+</details>
 
 ***
 
 <details>
 
-<summary><b>Pop-Up Modals</b></summary>
+<summary><b>Questionnaires & Pop-Up Modals</b></summary>
 
 <br>
 
 <summary>
 
-[a. Lesson Environment Check](#lesson-environment-check)
+[a. Questionnaires](#questionnaires)
  
 </summary>
 
@@ -83,7 +83,15 @@
 
 <summary>
 
-[b. Request for SMS authentication](#request-sms-auth)
+[b. Lesson Environment Check](#lesson-environment-check)
+ 
+</summary>
+
+<br>
+
+<summary>
+
+[c. Request for SMS authentication](#request-sms-auth)
 
 </summary>
 
@@ -91,7 +99,7 @@
 
 <summary>
 
-[c. Enter Authentication Number](#enter-auth-number)
+[d. Enter Authentication Number](#enter-auth-number)
 
 </summary>
 
@@ -99,17 +107,49 @@
 
 ***
 
-[Notice](#notice)
+<details>
 
+<summary><b>Announcements</b></summary>
+
+<br>
+
+<summary>
+
+[a. Normal Announcements](#normal-announcements)
+ 
+</summary>
+
+<br>
+
+<summary>
+
+[b. Important Announcement](#important-announcements)
+
+</summary>
+
+</details>
 
 ***
 
-[Banners](#banners)
+<details>
 
+<summary><b>User's Homepage</b></summary>
 
-***
+<br>
 
-[Search Teacher](#search-teacher)
+<summary>
 
+[a. Banners](#banners)
+ 
+</summary>
 
+<br>
+
+<summary>
+
+[b. Search Teacher](#search-teacher)
+
+</summary>
+
+</details>
 

@@ -1,7 +1,9 @@
 ***
 
 <details open>
-<summary><b>Student's Registration</b></summary>
+<summary><b>Student's Registration</b>
+
+</summary>
 <br>
 <summary>
 
@@ -33,6 +35,14 @@
 
 <details>
 <summary><b>Student's Login</b></summary>
+
+<br>
+
+<summary>
+
+[a. Main Login](#main-login)
+
+</summary>
 
 <br>
 

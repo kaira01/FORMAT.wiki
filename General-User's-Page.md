@@ -16,18 +16,13 @@ The first step in having a NativeCamp`account is to fill up the necessary detail
 
 > **Controller Name:** register 
 
-> **Table Name:**
+> **Table Name:** none
 
-> **CronJob:**
-
-<br>
-
-[Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
-
-
-[Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
+> **CronJob:** none
 
 <br>
+
+[Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
 
 Every field is required of the correct format to prevent having any of these error display messages: 
 
@@ -65,9 +60,9 @@ After completing the first stage, the second step requires the users to input th
 
 > **Controller Name:** register/profile_input
 
-> **Table Name:**
+> **Table Name:** none
 
-> **CronJob:**
+> **CronJob:** none
 
 <br>
 
@@ -104,9 +99,9 @@ This page shows a message that gives 7-day free trial for first time users. When
 
 > **Controller Name:** register/credit_form
 
-> **Table Name:**
+> **Table Name:** none
 
-> **CronJob:**
+> **CronJob:** none 
 
 <br>
 
@@ -121,6 +116,19 @@ In order to continue the use of NativeCamp and to enjoy its privileges, users ha
 <br>
 
 ![Credit Card Information](https://i.gyazo.com/f4381a4a40ea9ef1283813199b3821a6.png)
+
+| Conditions  |   Display Messages |
+|---	|---	|
+|_credit card number wrong format_ | "Please input "Card Number" correctly." ("「カード番号」を正しく入力してください。") |
+|_expired date_ |"Please enter "expiry date" correctly." ("「有効期限」を正しく入力してください。") |
+|_card name incorrect / empty / has special chars_ |" Card name incorrect. Please enter the name written on the credit card in single-byte alphabets" ("カード名義が正しくありません　クレジットカードに記載されている名前を半角英字で入力してください。") |
+
+
+
+<br>
+
+![Why enter credit card information](https://i.gyazo.com/c34554743527b175e3b533df1a9f6335.png)
+
 
 </a>
 

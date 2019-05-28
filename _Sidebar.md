@@ -1,7 +1,7 @@
 ***
 
 <details open>
-<summary><b> Student's Registration</b></summary>
+<summary><b>Student's Registration</b></summary>
 <br>
 <summary>
 

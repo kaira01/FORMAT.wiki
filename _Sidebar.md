@@ -1,7 +1,7 @@
 ***
 
 <details open>
-<summary><b>1. Student's Registration</b></summary>
+<summary><b> Student's Registration</b></summary>
 <br>
 <summary>
 
@@ -32,8 +32,10 @@
 
 
 <details>
-<summary><b>2. Student's Login</b></summary>
+<summary><b>Student's Login</b></summary>
+
 <br>
+
 <summary>
 
 [a. Foreign Users](#login-foreign-users)
@@ -53,18 +55,61 @@
 
 ***
 
+
+[Re-registration Page](#re-registration)
+
+
+***
+
+
+[Questionnaires](#questionnaires)
+
+
+***
+
 <details>
 
-<summary><b>3.Student's Re-registration</b></summary>
+<summary><b>Pop-Up Modals</b></summary>
 
 <br>
 
 <summary>
 
-[a. Re-registration Page](#re-registration)
+[a. Lesson Environment Check](#lesson-environment-check)
+ 
+</summary>
+
+<br>
+
+<summary>
+
+[b. Request for SMS authentication](#request-sms-auth)
+
+</summary>
+
+<br>
+
+<summary>
+
+[c. Enter Authentication Number](#enter-auth-number)
 
 </summary>
 
 </details>
+
+***
+
+[Notice](#notice)
+
+
+***
+
+[Banners](#banners)
+
+
+***
+
+[Search Teacher](#search-teacher)
+
 
 

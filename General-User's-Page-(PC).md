@@ -25,13 +25,9 @@ The first step in having a **NativeCamp** account is to fill up the necessary de
 
 > **Controller Name:** `register` 
 
-> **Table Name:** `none`
-
-> **CronJob:** `none`
-
 <br>
 
-[Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;[Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
+[Native Camp Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;[About Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
 
 _<li>Every field is required of the correct format to prevent having any of these error display messages:</li>_
 
@@ -63,13 +59,9 @@ After completing the first stage, the second step requires the users to input th
 
 > **Controller Name:** `register/profile_input`
 
-> **Table Name:** `none`
-
-> **CronJob:** `none`
-
 <br>
 
-[Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;[Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
+&nbsp; [Terms of Service](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;[Handling of Personal Information](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
 
 _<li>New users are requested to input values on these fields. By doing so, they won't run into any error messages and they can also proceed to the next step. Should they fail to follow the set requirements, any of these messages will display on the screen.</li>_
 
@@ -97,13 +89,9 @@ This page shows a message that gives 7-day free trial for first time users. When
 
 > **Controller Name:** `register/credit_form`
 
-> **Table Name:** `none`
-
-> **CronJob:** `none`
-
 <br>
 
-[Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;[Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D)  
+[Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
 
 In order to continue using **NativeCamp** and to enjoy its privileges, users have to enter their credit card information. All fields require a correct and valid input before the user gains access to the next stage. 
 
@@ -119,11 +107,32 @@ In order to continue using **NativeCamp** and to enjoy its privileges, users hav
 
 <br>
 
+[Terms and Conditions](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;[Personal Information Protection Policy](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
+
+<br>
+
+:closed_lock_with_key: [Information is protected]( / "We are protecting personal information with SSL encryption technology. Your entry will be sent securely through the encryption process. ※ There is no concern that a third party can steal the information.") - hovering on this link opens the value of the [tooltip](https://www.google.com/search?q=tooltip+define&oq=tooltip+define&aqs=chrome.0.69i59j0l5.1983j0j4&sourceid=chrome&ie=UTF-8/ "tooltip definition" )
+
+<br>
+
+- [x] **I agree** - by clicking this, the user can continue and can register for free for 7 days. 
+
+<br>
+
 _<li>The screenshot below provides an information as to why users have to input their credit card information:</li>_
 
 ![Why enter credit card information](https://i.gyazo.com/c34554743527b175e3b533df1a9f6335.png)
 
 <br>
+
+
+***
+
+&nbsp;&nbsp; _**Notices:**_  <sup>(these will show up after finishing the registration)</sup>
+
+![500 ooins](https://i.gyazo.com/d1b60311e7c9b52cd14bbb7c4b297bee.png)
+
+![welcome to NC](https://i.gyazo.com/9d09408346ac570abe33ea2a14a73556.png)
 
 </a>
 
@@ -145,10 +154,6 @@ This is the main login page which will ask a user for a valid mail address and p
 
 > **Controller Name:** `login` 
 
-> **Table Name:** `none`
-
-> **Cronjob:** `none` 
-
 <br>
 
 _<li>The following displays the important conditions which will allow the users to gain access on their account.</li>_ 
@@ -162,10 +167,17 @@ _<li>The following displays the important conditions which will allow the users 
 
 <br>
 
+ - [x] **login automatically from now** on allows the system to remember the user's credentials whereas it won't do anything when it's not ticked. 
+
+<br>
+
 _<li>For users who have forgotten their passwords, a link is provided which will be directed in here</li>_
 
 ![forgot password](https://i.gyazo.com/24e9631f7a661c9ced59a431680bb24d.png)
 > **Controller Name:** `forgot`
+
+[Native Camp Members Support Center](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)
+
 <br>
 
 Inputting the correct mail address and clicking the **send** button will trigger a response from the system, allowing the user to receive a send only mail from **NativeCamp's** management team. Following the instructions will allow the user to retrieve his/her account and continue the use of the program. 
@@ -239,7 +251,7 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 <br>
 
- &nbsp; &nbsp; **`ii. Temporary Users`** goes to Temporary Registration Page. By clicking the **Continue to Register** button and following the steps, users can complete the registration. 
+ &nbsp; &nbsp; **`ii. Temporary Users`** go to Temporary Registration Page. By clicking the **Continue to Register** button and following the steps, users can complete the registration. 
 
 ![Temporary Users](https://i.gyazo.com/520062d9d139d1d7b4ef7177f8b015b1.png)
 
@@ -316,10 +328,6 @@ The re-registration or re-enrollment page allows previous **NativeCamp** members
 
 > **Controller Name:** `reregister`
 
-> **Table Name:** `none` 
-
-> **CronJob:** `none` 
-
 
 |  Conditions  |   Display Messages |
 |---	|---	|
@@ -330,6 +338,12 @@ The re-registration or re-enrollment page allows previous **NativeCamp** members
 |_existing mail add_ |" There is no need to rejoin. Please login from here" |
 |_password is empty_ | "Please fill out this field." |
 |_password is wrong / contains special character/s_ |" Password is incorrect." |
+
+<br>
+
+[for those who have forgotten their password](https://i.gyazo.com/24e9631f7a661c9ced59a431680bb24d.png)
+
+[Native Camp Members Support Center](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)
 
 </a>
 
@@ -373,6 +387,16 @@ Upon completion of the three stages of registration, users will be ask to input 
 
 ![request sms auth](https://i.gyazo.com/6346acba7b3b54e5c434bbf487910911.png)
 
+[Corresponding Area](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%22179vRCdR4YVudJgB1ybomNqTNXWc4n6Xu%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D)
+
+[About SMS Authentication](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221LPj90GuYSa-AgU0wIy1uwRPIoA2mxWCj%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D)
+
+[If you wish to join a family plan and do not have a mobile number](https://i.gyazo.com/32f52dd0227f4ec11d3842a5cb881a2a.png)
+
+[Native Camp Members Support Center](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)
+
+
+
 
 </a>
 
@@ -382,7 +406,16 @@ Upon completion of the three stages of registration, users will be ask to input 
 
 ## d. Enter Authentication Number
 
+If the number they've provided is correct, chances are they will receive a confirmation number which they will input before they can start a lesson. 
+
 ![enter auth number](https://i.gyazo.com/3f3aaf1d6af0cf8bb420acdf3f4f0f77.png)
+
+[Corresponding Area](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%22179vRCdR4YVudJgB1ybomNqTNXWc4n6Xu%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D)
+
+[About SMS Authentication](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221LPj90GuYSa-AgU0wIy1uwRPIoA2mxWCj%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D)
+
+[Native Camp Members Support Center](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)
+
 
 </a>
 
@@ -397,11 +430,14 @@ Upon completion of the three stages of registration, users will be ask to input 
 
 ## a. Normal Announcements 
 
+If there are announcements, they are usually displayed here and can be :heavy_check_mark: **mark as read** whenever the user wants. 
+
+![announce](https://i.gyazo.com/1b917342c7d04d0038d0369b1d26d1e4.png)
+
 > **Controller Name:** `announce`
 
-> **Table Name:** `Announce` / **Columns:** `Announce.id , Announce.title , Announce.disp_date , Announce.start_time , 'Announce.end_time , Announce.status , Announce.kbn , Announce.device_display , Announce.currency_id , Announce.language_id`
+> **Table Name:** `Announce JOIN NotificationsRead` / **Columns:** `Announce.id , Announce.title , Announce.disp_date , NotificationsRead.*` <sup>(_The .* in NotificationsRead.* signifies all. It means that in NotificationsRead table, all the columns are included_)</sup>
 
-> **Cronjob:** none
 
 </a>
 
@@ -409,6 +445,12 @@ Upon completion of the three stages of registration, users will be ask to input 
 
 ## b. Important Announcements 
 
+_No important announcements as of now_
+
+> **Controller Name:** `announce`
+
+> **Table Name:** `Announce` / **Columns:** `Announce.id , Announce.title , Announce.contents , Announce.title as title_ja , Announce.contents as contents_ja` 
+
 </a>
 
 
@@ -417,7 +459,7 @@ Upon completion of the three stages of registration, users will be ask to input 
 ***
 
 
-# User's Homepage
+# User's Page
 
 <a name="banners">
 

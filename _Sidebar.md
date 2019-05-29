@@ -143,7 +143,7 @@
 
 <details>
 
-<summary><b>User's Homepage</b></summary>
+<summary><b>User's Page</b></summary>
 
 <br>
 

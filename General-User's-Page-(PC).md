@@ -2,18 +2,26 @@
 
 #  STUDENT'S REGISTRATION
 
-In this page, new users are required to register a valid email address and password to have a **NativeCamp** account and to enjoy its privileges. 
+In order to start lessons, new users are highly advised to register and have a **NativeCamp** account. Registering allows them to login the next time they will use the program. Registration consists of three (3) steps:
+
+&nbsp; &nbsp; a. Create an Account 
+
+&nbsp; &nbsp; b. User Information 
+
+&nbsp; &nbsp; c. Free Trial Registration 
+
+Completing these stages will make a new user an official **NC** student. 
 
 
 <a name="create-an-account">
 
 ## a. Create an Account 
 
-The first step in having a NativeCamp account is to fill up the necessary details on the form.
+The first step in having a **NativeCamp** account is to fill up the necessary details on the form.
  
 <br>
 
-![account](https://i.gyazo.com/eb578af9871a744cb2319987975e2efb.png)
+![account](https://i.gyazo.com/94cf533fda1998cc32e675d8a32836ee.png)
 
 > **Controller Name:** `register` 
 
@@ -28,32 +36,26 @@ The first step in having a NativeCamp account is to fill up the necessary detail
 _<li>Every field is required of the correct format to prevent having any of these error display messages:</li>_
 
 
-| Email Address Conditions  |   Display Messages |
+| Conditions  |   Display Messages |
 |---	             |---	|
 |_empty email address_ | "Incorrect email address format or invalid character is entered." (Full-width characters cannot be entered). ("メールアドレスの形式が正しくないか、使用できない文字が含まれています(全角文字などは設定できません")|
 |_invalid format_ | "Incorrect email address format or invalid character is entered." (Full-width characters cannot be entered). ("メールアドレスの形式が正しくないか、使用できない文字が含まれています(全角文字などは設定できません")|
 |_existing account_| "The specified email address is already in use." ("指定されたメールアドレスは既に使用されています。") |
-
-<br>
-
-
-| Password Conditions  |   Display Messages |
-|---	|---	|
 |_empty password_ | "Please enter your password." ("パスワードを入力してください。")|
 |_password is < 8_ |"Please enter a password between 8 and 16 characters." ( "パスワードは8文字以上16文字以下で入力してください")|
 |_password is > 16_ |"Password must be in 8 ～16 characters." ("パスワード確認は8文字以上16文字以下で入力してください。") |
 
+<br>
+
 </a>
 
-
 ***
-
 
 <a name="user-information">
 
 ## b. User Information 
 
-After completing the first stage, the second step requires the users to input their nickname, birthdate and gender. 
+After completing the first stage, the second step requires the users to input their desired nickname, birthdate and gender. 
 
 ![User Information](https://i.gyazo.com/2c8682e11d1e8474ffcb1ad16a7dcd00.png)
 
@@ -69,20 +71,16 @@ After completing the first stage, the second step requires the users to input th
 
 [Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;[Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
 
-<br>
-
 _<li>New users are requested to input values on these fields. By doing so, they won't run into any error messages and they can also proceed to the next step. Should they fail to follow the set requirements, any of these messages will display on the screen.</li>_
 
-<br>
-
-| Nickname Conditions  |   Display Messages |
+| Conditions  |   Display Messages |
 |---	|---	|
 |_nickname is empty_ | "Nickname is required."("ニックネームは必須項目です。") |
 |_nickname has special character/s_ |"Please enter half-width alphanumeric characters." ("半角英数字でご入力ください。") |
 
 <br>
 
-Both the _**birthday**_ and _**gender**_ fields require a valid and correct value otherwise the user cannot proceed to the third step of registration. 
+Both the _**birthday**_ and _**gender**_ fields are "<u>REQUIRED</u>" otherwise the user can't proceed to the third step of registration. 
 
 </a>
 
@@ -107,9 +105,7 @@ This page shows a message that gives 7-day free trial for first time users. When
 
 [Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;[Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D)  
 
-<br>
-
-In order to continue the use of NativeCamp and to enjoy its privileges, users have to enter their credit card information. All fields require a correct and valid input before the user gains access to the next stage. 
+In order to continue using **NativeCamp** and to enjoy its privileges, users have to enter their credit card information. All fields require a correct and valid input before the user gains access to the next stage. 
 
 <br>
 
@@ -141,7 +137,7 @@ _<li>The screenshot below provides an information as to why users have to input 
 
 ## a. Main Login
 
-This is the main login page which will ask a user for a valid mail address and password before an entry to NC. Same with the register page, there are certain conditions to meet first.
+This is the main login page which will ask a user for a valid mail address and password before an entry to **NC**. Same with the registration page, there are certain conditions to meet first.
 
 ![login page](https://i.gyazo.com/55c90413139eee2babaeb59032569760.png)
 
@@ -152,45 +148,57 @@ This is the main login page which will ask a user for a valid mail address and p
 > **Table Name:** `none`
 
 > **Cronjob:** `none` 
+
 <br>
 
 _<li>The following displays the important conditions which will allow the users to gain access on their account.</li>_ 
 
-| Mail Add Conditions  |   Display Messages |
+| Conditions  |   Display Messages |
 |---	|---	|
 |_address is empty_ | "Please fill out this field." |
-|_incomplete /inexisting /wrong format_ |"There is an error in the email address or password") |
-
-<br>
-
-| Password Conditions  |   Display Messages |
-|---	|---	|
+|_address is incomplete /inexisting /wrong format_ |"There is an error in the email address or password") |
 |_password is empty_ | "Please fill out this field." |
-|_wrong / incorrect_ |"There is an error in the email address or password" |
+|_password is wrong / incorrect_ |"There is an error in the email address or password" |
 
 <br>
 
 _<li>For users who have forgotten their passwords, a link is provided which will be directed in here</li>_
 
 ![forgot password](https://i.gyazo.com/24e9631f7a661c9ced59a431680bb24d.png)
+> **Controller Name:** `forgot`
+<br>
+
+Inputting the correct mail address and clicking the **send** button will trigger a response from the system, allowing the user to receive a send only mail from **NativeCamp's** management team. Following the instructions will allow the user to retrieve his/her account and continue the use of the program. 
 
 <br>
 
 _<li>For users who have forgotten their mail address, a link is provided which will be directed in here</li>_
 
 ![forgot mail address](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)
+> **Controller Name:** `cs`
+
+<br>
+
+This is the customer service/inquiry page that will help the users answer their questions. Clicking any of the links will direct the users to a new page which will prompt them to write their concerns. _(Refer to the example below)_
+
+![member inquiry](https://i.gyazo.com/bb54cbb30785b12a99868fb12854b7d1.png)
+
+&nbsp; &nbsp; _<sup>* This page will show up when the <u>About registration</u> link is click. *</sup>_
+
+
+***
+
+
 </a>
-
-
 
 <a name="login-foreign-users">
 
 ## b. Foreign Users
 
-In this page, enrolled users can now access the page with **/mypage** as the default page. Since there are different types of users (for example: JPY, Korean and Thailand), the language of the pages might differ. After successful registration, these pages are the first things they'll see. 
+In this page, enrolled users can now access the page with _/mypage_ as the default page. Since there are different types of users (for example: JPY, Korean and Thailand), the language of the pages might differ. After successful registration, these pages are the first things they'll see. 
 
 
-&nbsp; **For Korean:**
+&nbsp; &nbsp; **For Korean:**
 
 <br>
 
@@ -200,18 +208,18 @@ In this page, enrolled users can now access the page with **/mypage** as the def
 
 <br>
 
-&nbsp; **For Thailand:**
+&nbsp; &nbsp; **For Thailand:**
 
 <br>
 
 ![Thailand Users](https://i.gyazo.com/2127ec07c4ef35f880545111ff5fdf12.png)
 
 > **Controller Name:** `login/for_foreigners`
-
-
 </a>
 
 <br>
+
+***
 
 <a name="login-japanese-users">
 
@@ -221,26 +229,27 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 <br>
 
-&nbsp; **i. Premium Paid and Free Users**
+&nbsp; &nbsp; **`i. Premium Paid and Free Users`** goes directly to /mypage which will allow them to search for teacher. Go to [User's Homepage](https://github.com/kaira01/FORMAT/wiki/General-User's-Page-(PC)#banners) for more details. 
 
 ![Premium Paid and Free Users](https://i.gyazo.com/ba7bfed2c2e03e3d8a5b062a351f1b3f.png)
 
 > **Controller Name:** `mypage`
 
-<br>
-
- &nbsp; **ii. Temporary Users**
+***
 
 <br>
+
+ &nbsp; &nbsp; **`ii. Temporary Users`** goes to Temporary Registration Page. By clicking the **Continue to Register** button and following the steps, users can complete the registration. 
 
 ![Temporary Users](https://i.gyazo.com/520062d9d139d1d7b4ef7177f8b015b1.png)
 
 > **Controller Name:** `user/login`
 
+***
+
 <br>
 
-
-&nbsp; **iii. Withdrawn Users**
+&nbsp; &nbsp; **`iii. Withdrawn Users`** won't be able to login. They've unsubscribe with the program, but they can still rejoin and continue using **NC**. 
 
 ![Withdrawn Users](https://i.gyazo.com/fe82388fbfbc9573992aaff42f89acd9.png)
 
@@ -248,36 +257,48 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 <br>
 
-&nbsp; **iv. Free Users**
+Here are some factors that users have to be mindful of: 
 
-![Free Users](https://i.gyazo.com/554cfc3b2c2ab46c3219d4067f623a06.png)
+<li>Even if you are withdrawn once, it is possible to inherit your previous account information and rejoin. (一度退会された方でも、以前のアカウント情報を引き継いで再入会することが可能です)</li>
 
-> **Controller Name:** `mypage`
+<li>When rejoining, data such as user information at the time of withdrawal, coins, lesson history, chat history, word book, favorites etc. will be inherited. (再入会の際は、退会時点のユーザー情報、コイン、レッスン履歴、チャット履歴、単語帳、お気に入り等のデータが引き継がれます)</li>
+
+<li>After the re-enrollment procedure, it will be the monthly settlement date starting from the re-enrollment date. (再入会手続き以降は、再入会日を起点とした月額決済日となります)</li>
+
+***
 
 <br>
 
-&nbsp; **v. Corporate Users**
+&nbsp; &nbsp; **`iv. Free Users`** can enjoy a free lesson, but with a limited amount of coins. 
+
+![Free Users](https://i.gyazo.com/4fa4352a9f737ebcb3116163502bcff1.png)
+
+> **Controller Name:** `mypage`
+
+***
+
+<br>
+
+&nbsp; &nbsp; **`v. Corporate Users`** are enrolled by their company/school and can take lessons recommended to them. The representative often have the authority in most things. Additionally, he/she will pay on the user's behalf. 
 
 ![Corporate Users](https://i.gyazo.com/99026c10aa2411c6aed9bb57b30caeac.png)
 
 > **Controller Name:** `mypage`
 
+***
 
 <br>
 
-&nbsp; **vi. Family Users**
+&nbsp; &nbsp; **`vi. Family Users`** are usually included on a family plan and has one representative who will pay on their behalf. 
 
 ![Family Users](https://i.gyazo.com/31c9d043ac34f54160ec33d2db1efd24.png)
 
 > **Controller Name:** `mypage`
 
-
-
 </a>
 
 ***
 ***
-
 
 # STUDENT'S RE-REGISTRATION 
 
@@ -287,7 +308,7 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 ## a. Re-registration/Re-enrollment Page
 
-The re-registration or re-enrollment page allows previous NativeCamp members to once again enroll and use their account given they've entered their previously used mail address and password. _(Note: Both the mail address and password must be previously enrolled in NC and not a new one.)_
+The re-registration or re-enrollment page allows previous **NativeCamp** members to once again enroll and use their account given they've entered their previously used mail address and password. <sup>_(Note: Both the mail address and password must be previously enrolled in **NC** and not a new one.)_</sup>
 
 ![Re-registration page](https://i.gyazo.com/04310559860db9305be6fa8a043f59ee.png)
 
@@ -300,25 +321,19 @@ The re-registration or re-enrollment page allows previous NativeCamp members to 
 > **CronJob:** `none` 
 
 
-| Mail Add Conditions  |   Display Messages |
+|  Conditions  |   Display Messages |
 |---	|---	|
-|_empty field_ | "Please fill out this field." |
-|_incomplete_ |" Please enter a part following “@”. **_`<value>`_** is incomplete." |
-|_contains special character/s_ |"A part followed by “@” should not contain the symbol **_`<special character>`_** " |
-|_contains wrong/extra letters_ |"The membership registration could not be confirmed at this email address. Please confirm your email address or register as a new member here." |
-|_existing address_ |" There is no need to rejoin. Please login from here" |
-
-<br>
-
-| Password Conditions  |   Display Messages |
-|---	|---	|
-|_empty field_ | "Please fill out this field." |
-|_wrong / contains special character/s_ |" Password is incorrect." |
+|_mail add is empty_ | "Please fill out this field." |
+|_mail add is incomplete_ |" Please enter a part following “@”. **_`<value>`_** is incomplete." |
+|_mail add contains special character/s_ |"A part followed by “@” should not contain the symbol **_`<special character>`_** " |
+|_mail add contains wrong/extra letters_ |"The membership registration could not be confirmed at this email address. Please confirm your email address or register as a new member here." |
+|_existing mail add_ |" There is no need to rejoin. Please login from here" |
+|_password is empty_ | "Please fill out this field." |
+|_password is wrong / contains special character/s_ |" Password is incorrect." |
 
 </a>
 
 ***
-
 ***
 
 # QUESTIONNAIRE AND POP-UP MODALS 
@@ -336,6 +351,7 @@ Since these questions are deemed necessary and important, users need to provide 
 </a>
 
 <a name="lesson-environment-check">
+<br>
 
 ## b. Lesson Environment Check 
 
@@ -349,15 +365,20 @@ The lesson environment check is performed to determine whether the devices (brow
 
 <a name="request-sms-auth">
 
+<br>
+
 ## c. Request for SMS Authentication 
 
-Users will be ask to input the correct values on both the **_country_** and the **_phone number_** fields. Once they've enrolled a valid phone number (which follows their country code), they will be ask to enter the authentication number next. 
+Upon completion of the three stages of registration, users will be ask to input the correct values on both the **_country_** and the **_phone number_** fields. Once they've enrolled a valid phone number (which follows their country code), they will be ask to enter the authentication number next. 
 
 ![request sms auth](https://i.gyazo.com/6346acba7b3b54e5c434bbf487910911.png)
+
 
 </a>
 
 <a name="enter-auth-number">
+
+<br>
 
 ## d. Enter Authentication Number
 
@@ -455,10 +476,10 @@ As of May 28,2019 4:36 PM (Philippines Standard Time), there are 8 banners, four
 
 ## b. Search Teacher 
 
+This is where students can search for available teachers. Results are filtered based on the chosen criteria. Teacher's status are also displayed which will help the students decide eventually. 
+
 ![search teacher](https://i.gyazo.com/360a3b7535c53287a0fae5c1ae19110f.png)
 
 > **Controller Name:** `mypage`
-
-
 
 </a>

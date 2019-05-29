@@ -312,11 +312,11 @@ Here are some factors that users have to be mindful of:
 ***
 ***
 
+<a name="re-registration">
+
 # STUDENT'S RE-REGISTRATION 
 
 <br>
-
-<a name="re-registration">
 
 ## a. Re-registration/Re-enrollment Page
 
@@ -458,10 +458,9 @@ _No important announcements as of now_
 
 ***
 
+<a name="banners">
 
 # User's Page
-
-<a name="banners">
 
 ## a. Banners
 

@@ -32,14 +32,23 @@ The first step in having a **NativeCamp** account is to fill up the necessary de
 _<li>Every field is required of the correct format to prevent having any of these error display messages:</li>_
 
 
-| Conditions  |   Display Messages |
+| Mail Address Conditions  |   Display Messages |
 |---	             |---	|
-|_empty email address_ | "Incorrect email address format or invalid character is entered." (Full-width characters cannot be entered). ("メールアドレスの形式が正しくないか、使用できない文字が含まれています(全角文字などは設定できません")|
+|_empty mail address_ | "The format of email address is incorrect or contains invalid characters (double-byte characters cannot be set." ("メールアドレスの形式が正しくないか、使用できない文字が含まれています(全角文字などは設定できません)")|
 |_invalid format_ | "Incorrect email address format or invalid character is entered." (Full-width characters cannot be entered). ("メールアドレスの形式が正しくないか、使用できない文字が含まれています(全角文字などは設定できません")|
 |_existing account_| "The specified email address is already in use." ("指定されたメールアドレスは既に使用されています。") |
+|_mail add and email add(confirm) does not match_| "Email address (for confirmation) does not match." ("メールアドレス（確認用）が一致しません。") |
+
+| Password Conditions  |   Display Messages |
+|---	             |---	|
 |_empty password_ | "Please enter your password." ("パスワードを入力してください。")|
 |_password is < 8_ |"Please enter a password between 8 and 16 characters." ( "パスワードは8文字以上16文字以下で入力してください")|
 |_password is > 16_ |"Password must be in 8 ～16 characters." ("パスワード確認は8文字以上16文字以下で入力してください。") |
+|_password has special characters_ |"Please enter your password in half-width alphanumeric characters." ("パスワードは半角英数字で入力してください。") |
+|_password(confirm) is empty_ |"Password (for confirmation) is a required item. Please enter. ("パスワード（確認用）は必須項目です。入力してください。")|
+|_password and password(confirm) does not match_| "Passwords do not match." ("パスワードが一致しません。") |
+
+
 
 <br>
 
@@ -65,7 +74,7 @@ After completing the first stage, the second step requires the users to input th
 
 _<li>New users are requested to input values on these fields. By doing so, they won't run into any error messages and they can also proceed to the next step. Should they fail to follow the set requirements, any of these messages will display on the screen.</li>_
 
-| Conditions  |   Display Messages |
+| Nickname Conditions  |   Display Messages |
 |---	|---	|
 |_nickname is empty_ | "Nickname is required."("ニックネームは必須項目です。") |
 |_nickname has special character/s_ |"Please enter half-width alphanumeric characters." ("半角英数字でご入力ください。") |
@@ -111,7 +120,7 @@ In order to continue using **NativeCamp** and to enjoy its privileges, users hav
 
 <br>
 
-:closed_lock_with_key: [Information is protected]( / "We are protecting personal information with SSL encryption technology. Your entry will be sent securely through the encryption process. ※ There is no concern that a third party can steal the information.") - hovering on this link opens the value of the [tooltip](https://www.google.com/search?q=tooltip+define&oq=tooltip+define&aqs=chrome.0.69i59j0l5.1983j0j4&sourceid=chrome&ie=UTF-8/ "tooltip definition" )
+:closed_lock_with_key: [Information is protected](https://github.com/kaira01/FORMAT/wiki/General-User's-Page-(PC)#free-trial-registration/ "We are protecting personal information with SSL encryption technology. Your entry will be sent securely through the encryption process. ※ There is no concern that a third party can steal the information.") - hovering on this link opens the value of the [tooltip](https://www.google.com/search?q=tooltip+define&oq=tooltip+define&aqs=chrome.0.69i59j0l5.1983j0j4&sourceid=chrome&ie=UTF-8/ "tooltip definition" )
 
 <br>
 
@@ -131,8 +140,12 @@ _<li>The screenshot below provides an information as to why users have to input 
 &nbsp;&nbsp; _**Notices:**_  <sup>(these will show up after finishing the registration)</sup>
 
 ![500 ooins](https://i.gyazo.com/d1b60311e7c9b52cd14bbb7c4b297bee.png)
+_**<li>Bonus Coins</li>**_
+
+<br>
 
 ![welcome to NC](https://i.gyazo.com/9d09408346ac570abe33ea2a14a73556.png)
+_<li>**Introduction Page**</li>_
 
 </a>
 
@@ -158,10 +171,13 @@ This is the main login page which will ask a user for a valid mail address and p
 
 _<li>The following displays the important conditions which will allow the users to gain access on their account.</li>_ 
 
-| Conditions  |   Display Messages |
+| Mail address Conditions  |   Display Messages |
 |---	|---	|
 |_address is empty_ | "Please fill out this field." |
 |_address is incomplete /inexisting /wrong format_ |"There is an error in the email address or password") |
+
+| Password Conditions  |   Display Messages |
+|---	|---	|
 |_password is empty_ | "Please fill out this field." |
 |_password is wrong / incorrect_ |"There is an error in the email address or password" |
 
@@ -175,6 +191,14 @@ _<li>For users who have forgotten their passwords, a link is provided which will
 
 ![forgot password](https://i.gyazo.com/24e9631f7a661c9ced59a431680bb24d.png)
 > **Controller Name:** `forgot`
+
+<br>
+
+| Conditions  |   Display Messages |
+|---	|---	|
+|_mail address format is incorrect_ | "The format of the e-mail address is incorrect or contains invalid characters." |
+|_inexisting account_ |"The account was not found in the information entered. Please check again.") |
+
 
 [Native Camp Members Support Center](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)
 
@@ -261,7 +285,7 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 <br>
 
-&nbsp; &nbsp; **`iii. Withdrawn Users`** won't be able to login. They've unsubscribe with the program, but they can still rejoin and continue using **NC**. 
+&nbsp; &nbsp; **`iii. Withdrawn Users`** won't be able to login. They've unsubscribe with the program, but they can still rejoin and continue using **NC**. Know more about account deactivation [here](https://github.com/kaira01/FORMAT/wiki/General-User's-Page-(PC)#account-deactivation). 
 
 ![Withdrawn Users](https://i.gyazo.com/fe82388fbfbc9573992aaff42f89acd9.png)
 
@@ -309,6 +333,53 @@ Here are some factors that users have to be mindful of:
 
 </a>
 
+
+***
+***
+
+<a name="account-deactivation">
+
+# ACCOUNT DEACTIVATION/ WITHDRAWAL 
+
+## a. Steps on Withdrawing Account 
+
+Deactivating account follows some steps. Here are the important things that users have to follow: 
+
+1. There are two ways to land on the deactivation page.: 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; a. First, users can visit the **"Configuration"** tab and click the User Setting or;
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; b. click their image found at the upper right side
+
+2. Either way, they will be directed to their accounta.
+
+3. At the bottom page, they will found this. 
+
+![procedure of withdrawal](https://i.gyazo.com/9df66c7a5b2b17241c8fd4cadc4c23a9.png)
+
+4. Following that, users will have to choose between leaving **NC** or an "**Advance Withdrawal Procedure**" instead
+
+![leave NC](https://i.gyazo.com/d1a7bf6bbe2859fca9ed0a813a89f634.png)
+> **Controller Name:** `account/deactivation/pre_confirm`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; a. Choosing the **"Consider a little more"** button returns the user to /mypage. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; b. Choosing the "**Advance Withdrawal Procedure**" button pops up this message.
+
+![advance withdrawal](https://i.gyazo.com/eb33d9de65592854b15d38cac76d0c72.png)
+> **Controller Name:** `/account/deactivation`
+
+
+5. Clicking the **"Withdraw"** button will pop up a display message: 
+
+![complete withdrawal](https://i.gyazo.com/c04581f6c777f93c0dbfbe749f0eaf67.png)
+> **Controller Name:** `account/deactivation/complete`
+
+<br>
+
+</a>
+
+
 ***
 ***
 
@@ -329,13 +400,16 @@ The re-registration or re-enrollment page allows previous **NativeCamp** members
 > **Controller Name:** `reregister`
 
 
-|  Conditions  |   Display Messages |
+|  Mail Address Conditions  |   Display Messages |
 |---	|---	|
 |_mail add is empty_ | "Please fill out this field." |
 |_mail add is incomplete_ |" Please enter a part following “@”. **_`<value>`_** is incomplete." |
 |_mail add contains special character/s_ |"A part followed by “@” should not contain the symbol **_`<special character>`_** " |
 |_mail add contains wrong/extra letters_ |"The membership registration could not be confirmed at this email address. Please confirm your email address or register as a new member here." |
 |_existing mail add_ |" There is no need to rejoin. Please login from here" |
+
+|  Password Conditions  |   Display Messages |
+|---	|---	|
 |_password is empty_ | "Please fill out this field." |
 |_password is wrong / contains special character/s_ |" Password is incorrect." |
 
@@ -343,7 +417,41 @@ The re-registration or re-enrollment page allows previous **NativeCamp** members
 
 [for those who have forgotten their password](https://i.gyazo.com/24e9631f7a661c9ced59a431680bb24d.png)
 
+Here are conditions for forgotten password:
+
+| Conditions  |   Display Messages |
+|---	|---	|
+|_mail address format is incorrect_ | "The format of the e-mail address is incorrect or contains invalid characters." |
+|_inexisting account_ |"The account was not found in the information entered. Please check again.") |
+
+<br>
+
 [Native Camp Members Support Center](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)
+
+<br>
+
+For the re-registration process, the users have to complete the reinstatement procedure to complete their account settings: 
+
+![reinstatement](https://i.gyazo.com/ffda4b0c7882ab71af5567d5ef443e43.png)
+
+<br>
+
+There are two (2) kinds of credit card for the re-enrolled users: **(Registered Credit Card and the New Credit Card)**
+
+**<li>Registered Credit Card</li>**
+
+![registered credit card](https://i.gyazo.com/b86762712c9f8c113d55e3959d26a403.png)
+
+<sup>(If the users agree on using the registered card, they'll only have to click the next button.)</sup>
+
+<br>
+
+**<li>New Credit Card</li>**
+
+![new credit card](https://i.gyazo.com/274b1ebdbbad8c7e04b9182a6255dfcc.png)
+
+<sup>(Clicking the new credit card [radio button](https://www.google.com/search?q=radio+button+define&oq=radio+button+define&aqs=chrome..69i57j0l5.2593j0j7&sourceid=chrome&ie=UTF-8/ "radio button define") will prompt the user to input new credit card information.)</sup>
+
 
 </a>
 
@@ -387,6 +495,10 @@ Upon completion of the three stages of registration, users will be ask to input 
 
 ![request sms auth](https://i.gyazo.com/6346acba7b3b54e5c434bbf487910911.png)
 
+_<li>If phone number is already registered, an error message is displayed:</li>_ `"The phone number is already registered. If you would like to rejoin as a member before, please contact us from the inquiry"`
+
+<br>
+
 [Corresponding Area](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%22179vRCdR4YVudJgB1ybomNqTNXWc4n6Xu%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D)
 
 [About SMS Authentication](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221LPj90GuYSa-AgU0wIy1uwRPIoA2mxWCj%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D)
@@ -409,6 +521,10 @@ Upon completion of the three stages of registration, users will be ask to input 
 If the number they've provided is correct, chances are they will receive a confirmation number which they will input before they can start a lesson. 
 
 ![enter auth number](https://i.gyazo.com/3f3aaf1d6af0cf8bb420acdf3f4f0f77.png)
+
+_<li>If the authentication code turns out incorrect, the display message is:</li>_ `"※ Please enter the authentication code." ("※認証コードを入力してください。")`
+
+<br>
 
 [Corresponding Area](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%22179vRCdR4YVudJgB1ybomNqTNXWc4n6Xu%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D)
 

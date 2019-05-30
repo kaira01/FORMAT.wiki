@@ -292,8 +292,6 @@ _<li>For users who have forgotten their passwords, a link is provided which will
                    | id                |  
 
 
-
-
 <br>
 
 | Conditions  |   Display Messages |
@@ -350,8 +348,6 @@ In this page, enrolled users can now access the page with _/mypage_ as the defau
 
 > **Routes:** `/login`
 
-> **Table_Name:** ``
-
 <br>
 
 &nbsp; &nbsp; **For Thailand:**
@@ -363,8 +359,6 @@ In this page, enrolled users can now access the page with _/mypage_ as the defau
 > **Controller Name:** `LoginController/for_foreigners`
 
 > **Routes:** `/login`
-
-> **Table_Name:** ``
 
 </a>
 
@@ -384,11 +378,10 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 ![Premium Paid and Free Users](https://i.gyazo.com/ba7bfed2c2e03e3d8a5b062a351f1b3f.png)
 
-> **Controller Name:** `mypage`
+> **Controller Name:** `MyPageController`
 
-> **Routes:** `/login`
+> **Routes:** `/mypage`
 
-> **Table_Name:** ``
 
 ***
 
@@ -398,12 +391,6 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 ![Temporary Users](https://i.gyazo.com/520062d9d139d1d7b4ef7177f8b015b1.png)
 
-> **Controller Name:** `user/login`
-
-> **Routes:** `/login`
-
-> **Table_Name:** ``
-
 ***
 
 <br>
@@ -411,12 +398,6 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 &nbsp; &nbsp; **`iii. Withdrawn Users`** won't be able to login. They've unsubscribe with the program, but they can still rejoin and continue using **NC**. Know more about account deactivation [here](https://github.com/kaira01/FORMAT/wiki/General-User's-Page-(PC)#account-deactivation). 
 
 ![Withdrawn Users](https://i.gyazo.com/fe82388fbfbc9573992aaff42f89acd9.png)
-
-> **Controller Name:** `user/login`
-
-> **Routes:** `/login`
-
-> **Table_Name:** ``
 
 <br>
 
@@ -436,11 +417,10 @@ Here are some factors that users have to be mindful of:
 
 ![Free Users](https://i.gyazo.com/4fa4352a9f737ebcb3116163502bcff1.png)
 
-> **Controller Name:** `mypage`
+> **Controller Name:** `MyPageController`
 
-> **Routes:** `/login`
+> **Routes:** `/mypage`
 
-> **Table_Name:** ``
 
 ***
 
@@ -450,7 +430,9 @@ Here are some factors that users have to be mindful of:
 
 ![Corporate Users](https://i.gyazo.com/99026c10aa2411c6aed9bb57b30caeac.png)
 
-> **Controller Name:** `mypage`
+> **Controller Name:** `MyPageController`
+
+> **Routes:** `/mypage`
 
 ***
 
@@ -460,11 +442,9 @@ Here are some factors that users have to be mindful of:
 
 ![Family Users](https://i.gyazo.com/31c9d043ac34f54160ec33d2db1efd24.png)
 
-> **Controller Name:** `mypage`
+> **Controller Name:** `MyPageController`
 
-> **Routes:** `/login`
-
-> **Table_Name:** ``
+> **Routes:** `/mypage`
 
 </a>
 
@@ -486,41 +466,40 @@ Deactivating account follows some steps. Here are the important things that user
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; b. click their image found at the upper right side
 
-2. Either way, they will be directed to their accounta.
+2. Either way, they will be directed to the account settings.
 
 3. At the bottom page, they will found this. 
 
 ![procedure of withdrawal](https://i.gyazo.com/9df66c7a5b2b17241c8fd4cadc4c23a9.png)
 
+
 4. Following that, users will have to choose between leaving **NC** or an "**Advance Withdrawal Procedure**" instead
 
 ![leave NC](https://i.gyazo.com/d1a7bf6bbe2859fca9ed0a813a89f634.png)
-> **Controller Name:** `account/deactivation/pre_confirm`
+> **Controller Name:** `AccountDeactivationController/pre_confirm`
+
+> **Routes:** `/account/deactivation/pre_confirm`
+<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; a. Choosing the **"Consider a little more"** button returns the user to /mypage. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; b. Choosing the "**Advance Withdrawal Procedure**" button pops up this message.
 
 ![advance withdrawal](https://i.gyazo.com/eb33d9de65592854b15d38cac76d0c72.png)
-> **Controller Name:** `/account/deactivation`
+> **Controller Name:** `AccountDeactivationController`
 
-> **Routes:** `/login`
-
-> **Table_Name:** ``
-
+> **Routes:** `/account/deactivation`
 
 5. Clicking the **"Withdraw"** button will pop up a display message: 
 
 ![complete withdrawal](https://i.gyazo.com/c04581f6c777f93c0dbfbe749f0eaf67.png)
-> **Controller Name:** `account/deactivation/complete`
-> **Routes:** `/login`
+> **Controller Name:** `AccountDeactivationController/complete`
 
-> **Table_Name:** ``
+> **Routes:** `/account/deactivation/complete/*`
 
 <br>
 
 </a>
-
 
 ***
 ***
@@ -539,11 +518,9 @@ The re-registration or re-enrollment page allows previous **NativeCamp** members
 
 <br>
 
-> **Controller Name:** `reregister`
+> **Controller Name:** `ReregisterController/index`
 
-> **Routes:** `/login`
-
-> **Table_Name:** ``
+> **Routes:** `/reregister`
 
 
 |  Mail Address Conditions  |   Display Messages |
@@ -587,6 +564,8 @@ There are two (2) kinds of credit card for the re-enrolled users: **(Registered 
 **<li>Registered Credit Card</li>**
 
 ![registered credit card](https://i.gyazo.com/b86762712c9f8c113d55e3959d26a403.png)
+> **Controller Name:** `PaymentController`
+
 
 <sup>(If the users agree on using the registered card, they'll only have to click the next button.)</sup>
 
@@ -595,6 +574,7 @@ There are two (2) kinds of credit card for the re-enrolled users: **(Registered 
 **<li>New Credit Card</li>**
 
 ![new credit card](https://i.gyazo.com/274b1ebdbbad8c7e04b9182a6255dfcc.png)
+> **Controller Name:** `PaymentController`
 
 <sup>(Clicking the new credit card [radio button](https://www.google.com/search?q=radio+button+define&oq=radio+button+define&aqs=chrome..69i57j0l5.2593j0j7&sourceid=chrome&ie=UTF-8/ "radio button define") will prompt the user to input new credit card information.)</sup>
 
@@ -616,7 +596,6 @@ Since these questions are deemed necessary and important, users need to provide 
 
 ![part 2 questionnaire](https://i.gyazo.com/c3588d02e5ccde1c09e549ef57383d29.png)
 
-/register/questionnaire  
 
 </a>
 
@@ -629,11 +608,9 @@ The lesson environment check is performed to determine whether the devices (brow
 
 ![lesson environment check ](https://i.gyazo.com/ae3ca2b2f90731a97fa9b737972c512b.png)
 
-> **Controller Name:** `test_connect`
+> **Controller Name:** `TestConnectController`
 
-> **Routes:** `/login`
-
-> **Table_Name:** ``
+> **Routes:** `/test_connect`
 
 </a>
 
@@ -646,6 +623,8 @@ The lesson environment check is performed to determine whether the devices (brow
 Upon completion of the three stages of registration, users will be ask to input the correct values on both the **_country_** and the **_phone number_** fields. Once they've enrolled a valid phone number (which follows their country code), they will be ask to enter the authentication number next. 
 
 ![request sms auth](https://i.gyazo.com/6346acba7b3b54e5c434bbf487910911.png)
+
+> **Controller Name:** `SmsAuthController`
 
 _<li>If phone number is already registered, an error message is displayed:</li>_ `"The phone number is already registered. If you would like to rejoin as a member before, please contact us from the inquiry"`
 

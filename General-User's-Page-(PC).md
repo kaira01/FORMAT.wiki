@@ -23,8 +23,21 @@ The first step in having a **NativeCamp** account is to fill up the necessary de
 
 ![account](https://i.gyazo.com/94cf533fda1998cc32e675d8a32836ee.png)
 
-> **Controller Name:** `register` 
+> **Controller Name:** `RegisterController/create_account` 
 
+> **Routes:** `/register`
+
+> **Table_Name:** `User`
+
+     |     Columns       | 
+     |-------------------|
+     | email             |  
+     | password          |  
+     | email_confirm     |  
+     | password_confirm  | 
+
+
+ 
 <br>
 
 [Native Camp Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;[About Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
@@ -66,7 +79,11 @@ After completing the first stage, the second step requires the users to input th
 
 <br>
 
-> **Controller Name:** `register/profile_input`
+> **Controller Name:** `RegisterController/profile_input` 
+
+> **Routes:** `/register/user_info`
+
+> **Table_Name:** ``
 
 <br>
 
@@ -96,7 +113,11 @@ This page shows a message that gives 7-day free trial for first time users. When
 
 ![free trial registration](https://i.gyazo.com/7514b75c64390f6db326fbdb3605908c.png)
 
-> **Controller Name:** `register/credit_form`
+> **Controller Name:** `RegisterController/credit_form` 
+
+> **Routes:** `/register/credit`
+
+> **Table_Name:** ``
 
 <br>
 
@@ -165,7 +186,9 @@ This is the main login page which will ask a user for a valid mail address and p
 
 <br>
 
-> **Controller Name:** `login` 
+> **Controller Name:** `LoginController`
+> **Routes:** `/login`
+ 
 
 <br>
 

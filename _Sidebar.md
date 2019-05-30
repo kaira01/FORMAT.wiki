@@ -64,6 +64,23 @@
 
 
 ***
+
+<details>
+
+<summary><b>Account Deactivation</b></summary>
+
+<br>
+
+<summary>
+
+[a. Steps on Withdrawing Account](#account-deactivation)
+
+</summary>
+
+</details>
+
+***
+
  
 <details>
 

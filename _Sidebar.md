@@ -27,6 +27,14 @@
 
 </summary>
 
+<br>
+
+<summary>
+
+[d. Notice](#notice)
+
+</summary>
+
 </details>
 
 

@@ -29,12 +29,12 @@ The first step in having a **NativeCamp** account is to fill up the necessary de
 
 > **Table_Name:** `User`
 
-     |     Columns       | 
-     |-------------------|
-     | email             |  
-     | password          |  
-     | email_confirm     |  
-     | password_confirm  | 
+                   |     Columns       | 
+                   |-------------------|
+                   | email             |  
+                   | password          |  
+                   | email_confirm     |  
+                   | password_confirm  | 
 
 
  
@@ -83,7 +83,15 @@ After completing the first stage, the second step requires the users to input th
 
 > **Routes:** `/register/user_info`
 
-> **Table_Name:** ``
+> **Table_Name:** `User`
+
+                   |     Columns       | 
+                   |-------------------|
+                   | nickname          |  
+                   | birthday          |  
+                   | gender            |  
+
+
 
 <br>
 
@@ -117,7 +125,6 @@ This page shows a message that gives 7-day free trial for first time users. When
 
 > **Routes:** `/register/credit`
 
-> **Table_Name:** ``
 
 <br>
 
@@ -128,6 +135,16 @@ In order to continue using **NativeCamp** and to enjoy its privileges, users hav
 <br>
 
 ![Credit Card Information](https://i.gyazo.com/f4381a4a40ea9ef1283813199b3821a6.png)
+
+> **Table_Name:** `ZPaymentFullLogs`
+
+                   |     Columns       | 
+                   |-------------------|
+                   | ZeusTokenValue    |  
+                   | cardnumber        |  
+                   | expmm             |  
+                   | expyy             |  
+                   | username          |  
 
 | Conditions  |   Display Messages |
 |---	|---	|
@@ -145,7 +162,7 @@ In order to continue using **NativeCamp** and to enjoy its privileges, users hav
 
 <br>
 
-- [x] **I agree** - by clicking this, the user can continue and can register for free for 7 days. 
+- [x] **I agree** - by ticking this, the user can continue and can register for free for 7 days. 
 
 <br>
 
@@ -155,23 +172,64 @@ _<li>The screenshot below provides an information as to why users have to input 
 
 <br>
 
+After completing the three stages, these messages will display: 
+
+![notice to user](https://i.gyazo.com/6442772a591509e2c4e0b8494506cc3e.png )  
+
+![registration complete](https://i.gyazo.com/7bab5ece94a0378d8d1f88bb519e2e76.png)
 
 ***
+</a>
 
-&nbsp;&nbsp; _**Notices:**_  <sup>(these will show up after finishing the registration)</sup>
+<a name="notice">
 
-![500 ooins](https://i.gyazo.com/d1b60311e7c9b52cd14bbb7c4b297bee.png)
-_**<li>Bonus Coins</li>**_
+## d. Notices
+
+Before user can gain access on his/her page, notices are displayed first. 
+
+<img src="https://i.gyazo.com/d1b60311e7c9b52cd14bbb7c4b297bee.png" align=left width=450>
 
 <br>
+<br>
+<br>
 
-![welcome to NC](https://i.gyazo.com/9d09408346ac570abe33ea2a14a73556.png)
-_<li>**Introduction Page**</li>_
+:arrow_forward: _Bonus coins are awarded for first-time users which they can use for booking a lesson. Clicking the **"ok"** button proceeds the user to the next notice_
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<img src="https://i.gyazo.com/fb856f1e33083f2984c075ef895a078b.png" align=left width=450>
+
+<br>
+<br>
+<br>
+
+:arrow_forward: _This is the introductory message for the first-time users. It also explains the process, so users will gain idea on what **NC** is about_
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+Following that, users will be ask to answer few questions. This is when [Questionnaire](https://github.com/kaira01/FORMAT/wiki/General-User's-Page-(PC)#questionnaire) comes next. 
 
 </a>
 
 ***
-
 ***
 
 # STUDENT'S LOGIN
@@ -187,8 +245,16 @@ This is the main login page which will ask a user for a valid mail address and p
 <br>
 
 > **Controller Name:** `LoginController`
+
 > **Routes:** `/login`
- 
+
+> **Table_Name:** `User`
+
+                   |     Columns       | 
+                   |-------------------|
+                   | email             |  
+                   | password          |  
+                
 
 <br>
 
@@ -213,7 +279,20 @@ _<li>The following displays the important conditions which will allow the users 
 _<li>For users who have forgotten their passwords, a link is provided which will be directed in here</li>_
 
 ![forgot password](https://i.gyazo.com/24e9631f7a661c9ced59a431680bb24d.png)
-> **Controller Name:** `forgot`
+> **Controller Name:** `ForgotController`
+
+> **Routes:** `/forgot/activate/:code`
+
+> **Table_Name:** `User`
+
+                   |     Columns       | 
+                   |-------------------|
+                   | email_confirm     |  
+                   | status            |  
+                   | id                |  
+
+
+
 
 <br>
 
@@ -234,9 +313,13 @@ Inputting the correct mail address and clicking the **send** button will trigger
 _<li>For users who have forgotten their mail address, a link is provided which will be directed in here</li>_
 
 ![forgot mail address](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)
-> **Controller Name:** `cs`
+> **Controller Name:** `CsController`
+
+> **Routes:** `/cs/*`
 
 <br>
+
+***
 
 This is the customer service/inquiry page that will help the users answer their questions. Clicking any of the links will direct the users to a new page which will prompt them to write their concerns. _(Refer to the example below)_
 
@@ -263,7 +346,11 @@ In this page, enrolled users can now access the page with _/mypage_ as the defau
 
 ![Korean Page](https://i.gyazo.com/9f423576d726f9baa161afa9b91cc047.png)
 
-> **Controller Name:** `login/for_foreigners`
+> **Controller Name:** `LoginController/for_foreigners`
+
+> **Routes:** `/login`
+
+> **Table_Name:** ``
 
 <br>
 
@@ -273,7 +360,12 @@ In this page, enrolled users can now access the page with _/mypage_ as the defau
 
 ![Thailand Users](https://i.gyazo.com/2127ec07c4ef35f880545111ff5fdf12.png)
 
-> **Controller Name:** `login/for_foreigners`
+> **Controller Name:** `LoginController/for_foreigners`
+
+> **Routes:** `/login`
+
+> **Table_Name:** ``
+
 </a>
 
 <br>
@@ -294,6 +386,10 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 > **Controller Name:** `mypage`
 
+> **Routes:** `/login`
+
+> **Table_Name:** ``
+
 ***
 
 <br>
@@ -304,6 +400,10 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 > **Controller Name:** `user/login`
 
+> **Routes:** `/login`
+
+> **Table_Name:** ``
+
 ***
 
 <br>
@@ -313,6 +413,10 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 ![Withdrawn Users](https://i.gyazo.com/fe82388fbfbc9573992aaff42f89acd9.png)
 
 > **Controller Name:** `user/login`
+
+> **Routes:** `/login`
+
+> **Table_Name:** ``
 
 <br>
 
@@ -334,6 +438,10 @@ Here are some factors that users have to be mindful of:
 
 > **Controller Name:** `mypage`
 
+> **Routes:** `/login`
+
+> **Table_Name:** ``
+
 ***
 
 <br>
@@ -353,6 +461,10 @@ Here are some factors that users have to be mindful of:
 ![Family Users](https://i.gyazo.com/31c9d043ac34f54160ec33d2db1efd24.png)
 
 > **Controller Name:** `mypage`
+
+> **Routes:** `/login`
+
+> **Table_Name:** ``
 
 </a>
 
@@ -392,11 +504,18 @@ Deactivating account follows some steps. Here are the important things that user
 ![advance withdrawal](https://i.gyazo.com/eb33d9de65592854b15d38cac76d0c72.png)
 > **Controller Name:** `/account/deactivation`
 
+> **Routes:** `/login`
+
+> **Table_Name:** ``
+
 
 5. Clicking the **"Withdraw"** button will pop up a display message: 
 
 ![complete withdrawal](https://i.gyazo.com/c04581f6c777f93c0dbfbe749f0eaf67.png)
 > **Controller Name:** `account/deactivation/complete`
+> **Routes:** `/login`
+
+> **Table_Name:** ``
 
 <br>
 
@@ -421,6 +540,10 @@ The re-registration or re-enrollment page allows previous **NativeCamp** members
 <br>
 
 > **Controller Name:** `reregister`
+
+> **Routes:** `/login`
+
+> **Table_Name:** ``
 
 
 |  Mail Address Conditions  |   Display Messages |
@@ -493,6 +616,8 @@ Since these questions are deemed necessary and important, users need to provide 
 
 ![part 2 questionnaire](https://i.gyazo.com/c3588d02e5ccde1c09e549ef57383d29.png)
 
+/register/questionnaire  
+
 </a>
 
 <a name="lesson-environment-check">
@@ -505,6 +630,10 @@ The lesson environment check is performed to determine whether the devices (brow
 ![lesson environment check ](https://i.gyazo.com/ae3ca2b2f90731a97fa9b737972c512b.png)
 
 > **Controller Name:** `test_connect`
+
+> **Routes:** `/login`
+
+> **Table_Name:** ``
 
 </a>
 
@@ -574,6 +703,10 @@ If there are announcements, they are usually displayed here and can be :heavy_ch
 ![announce](https://i.gyazo.com/1b917342c7d04d0038d0369b1d26d1e4.png)
 
 > **Controller Name:** `announce`
+
+> **Routes:** `/login`
+
+> **Table_Name:** ``
 
 > **Table Name:** `Announce JOIN NotificationsRead` / **Columns:** `Announce.id , Announce.title , Announce.disp_date , NotificationsRead.*` <sup>(_The .* in NotificationsRead.* signifies all. It means that in NotificationsRead table, all the columns are included_)</sup>
 

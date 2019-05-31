@@ -27,17 +27,6 @@ The first step in having a **NativeCamp** account is to fill up the necessary de
 
 > **Routes:** `/register`
 
-> **Table_Name:** `User`
-
-                   |     Columns       | 
-                   |-------------------|
-                   | email             |  
-                   | password          |  
-                   | email_confirm     |  
-                   | password_confirm  | 
-
-
- 
 <br>
 
 [Native Camp Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;[About Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
@@ -83,15 +72,6 @@ After completing the first stage, the second step requires the users to input th
 
 > **Routes:** `/register/user_info`
 
-> **Table_Name:** `User`
-
-                   |     Columns       | 
-                   |-------------------|
-                   | nickname          |  
-                   | birthday          |  
-                   | gender            |  
-
-
 
 <br>
 
@@ -136,15 +116,11 @@ In order to continue using **NativeCamp** and to enjoy its privileges, users hav
 
 ![Credit Card Information](https://i.gyazo.com/f4381a4a40ea9ef1283813199b3821a6.png)
 
-> **Table_Name:** `ZPaymentFullLogs`
+> **Controller Name:** `RegisterController/credit_form_process` 
 
-                   |     Columns       | 
-                   |-------------------|
-                   | ZeusTokenValue    |  
-                   | cardnumber        |  
-                   | expmm             |  
-                   | expyy             |  
-                   | username          |  
+> **Routes:** `/register/credit`
+
+<br>
 
 | Conditions  |   Display Messages |
 |---	|---	|
@@ -175,8 +151,12 @@ _<li>The screenshot below provides an information as to why users have to input 
 After completing the three stages, these messages will display: 
 
 ![notice to user](https://i.gyazo.com/6442772a591509e2c4e0b8494506cc3e.png )  
+> **Controller Name:** `RegisterController/notice_to_user` 
+
 
 ![registration complete](https://i.gyazo.com/7bab5ece94a0378d8d1f88bb519e2e76.png)
+> **Controller Name:** `RegisterController/complete` 
+
 
 ***
 </a>
@@ -204,7 +184,7 @@ Before user can gain access on his/her page, notices are displayed first.
 <br>
 <br>
 
-<img src="https://i.gyazo.com/fb856f1e33083f2984c075ef895a078b.png" align=left width=450>
+<img src="https://i.gyazo.com/b719b3dc6ca7c3de64acb39dd2dbebd4.png" align=left width=450>
 
 <br>
 <br>
@@ -247,15 +227,7 @@ This is the main login page which will ask a user for a valid mail address and p
 > **Controller Name:** `LoginController`
 
 > **Routes:** `/login`
-
-> **Table_Name:** `User`
-
-                   |     Columns       | 
-                   |-------------------|
-                   | email             |  
-                   | password          |  
-                
-
+           
 <br>
 
 _<li>The following displays the important conditions which will allow the users to gain access on their account.</li>_ 
@@ -282,14 +254,6 @@ _<li>For users who have forgotten their passwords, a link is provided which will
 > **Controller Name:** `ForgotController`
 
 > **Routes:** `/forgot/activate/:code`
-
-> **Table_Name:** `User`
-
-                   |     Columns       | 
-                   |-------------------|
-                   | email_confirm     |  
-                   | status            |  
-                   | id                |  
 
 
 <br>
@@ -499,6 +463,16 @@ Deactivating account follows some steps. Here are the important things that user
 
 <br>
 
+Before users can withdraw, they can decide whether to enroll on a campaign or proceed to the withdrawal procedure. Clicking the **join a campaign** button will complete the operation of campaign. 
+
+![notice before withdrawal](https://i.gyazo.com/bb0f9ef2f19b4bb449e9f7818d7b54c9.png)
+
+
+![deactivation campaign](https://i.gyazo.com/8caefa0bad78a8591f57521ad6a6fefc.png)
+> **Controller Name:** `AccountDeactivationController/campaign_complete`
+
+> **Routes:** `/account/deactivation/campaign_complete`
+
 </a>
 
 ***
@@ -518,7 +492,7 @@ The re-registration or re-enrollment page allows previous **NativeCamp** members
 
 <br>
 
-> **Controller Name:** `ReregisterController/index`
+> **Controller Name:** `ReregisterController`
 
 > **Routes:** `/reregister`
 
@@ -539,6 +513,10 @@ The re-registration or re-enrollment page allows previous **NativeCamp** members
 <br>
 
 [for those who have forgotten their password](https://i.gyazo.com/24e9631f7a661c9ced59a431680bb24d.png)
+> **Controller Name:** `ForgotController`
+
+> **Routes:** `/forgot/activate/:code`
+
 
 Here are conditions for forgotten password:
 
@@ -564,7 +542,6 @@ There are two (2) kinds of credit card for the re-enrolled users: **(Registered 
 **<li>Registered Credit Card</li>**
 
 ![registered credit card](https://i.gyazo.com/b86762712c9f8c113d55e3959d26a403.png)
-> **Controller Name:** `PaymentController`
 
 
 <sup>(If the users agree on using the registered card, they'll only have to click the next button.)</sup>
@@ -574,7 +551,6 @@ There are two (2) kinds of credit card for the re-enrolled users: **(Registered 
 **<li>New Credit Card</li>**
 
 ![new credit card](https://i.gyazo.com/274b1ebdbbad8c7e04b9182a6255dfcc.png)
-> **Controller Name:** `PaymentController`
 
 <sup>(Clicking the new credit card [radio button](https://www.google.com/search?q=radio+button+define&oq=radio+button+define&aqs=chrome..69i57j0l5.2593j0j7&sourceid=chrome&ie=UTF-8/ "radio button define") will prompt the user to input new credit card information.)</sup>
 
@@ -595,6 +571,7 @@ Since these questions are deemed necessary and important, users need to provide 
 ![part 1 questionnaire](https://i.gyazo.com/00e657388a458ab8f8b93954dbb02702.png)
 
 ![part 2 questionnaire](https://i.gyazo.com/c3588d02e5ccde1c09e549ef57383d29.png)
+> **Controller Name:** `RegisterController/quiz`
 
 
 </a>
@@ -608,9 +585,9 @@ The lesson environment check is performed to determine whether the devices (brow
 
 ![lesson environment check ](https://i.gyazo.com/ae3ca2b2f90731a97fa9b737972c512b.png)
 
-> **Controller Name:** `TestConnectController`
+> **Controller Name:** `TestConnectController/registerConnect`
 
-> **Routes:** `/test_connect`
+> **Routes:** `/test_connect/register-connect`
 
 </a>
 
@@ -624,7 +601,9 @@ Upon completion of the three stages of registration, users will be ask to input 
 
 ![request sms auth](https://i.gyazo.com/6346acba7b3b54e5c434bbf487910911.png)
 
-> **Controller Name:** `SmsAuthController`
+> **Controller Name:** `SmsAuthController/send`
+
+> **Routes:** `/sms_auth/send` 
 
 _<li>If phone number is already registered, an error message is displayed:</li>_ `"The phone number is already registered. If you would like to rejoin as a member before, please contact us from the inquiry"`
 
@@ -652,6 +631,10 @@ _<li>If phone number is already registered, an error message is displayed:</li>_
 If the number they've provided is correct, chances are they will receive a confirmation number which they will input before they can start a lesson. 
 
 ![enter auth number](https://i.gyazo.com/3f3aaf1d6af0cf8bb420acdf3f4f0f77.png)
+> **Controller Name:** `SmsAuthController/auth`
+
+> **Routes:** `/sms_auth/auth` 
+
 
 _<li>If the authentication code turns out incorrect, the display message is:</li>_ `"※ Please enter the authentication code." ("※認証コードを入力してください。")`
 
@@ -681,14 +664,7 @@ If there are announcements, they are usually displayed here and can be :heavy_ch
 
 ![announce](https://i.gyazo.com/1b917342c7d04d0038d0369b1d26d1e4.png)
 
-> **Controller Name:** `announce`
-
-> **Routes:** `/login`
-
-> **Table_Name:** ``
-
-> **Table Name:** `Announce JOIN NotificationsRead` / **Columns:** `Announce.id , Announce.title , Announce.disp_date , NotificationsRead.*` <sup>(_The .* in NotificationsRead.* signifies all. It means that in NotificationsRead table, all the columns are included_)</sup>
-
+> **Controller Name:** `AnnounceController/allRead`
 
 </a>
 
@@ -698,9 +674,6 @@ If there are announcements, they are usually displayed here and can be :heavy_ch
 
 _No important announcements as of now_
 
-> **Controller Name:** `announce`
-
-> **Table Name:** `Announce` / **Columns:** `Announce.id , Announce.title , Announce.contents , Announce.title as title_ja , Announce.contents as contents_ja` 
 
 </a>
 
@@ -720,22 +693,18 @@ As of May 28,2019 4:36 PM (Philippines Standard Time), there are 8 banners, four
 &nbsp; **_i. Regular Banners_**
 
 ![family plan](https://i.gyazo.com/843755ebf563321b6044db3c6e5c8f8d.png) 
-> **Controller Name:** `plan/family`
 
 <br>
 
 ![e station](https://i.gyazo.com/89f12cd832d6338ef537367f450a4cef.png)
-> **Controller Name:** `e-station`
 
 <br>
 
 ![side by side ](https://i.gyazo.com/28e889347cedf646d7fa3818ef2606f7.png)
-> **Controller Name:** `text_description/side_by_side`
 
 <br>
 
 ![let's go kids](https://i.gyazo.com/0c862d699bb7bc8dab9188fa1d7ce96d.png)
-> **Controller Name:** `text_description_kids`
 
 <br>
 
@@ -745,22 +714,18 @@ As of May 28,2019 4:36 PM (Philippines Standard Time), there are 8 banners, four
 
 
 ![coin campaign](https://i.gyazo.com/5441569cd2201f9c0616fdf205a02e32.png)
-> **Controller Name:** `campaign/coin`
 
 <br>
 
 ![popular teacher campaign](https://i.gyazo.com/eaac46f7d44de9fdfd80eda80ff7922b.png)
-> **Controller Name:** `campaign/free-popular_teacher`
 
 <br>
 
 ![global lesson campaign ](https://i.gyazo.com/95858510e4ae7fbb0000797087315615.png)
-> **Controller Name:** `campaign/global_lesson`
 
 <br>
 
 ![invite friends campaign](https://i.gyazo.com/dbc23d91a7d9e67b068f17bb07b6bba2.png)
-> **Controller Name:** `campaign/invite_friends`
 
 </a>
 
@@ -772,6 +737,5 @@ This is where students can search for available teachers. Results are filtered b
 
 ![search teacher](https://i.gyazo.com/360a3b7535c53287a0fae5c1ae19110f.png)
 
-> **Controller Name:** `mypage`
 
 </a>

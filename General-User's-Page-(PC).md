@@ -672,8 +672,7 @@ If there are announcements, they are usually displayed here and can be :heavy_ch
 
 ## b. Important Announcements 
 
-_No important announcements as of now_
-
+![important announcement](https://i.gyazo.com/c716e3f683c7fbea32527721849ce0f6.png)
 
 </a>
 

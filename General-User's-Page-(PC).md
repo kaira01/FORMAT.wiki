@@ -27,6 +27,9 @@ The first step in having a **NativeCamp** account is to fill up the necessary de
 
 > **Routes:** `/register`
 
+>  [Table ](https://github.com/kaira01/FORMAT/wiki/Tables#users)
+
+
 <br>
 
 [Native Camp Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;[About Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
@@ -72,6 +75,7 @@ After completing the first stage, the second step requires the users to input th
 
 > **Routes:** `/register/user_info`
 
+> [Table](https://github.com/kaira01/FORMAT/wiki/Tables#users)
 
 <br>
 
@@ -119,6 +123,8 @@ In order to continue using **NativeCamp** and to enjoy its privileges, users hav
 > **Controller Name:** `RegisterController/credit_form_process` 
 
 > **Routes:** `/register/credit`
+
+> [Table](https://github.com/kaira01/FORMAT/wiki/Tables#z-paymentfull-logs)
 
 <br>
 
@@ -227,6 +233,9 @@ This is the main login page which will ask a user for a valid mail address and p
 > **Controller Name:** `LoginController`
 
 > **Routes:** `/login`
+
+>  [Table ](https://github.com/kaira01/FORMAT/wiki/Tables#users)
+
            
 <br>
 
@@ -248,13 +257,16 @@ _<li>The following displays the important conditions which will allow the users 
 
 <br>
 
-_<li>For users who have forgotten their passwords, a link is provided which will be directed in here</li>_
 
+***
+
+<a name="forgotten-passwords">
+
+_<li>For users who have forgotten their passwords, a link is provided which will be directed in here</li>_
 ![forgot password](https://i.gyazo.com/24e9631f7a661c9ced59a431680bb24d.png)
 > **Controller Name:** `ForgotController`
 
-> **Routes:** `/forgot/activate/:code`
-
+>  [Table ](https://github.com/kaira01/FORMAT/wiki/Tables#users)
 
 <br>
 
@@ -263,6 +275,35 @@ _<li>For users who have forgotten their passwords, a link is provided which will
 |_mail address format is incorrect_ | "The format of the e-mail address is incorrect or contains invalid characters." |
 |_inexisting account_ |"The account was not found in the information entered. Please check again.") |
 
+<br>
+
+_<li>By clicking the **send** button, users will proceed to the forgot/sent page.</li>_ 
+![forgot sent](https://i.gyazo.com/019d67d8430e35cf7734e5961cb2eebc.png)
+> **Controller Name:** `ForgotController/sent`
+
+<br>
+
+_<li>The user needs to check his/her email for a message that has the activation link. Clicking the link will direct proceeds the user to a new page in which a new password is required.</li>_
+![forgot change pass](https://i.gyazo.com/bed9da58e71bf157bf1e9c9015d74832.png)
+
+<br>
+
+_<li>If there are mistakes on the new password or password confirmation, the system returns this output</li>_
+![forgot activate](https://i.gyazo.com/4d128619af31a6befdcaf2c850968196.png)
+> **Controller Name:** `ForgotController/activated`
+> **Routes:** `/forgot/activate/:code`
+
+<br>
+
+_<li>Else, the user completes the process of having a new password</li>_
+![forgot complete](https://i.gyazo.com/675f4fdf795431674749d421a1dd6890.png)
+> **Controller Name:** `ForgotController/complete`
+
+<br>
+
+</a>
+
+***
 
 [Native Camp Members Support Center](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)
 
@@ -291,8 +332,6 @@ This is the customer service/inquiry page that will help the users answer their 
 
 
 ***
-
-
 </a>
 
 <a name="login-foreign-users">
@@ -454,6 +493,9 @@ Deactivating account follows some steps. Here are the important things that user
 
 > **Routes:** `/account/deactivation`
 
+> [Table](https://github.com/kaira01/FORMAT/wiki/Tables#users-deactivation-enquates)
+
+
 5. Clicking the **"Withdraw"** button will pop up a display message: 
 
 ![complete withdrawal](https://i.gyazo.com/c04581f6c777f93c0dbfbe749f0eaf67.png)
@@ -496,6 +538,8 @@ The re-registration or re-enrollment page allows previous **NativeCamp** members
 
 > **Routes:** `/reregister`
 
+>  [Table ](https://github.com/kaira01/FORMAT/wiki/Tables#users)
+
 
 |  Mail Address Conditions  |   Display Messages |
 |---	|---	|
@@ -512,7 +556,9 @@ The re-registration or re-enrollment page allows previous **NativeCamp** members
 
 <br>
 
-[for those who have forgotten their password](https://i.gyazo.com/24e9631f7a661c9ced59a431680bb24d.png)
+[for those who have forgotten their password](#forgotten-passwords)
+
+
 > **Controller Name:** `ForgotController`
 
 > **Routes:** `/forgot/activate/:code`
@@ -605,6 +651,8 @@ Upon completion of the three stages of registration, users will be ask to input 
 
 > **Routes:** `/sms_auth/send` 
 
+> [Table](https://github.com/kaira01/FORMAT/wiki/Tables#phone-sms-auth)
+
 _<li>If phone number is already registered, an error message is displayed:</li>_ `"The phone number is already registered. If you would like to rejoin as a member before, please contact us from the inquiry"`
 
 <br>
@@ -665,6 +713,8 @@ If there are announcements, they are usually displayed here and can be :heavy_ch
 ![announce](https://i.gyazo.com/1b917342c7d04d0038d0369b1d26d1e4.png)
 
 > **Controller Name:** `AnnounceController/allRead`
+
+> [Table 1](https://github.com/kaira01/FORMAT/wiki/Tables#announces) `JOIN` [Table 2](https://github.com/kaira01/FORMAT/wiki/Tables#notifications-read)
 
 </a>
 
@@ -735,7 +785,7 @@ As of May 28,2019 4:36 PM (Philippines Standard Time), there are 8 banners, four
 This is where students can search for available teachers. Results are filtered based on the chosen criteria. Teacher's status are also displayed which will help the students decide eventually. 
 
 ![search teacher](https://i.gyazo.com/360a3b7535c53287a0fae5c1ae19110f.png)
-> **Controller Name:** `MyPageController/teacherReserveList`
+> **Controller Name:** `MyPageController/teacherReserveList'`
 
 > **Routes:** `/mypage/teacherReserveList/*`
 

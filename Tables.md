@@ -42,7 +42,7 @@
 | double_check_flg |  int (2)| default value is 0; use to check condition/s  |
 | email |  varchar (100) | enrolled email address (gmail, yahoo, etc.) |
 | fail_flg |  int (2) |default value is 0; use to check condition/s   |
-| gender |   char (1) | consists of 3 values (male, female, other)   |
+| gender |   char (1) | has 3 values (male, female, other)   |
 | hash |   varchar (50)  | generates a hash value  |
 | hash16|  varchar (16) | returns 16 bits  |
 | id |  int (11) | auto-increment; user's member ID (ex. 1234)  |
@@ -53,11 +53,13 @@
 | next_charge_date |  datetime | sets the datetime value for next month  |
 | nickname|    varchar (50)  | user's chosen nickname   |
 | notify_settlement_email |  varchar (100)| used in condition/s  |
-| parent_id |  int (11) |parent's/representative's ID; contains numeric values  |
+| parent_id |  int (11) | parent's/representative's ID; contains numeric values  |
 | password |    varchar (255)  | user's chosen password   |
 | platform |  int (2) | user's device; (0 for PCLP, 1 for SPLP, 2 for iPhoneApp, 3 for AndroidApp) |
 | settlement_currency_id |  int (11) | sets ID for settlement currency  |
 | status |  char (1) | user's current status (0 for temporary, 1 for member and 9 for deactivated users)   |
+| timezone_id|  int(11)| gets the timezone id; returns numeric values   |
+
 
 </a>
 
@@ -101,6 +103,7 @@
 |----------|:-------------:|------:|
 | code |  varchar (4) | country code (ex. AF for Afghanistan )|
 | country_name |   varchar (50)  | name of chosen country  |
+
 
 </a>
 

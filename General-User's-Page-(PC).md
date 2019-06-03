@@ -735,6 +735,10 @@ As of May 28,2019 4:36 PM (Philippines Standard Time), there are 8 banners, four
 This is where students can search for available teachers. Results are filtered based on the chosen criteria. Teacher's status are also displayed which will help the students decide eventually. 
 
 ![search teacher](https://i.gyazo.com/360a3b7535c53287a0fae5c1ae19110f.png)
+> **Controller Name:** `MyPageController/teacherReserveList`
+
+> **Routes:** `/mypage/teacherReserveList/*`
+
 
 
 </a>

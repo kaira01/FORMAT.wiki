@@ -558,21 +558,6 @@ The re-registration or re-enrollment page allows previous **NativeCamp** members
 
 [for those who have forgotten their password](#forgotten-passwords)
 
-
-> **Controller Name:** `ForgotController`
-
-> **Routes:** `/forgot/activate/:code`
-
-
-Here are conditions for forgotten password:
-
-| Conditions  |   Display Messages |
-|---	|---	|
-|_mail address format is incorrect_ | "The format of the e-mail address is incorrect or contains invalid characters." |
-|_inexisting account_ |"The account was not found in the information entered. Please check again.") |
-
-<br>
-
 [Native Camp Members Support Center](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)
 
 <br>

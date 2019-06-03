@@ -26,7 +26,8 @@
 ***
 
 
-[](#users)
+<a name="users">
+
 > **Table_Name:** `users`
 
 | Column |      Data Type |  Description |
@@ -59,11 +60,12 @@
 | settlement_currency_id |  int (11) | sets ID for settlement currency  |
 | status |  char (1) | user's current status (0 for temporary, 1 for member and 9 for deactivated users)   |
 
-
+</a>
 
 
 ***
-[](#z-paymentfull-logs)
+<a name= "z-paymentfull-logs">
+
 > **Table_Name:** `z_payment_full_logs`
 
 | Columns|      Data Type |  Description |
@@ -76,10 +78,12 @@
 | telno|    int (11)  |  enrolled tel/cellphone number |
 | username|   varchar (50)  | card holder's name  |
 
+</a>
 
 ***
 
-[](#payments)
+<a name= "payments">
+
 > **Table_Name:** `payments`
 
 | Columns|      Data Type |  Description |
@@ -87,9 +91,11 @@
 | user_id |  int (11) | users ID; contains numeric values  |
 | form_type |    int (11)  | used in condition/s   |
 
+</a>
 
 ***
-[](#country-codes)
+<a name="country-codes">
+
 > **Table_Name:** `country_codes`
 
 | Columns|      Data Type |  Description |
@@ -97,10 +103,11 @@
 | code |  varchar (4) | country code (ex. AF for Afghanistan )|
 | country_name |   varchar (50)  | name of chosen country  |
 
+</a>
 
 ***
 
-[](#lesson-onairs-logs)
+<a name= "lesson-onairs-logs">
 
 > **Table_Name:** `lesson_onairs_logs`
 
@@ -108,36 +115,47 @@
 |----------|:-------------:|------:|
 | user_id|  int (11) | users ID; contains numeric values  |
 
+</a>
+
 
 ***
-[](#users-deactivation-enquates)
+<a name="users-deactivation-enquates">
+
 > **Table_Name:** `users_deactivation_enquates`
 
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
 | user_id|  int (11) | users ID; contains numeric values  |
 
+</a>
 
 ***
-[](#family-plan-lists)
+
+<a name= "family-plan-lists">
+
 > **Table_Name:** `family_plan_lists`
 
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
 | parent_id|  int (11) | parent's/representative's ID; contains numeric values   |
 
+</a>
+
 ***
-[](#phone-sms-auth)
+<a name="phone-sms-auth">
+
 > **Table_Name:** `PhoneSmsAuth`
 
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
 | phone_number |  varchar (64) | consists of numeric values  |
 
+</a>
 
 
 ***
-[](#announces)
+<a name="announces">
+
 > **Table_Name:** `announces`
 
 | Columns|      Data Type |  Description |
@@ -154,9 +172,11 @@
 | status |  char (1)| default value is 0 |
 | title |  varchar(50) | announcement title  |
 
+</a>
 
 ***
-[](#notifications-read)
+<a name="notifications-read">
+
 > **Table_Name:** `notifications_read`
 
 | Columns|      Data Type |  Description |
@@ -171,5 +191,7 @@
 | read_flg|  char (1)| default is 0; values (0 for unread and 1 for read) |
 | seen_flg |  char (1)| default is 0; values (0 for not yet and 1 for seen)  |
 | user_id |  int (11) | users ID; contains numeric values |
+
+</a>
 
 

@@ -1,1 +1,0 @@
-_Updated by [kaira](https://github.com/kaira01) on May 31, 2019 6 PM_

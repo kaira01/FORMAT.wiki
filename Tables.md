@@ -1,4 +1,4 @@
-## Table of Contents 
+## Table Names
 
 [announces](#announces)
 

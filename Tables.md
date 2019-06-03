@@ -43,14 +43,14 @@
 | email |  varchar (100) | enrolled email address (gmail, yahoo, etc.) |
 | fail_flg |  int (2) |default value is 0; use to check condition/s   |
 | gender |   char (1) | consists of 3 values (male, female, other)   |
-| hash |   varchar (50)  | shortens a 'string' value   |
-| hash16|  varchar (16) | returns 16 bits |
-| id |  int (11) | user's member ID (ex. 1234)  |
+| hash |   varchar (50)  | generates a hash value  |
+| hash16|  varchar (16) | returns 16 bits  |
+| id |  int (11) | auto-increment; user's member ID (ex. 1234)  |
 | last_login_time |   datetime  | sets the login log; contains date & time values  |
 | memo |  text | user's memo; contains fixed max size   |
 | monthly_payment |  int (11) | contains numeric values; used in condition/s    |
 | native_language2 |  char (2) | user's native language |
-| next_charge_date |  datetime | sets the datetime value for a month  |
+| next_charge_date |  datetime | sets the datetime value for next month  |
 | nickname|    varchar (50)  | user's chosen nickname   |
 | notify_settlement_email |  varchar (100)| used in condition/s  |
 | parent_id |  int (11) |parent's/representative's ID; contains numeric values  |
@@ -187,8 +187,8 @@
 | modified_ip |  varchar (20)| contains 'string' characters |
 | notif_id |  int (11) |notification ID; contains numeric values |
 | notif_type | int (10)| contains numeric values   |
-| read_flg|  char (1)| default is 0; values (0 for unread and 1 for read) |
-| seen_flg |  char (1)| default is 0; values (0 for not yet and 1 for seen)  |
+| read_flg|  char (1)| default value is 0; values (0 for unread and 1 for read) |
+| seen_flg |  char (1)| default value is 0; values (0 for not yet and 1 for seen)  |
 | user_id |  int (11) | users ID; contains numeric values |
 
 </a>

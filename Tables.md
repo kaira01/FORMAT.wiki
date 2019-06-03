@@ -2,35 +2,35 @@
 
 > **Table_Name:** `users`
 
-| Columns|      Data Type |  Description |
+| Column |      Data Type |  Description |
 |----------|:-------------:|------:|
-| admin_flg |  char (1) |  |
-| api_token |  varchar (50) |  |
-| birthday |    date  |   |
-| bonus_coin_flg |   char (1)|   |
-| card_company |   int (10)|   |
-| charge_flg |  char (1) |  |
-| created |  datetime |  |
-| deactivation_time |  datetime |  |
-| double_check_flg |  int (2)|  |
-| email |  varchar (100) |  |
-| fail_flg |  int (2) |   |
-| gender |   char (1) |   |
-| hash |   varchar (50)  |   |
-| hash16|  varchar (16) |  |
-| id |  int (11) |  |
-| last_login_time |   datetime  |   |
-| memo |  text |   |
-| monthly_payment |  int (11) |   |
-| native_language2 |  char (2) |  |
-| next_charge_date |  datetime |   |
-| nickname|    varchar (50)  |   |
-| notify_settlement_email |  varchar (100)|   |
-| parent_id |  int (11) |  |
-| password |    varchar (255)  |   |
-| platform |  int (2) |  |
-| settlement_currency_id |  int (11) |  |
-| status |  char (1) |  |
+| admin_flg |  char (1) | default value is 0; use to check condition/s  |
+| api_token |  varchar (50) | unique identifiers; used for authentication |
+| birthday |    date  |registered birthdate of user (y/m/d)   |
+| bonus_coin_flg |   char (1)|default value is 0; use to check condition/s |
+| card_company |   int (10)| name of card company provider  |
+| charge_flg |  char (1) |default value is 0; use to check condition/s |
+| created |  datetime | contains current date and time values |
+| deactivation_time |  datetime | contains the date and time of deactivation  |
+| double_check_flg |  int (2)| default value is 0; use to check condition/s  |
+| email |  varchar (100) | enrolled email address (gmail, yahoo, etc.) |
+| fail_flg |  int (2) |default value is 0; use to check condition/s   |
+| gender |   char (1) | consists of 3 values (male, female, other)   |
+| hash |   varchar (50)  | shortens a 'string' value   |
+| hash16|  varchar (16) | returns 16 bits |
+| id |  int (11) | user's member ID (ex. 1234)  |
+| last_login_time |   datetime  | sets the login log; contains date & time values  |
+| memo |  text | user's memo; contains fixed max size   |
+| monthly_payment |  int (11) | contains numeric values; used in condition/s    |
+| native_language2 |  char (2) | user's native language |
+| next_charge_date |  datetime | sets the datetime value for a month  |
+| nickname|    varchar (50)  | user's chosen nickname   |
+| notify_settlement_email |  varchar (100)| used in condition/s  |
+| parent_id |  int (11) |parent's/representative's ID; contains numeric values  |
+| password |    varchar (255)  | user's chosen password   |
+| platform |  int (2) | user's device; (0 for PCLP, 1 for SPLP, 2 for iPhoneApp, 3 for AndroidApp) |
+| settlement_currency_id |  int (11) | sets ID for settlement currency  |
+| status |  char (1) | user's current status (0 for temporary, 1 for member and 9 for deactivated users)   |
 
 
 
@@ -41,13 +41,13 @@
 
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
-| cardnumber |  int (16) |  |
-| email|   varchar (50)  |   |
-| expmm|    int (2)  |   |
-| expyy|    int (2)  |   |
-| money |   int (10)  |   |
-| telno|    int (11)  |   |
-| username|   varchar (50)  |   |
+| cardnumber |  int (16) | users card number |
+| email|   varchar (50)  | email address of the user  |
+| expmm|    int (2)  | Expiry Month   |
+| expyy|    int (2)  | Expiry Year  |
+| money |   int (10)  | consists of numeric values  |
+| telno|    int (11)  |  enrolled tel/cellphone number |
+| username|   varchar (50)  | card holder's name  |
 
 
 ***
@@ -56,8 +56,8 @@
 
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
-| user_id |  int (11) |  |
-| form_type |    int (11)  |   |
+| user_id |  int (11) | users ID; contains numeric values  |
+| form_type |    int (11)  | used in condition/s   |
 
 
 ***
@@ -66,8 +66,8 @@
 
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
-| code |  varchar (4) |  |
-| country_name |   varchar (50)  |   |
+| code |  varchar (4) | country code (ex. AF for Afghanistan )|
+| country_name |   varchar (50)  | name of chosen country  |
 
 
 ***
@@ -76,7 +76,7 @@
 
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
-| user_id|  int (11) |  |
+| user_id|  int (11) | users ID; contains numeric values  |
 
 
 ***
@@ -84,7 +84,7 @@
 
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
-| user_id|  int (11) |  |
+| user_id|  int (11) | users ID; contains numeric values  |
 
 
 ***
@@ -93,7 +93,7 @@
 
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
-| parent_id|  int (11) |  |
+| parent_id|  int (11) | parent's/representative's ID; contains numeric values   |
 
 ***
 
@@ -101,7 +101,7 @@
 
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
-| phone_number |  varchar (64) |  |
+| phone_number |  varchar (64) | consists of numeric values  |
 
 
 
@@ -111,17 +111,17 @@
 
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
-| contents |  text |  |
-| currency_id |  int (11) |  |
-| device_display |  tinyint (2) |  |
-| disp_date |  date |  |
-| end_time |  datetime |  |
-| id |  int (11)|  |
-| kbn |  char (1)|  |
-| language_id |  int (11) |  |
-| start_time |  datetime |  |
-| status |  char (1)|  |
-| title |  varchar(50) |  |
+| contents |  text | announcement contents; contains fixed max size |
+| currency_id |  int (11) | id of currency |
+| device_display |  tinyint (2) | values (0 for both, 1 for PC, 2 for app, 3 for ios, 4 for android app ) |
+| disp_date |  date | displays dates in descending order  |
+| end_time |  datetime | displays date and time in Y-m-d H:i:s format  |
+| id |  int (11)| announce id; sorts in descending order  |
+| kbn |  char (1)| default value is 0 |
+| language_id |  int (11) | contains the language id of a user  |
+| start_time |  datetime |  displays date and time in Y-m-d H:i:s format   |
+| status |  char (1)| default value is 0 |
+| title |  varchar(50) | announcement title  |
 
 
 ***
@@ -130,23 +130,15 @@
 
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
-| id |  int (11) |  |
-| created |  datetime |  |
-| created_ip |  varchar (20) |  |
-| modified|  datetime |  |
-| modified_ip |  varchar (20)|  |
-| notif_id |  int (11) |  |
-| notif_type | int (10)|  |
-| read_flg|  char (1)|  |
-| seen_flg |  char (1)|  |
-| user_id |  int (11) |  |
-
-
-
-
-
-
-
-
+| created |  datetime |contains date and time values  |
+| created_ip |  varchar (20) | contains 'string' characters   |
+| id |  int (11) | auto-increment ; contains numeric values   |
+| modified|  datetime | contains date and time values  |
+| modified_ip |  varchar (20)| contains 'string' characters |
+| notif_id |  int (11) |notification ID; contains numeric values |
+| notif_type | int (10)| contains numeric values   |
+| read_flg|  char (1)| default is 0; values (0 for unread and 1 for read) |
+| seen_flg |  char (1)| default is 0; values (0 for not yet and 1 for seen)  |
+| user_id |  int (11) | users ID; contains numeric values |
 
 

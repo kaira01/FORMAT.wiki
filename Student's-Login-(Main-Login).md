@@ -1,0 +1,110 @@
+***
+[Main Login](#main-login)
+
+[Forgot Passwords](#forgotten-passwords)
+
+***
+
+# STUDENT'S LOGIN
+
+<a name="main-login">
+
+## a. Main Login
+
+This is the main login page which will ask a user for a valid mail address and password before an entry to **NC**. Same with the registration page, there are certain conditions to meet first.
+
+![login page](https://i.gyazo.com/55c90413139eee2babaeb59032569760.png)
+
+<br>
+
+> **Controller Name:** `LoginController`
+
+> **Routes:** `/login`
+
+>  [Table ](https://github.com/kaira01/FORMAT/wiki/Tables#users)
+
+           
+<br>
+
+_<li>The following displays the important conditions which will allow the users to gain access on their account.</li>_ 
+
+| Mail address Conditions  |   Display Messages |
+|---	|---	|
+|_address is empty_ | "Please fill out this field." |
+|_address is incomplete /inexisting /wrong format_ |"There is an error in the email address or password") |
+
+| Password Conditions  |   Display Messages |
+|---	|---	|
+|_password is empty_ | "Please fill out this field." |
+|_password is wrong / incorrect_ |"There is an error in the email address or password" |
+
+<br>
+
+ - [x] **login automatically from now** on allows the system to remember the user's credentials whereas it won't do anything when it's not ticked. 
+
+<br>
+
+</a>
+
+
+***
+
+## Forgot Passwords
+
+<a name="forgotten-passwords">
+
+_<li>For users who have forgotten their passwords, a link is provided which will be directed in here</li>_
+![forgot password](https://i.gyazo.com/24e9631f7a661c9ced59a431680bb24d.png)
+> **Controller Name:** `ForgotController`
+
+>  [Table ](https://github.com/kaira01/FORMAT/wiki/Tables#users)
+
+<br>
+
+| Conditions  |   Display Messages |
+|---	|---	|
+|_mail address format is incorrect_ | "The format of the e-mail address is incorrect or contains invalid characters." |
+|_inexisting account_ |"The account was not found in the information entered. Please check again.") |
+
+<br>
+
+_<li>By clicking the **send** button, users will proceed to the forgot/sent page.</li>_ 
+![forgot sent](https://i.gyazo.com/019d67d8430e35cf7734e5961cb2eebc.png)
+> **Controller Name:** `ForgotController/sent`
+
+<br>
+
+_<li>The user needs to check his/her email for a message that has the activation link. Clicking the link will proceeds the user to a new page in which a new password is required.</li>_
+![forgot change pass](https://i.gyazo.com/bed9da58e71bf157bf1e9c9015d74832.png)
+
+<br>
+
+_<li>If there are mistakes on the new password or password confirmation, the system returns this output</li>_
+![forgot activate](https://i.gyazo.com/4d128619af31a6befdcaf2c850968196.png)
+> **Controller Name:** `ForgotController/activated`
+
+> **Routes:** `/forgot/activate/:code`
+
+<br>
+
+_<li>Else, the user completes the process of having a new password</li>_
+![forgot complete](https://i.gyazo.com/675f4fdf795431674749d421a1dd6890.png)
+> **Controller Name:** `ForgotController/complete`
+
+<br>
+
+
+
+This is the customer service/inquiry page that will help the users answer their questions. Clicking any of the links will direct the users to a new page which will prompt them to write their concerns. _(Refer to the example below)_
+
+![member inquiry](https://i.gyazo.com/bb54cbb30785b12a99868fb12854b7d1.png)
+
+&nbsp; &nbsp; _<sup>* This page will show up when the <u>About registration</u> link is click. *</sup>_
+
+</a>
+
+***
+
+
+
+

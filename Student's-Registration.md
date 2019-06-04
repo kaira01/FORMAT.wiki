@@ -8,6 +8,11 @@
 
 [Notices](#notice)
 
+
+***
+
+<a name="back-to-top">
+
 #  STUDENT'S REGISTRATION
 
 In order to start lessons, new users are highly advised to register and have a **NativeCamp** account. Registering allows them to login the next time they will use the program. Registration consists of three (3) steps:
@@ -20,10 +25,11 @@ In order to start lessons, new users are highly advised to register and have a *
 
 Completing these stages will make a new user an official **NC** student. 
 
+</a>
 
 <a name="create-an-account">
 
-## a. Create an Account 
+## Create an Account 
 
 The first step in having a **NativeCamp** account is to fill up the necessary details on the form.
  
@@ -71,7 +77,7 @@ _<li>Every field is required of the correct format to prevent having any of thes
 
 <a name="user-information">
 
-## b. User Information 
+## User Information 
 
 After completing the first stage, the second step requires the users to input their desired nickname, birthdate and gender. 
 
@@ -107,7 +113,7 @@ Both the _**birthday**_ and _**gender**_ fields are "<u>REQUIRED</u>" otherwise 
 
 ***
 
-## c. Free Trial Registration
+## Free Trial Registration
 
 This page shows a message that gives 7-day free trial for first time users. When the user agrees to the guidelines, they can click the **next** button to start the trial. 
 
@@ -181,7 +187,7 @@ After completing the three stages, these messages will display:
 
 <a name="notice">
 
-## d. Notices
+## Notices
 
 Before user can gain access on his/her page, notices are displayed first. 
 
@@ -226,5 +232,7 @@ Before user can gain access on his/her page, notices are displayed first.
 Following that, users will be ask to answer few questions. This is when [Questionnaire](https://github.com/kaira01/FORMAT/wiki/Questionnaire-and-Pop-up-Modals) comes next. 
 
 </a>
+
+[Back to TOP](#back-to-top)
 
 ***

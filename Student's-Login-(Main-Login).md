@@ -55,9 +55,9 @@ _<li>The following displays the important conditions which will allow the users 
 
 ***
 
-## Forgot Passwords
-
 <a name="forgotten-passwords">
+
+## Forgot Passwords
 
 _<li>For users who have forgotten their passwords, a link is provided which will be directed in here</li>_
 ![forgot password](https://i.gyazo.com/24e9631f7a661c9ced59a431680bb24d.png)

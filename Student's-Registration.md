@@ -1,5 +1,13 @@
 ***
 
+[Create an Account](#create-an-account)
+
+[User Information](#user-information)
+
+[Free Trial Registration](#free-trial-registration)
+
+[Notices](#notice)
+
 #  STUDENT'S REGISTRATION
 
 In order to start lessons, new users are highly advised to register and have a **NativeCamp** account. Registering allows them to login the next time they will use the program. Registration consists of three (3) steps:
@@ -215,6 +223,8 @@ Before user can gain access on his/her page, notices are displayed first.
 <br>
 
 
-Following that, users will be ask to answer few questions. This is when [Questionnaire](https://github.com/kaira01/FORMAT/wiki/General-User's-Page-(PC)#questionnaire) comes next. 
+Following that, users will be ask to answer few questions. This is when [Questionnaire](https://github.com/kaira01/FORMAT/wiki/Questionnaire-and-Pop-up-Modals) comes next. 
 
 </a>
+
+***

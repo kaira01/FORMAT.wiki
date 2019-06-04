@@ -2,9 +2,11 @@
 ***
 <a name="user-top">
 
-[Banners](#banners)
+## LINKS 
 
-[Search Teacher](#search-teacher)
+[1. Banners](#banners)
+
+[2. Search Teacher](#search-teacher)
 
 </a>
 

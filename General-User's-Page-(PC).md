@@ -283,7 +283,7 @@ _<li>By clicking the **send** button, users will proceed to the forgot/sent page
 
 <br>
 
-_<li>The user needs to check his/her email for a message that has the activation link. Clicking the link will direct proceeds the user to a new page in which a new password is required.</li>_
+_<li>The user needs to check his/her email for a message that has the activation link. Clicking the link will proceeds the user to a new page in which a new password is required.</li>_
 ![forgot change pass](https://i.gyazo.com/bed9da58e71bf157bf1e9c9015d74832.png)
 
 <br>
@@ -291,6 +291,7 @@ _<li>The user needs to check his/her email for a message that has the activation
 _<li>If there are mistakes on the new password or password confirmation, the system returns this output</li>_
 ![forgot activate](https://i.gyazo.com/4d128619af31a6befdcaf2c850968196.png)
 > **Controller Name:** `ForgotController/activated`
+
 > **Routes:** `/forgot/activate/:code`
 
 <br>
@@ -482,6 +483,9 @@ Deactivating account follows some steps. Here are the important things that user
 > **Controller Name:** `AccountDeactivationController/pre_confirm`
 
 > **Routes:** `/account/deactivation/pre_confirm`
+
+> [Table](https://github.com/kaira01/FORMAT/wiki/Tables#users)
+
 <br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; a. Choosing the **"Consider a little more"** button returns the user to /mypage. 
@@ -604,6 +608,7 @@ Since these questions are deemed necessary and important, users need to provide 
 ![part 2 questionnaire](https://i.gyazo.com/c3588d02e5ccde1c09e549ef57383d29.png)
 > **Controller Name:** `RegisterController/quiz`
 
+> [Table](https://github.com/kaira01/FORMAT/wiki/Tables#users)
 
 </a>
 

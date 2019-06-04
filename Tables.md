@@ -2,13 +2,7 @@
 
 [announces](#announces)
 
-[country codes](#country-codes)
-
-[lesson onairs logs](#lesson-onairs-logs)
-
 [notifications read](#notifications-read)
-
-[payments](#payments)
 
 [phone sms auth](#phone-sms-auth)
 
@@ -17,7 +11,6 @@
 [users deactivation enquates](#users-deactivation-enquates)
 
 [z payment full logs](#z-paymentfull-logs)
-
 
 
 ***
@@ -82,45 +75,6 @@
 </a>
 
 ***
-
-<a name= "payments">
-
-> **Table_Name:** `payments`
-
-| Columns|      Data Type |  Description |
-|----------|:-------------:|------:|
-| user_id |  int (11) | users ID; contains numeric values  |
-| form_type |    int (11)  | used in condition/s   |
-
-</a>
-
-***
-<a name="country-codes">
-
-> **Table_Name:** `country_codes`
-
-| Columns|      Data Type |  Description |
-|----------|:-------------:|------:|
-| code |  varchar (4) | country code (ex. AF for Afghanistan )|
-| country_name |   varchar (50)  | name of chosen country  |
-
-
-</a>
-
-***
-
-<a name= "lesson-onairs-logs">
-
-> **Table_Name:** `lesson_onairs_logs`
-
-| Columns|      Data Type |  Description |
-|----------|:-------------:|------:|
-| user_id|  int (11) | users ID; contains numeric values  |
-
-</a>
-
-
-***
 <a name="users-deactivation-enquates">
 
 > **Table_Name:** `users_deactivation_enquates`
@@ -131,17 +85,6 @@
 
 </a>
 
-***
-
-<a name= "family-plan-lists">
-
-> **Table_Name:** `family_plan_lists`
-
-| Columns|      Data Type |  Description |
-|----------|:-------------:|------:|
-| parent_id|  int (11) | parent's/representative's ID; contains numeric values   |
-
-</a>
 
 ***
 <a name="phone-sms-auth">

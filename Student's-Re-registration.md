@@ -1,0 +1,76 @@
+<a name="re-registration">
+
+# STUDENT'S RE-REGISTRATION 
+
+<br>
+
+## a. Re-registration/Re-enrollment Page
+
+The re-registration or re-enrollment page allows previous **NativeCamp** members to once again enroll and use their account given they've entered their previously used mail address and password. <sup>_(Note: Both the mail address and password must be previously enrolled in **NC** and not a new one.)_</sup>
+
+![Re-registration page](https://i.gyazo.com/04310559860db9305be6fa8a043f59ee.png)
+
+<br>
+
+> **Controller Name:** `ReregisterController`
+
+> **Routes:** `/reregister`
+
+>  [Table ](https://github.com/kaira01/FORMAT/wiki/Tables#users)
+
+
+|  Mail Address Conditions  |   Display Messages |
+|---	|---	|
+|_mail add is empty_ | "Please fill out this field." |
+|_mail add is incomplete_ |" Please enter a part following “@”. **_`<value>`_** is incomplete." |
+|_mail add contains special character/s_ |"A part followed by “@” should not contain the symbol **_`<special character>`_** " |
+|_mail add contains wrong/extra letters_ |"The membership registration could not be confirmed at this email address. Please confirm your email address or register as a new member here." |
+|_existing mail add_ |" There is no need to rejoin. Please login from here" |
+
+|  Password Conditions  |   Display Messages |
+|---	|---	|
+|_password is empty_ | "Please fill out this field." |
+|_password is wrong / contains special character/s_ |" Password is incorrect." |
+
+<br>
+
+[for those who have forgotten their password](#forgotten-passwords)
+
+[Native Camp Members Support Center](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)
+
+<br>
+
+For the re-registration process, the users have to complete the reinstatement procedure to complete their account settings: 
+
+![reinstatement](https://i.gyazo.com/ffda4b0c7882ab71af5567d5ef443e43.png)
+
+<br>
+
+There are two (2) kinds of credit card for the re-enrolled users: **(Registered Credit Card and the New Credit Card)**
+
+**<li>Registered Credit Card</li>**
+
+![registered credit card](https://i.gyazo.com/b86762712c9f8c113d55e3959d26a403.png)
+
+
+<sup>(If the users agree on using the registered card, they'll only have to click the next button.)</sup>
+
+<br>
+
+**<li>New Credit Card</li>**
+
+![new credit card](https://i.gyazo.com/274b1ebdbbad8c7e04b9182a6255dfcc.png)
+
+<a name="tooltip2">
+
+:closed_lock_with_key: [Information is protected](#tooltip2/ "We are protecting personal information with SSL encryption technology. Your entry will be sent securely through the encryption process. ※ There is no concern that a third party can steal the information.") - hovering on this link opens the value of the [tooltip](https://www.google.com/search?q=tooltip+define&oq=tooltip+define&aqs=chrome.0.69i59j0l5.1983j0j4&sourceid=chrome&ie=UTF-8/ "tooltip definition" )
+
+</a>
+
+<sup>(Clicking the new credit card [radio button](https://www.google.com/search?q=radio+button+define&oq=radio+button+define&aqs=chrome..69i57j0l5.2593j0j7&sourceid=chrome&ie=UTF-8/ "radio button define") will prompt the user to input new credit card information.)</sup>
+
+
+</a>
+
+***
+***

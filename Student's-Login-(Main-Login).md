@@ -1,7 +1,13 @@
 ***
+<a name="login-top">
+
 [Main Login](#main-login)
 
 [Forgot Passwords](#forgotten-passwords)
+
+[Forgot Mail Address](#forgot-mail)
+
+</a>
 
 ***
 
@@ -93,15 +99,35 @@ _<li>Else, the user completes the process of having a new password</li>_
 
 <br>
 
+</a>
 
 
-This is the customer service/inquiry page that will help the users answer their questions. Clicking any of the links will direct the users to a new page which will prompt them to write their concerns. _(Refer to the example below)_
+***
+
+<a name="forgot-mail">
+
+## Forgot Mail Address
+
+When users forgot their mail address, clicking the **※ If you have forgotten your e-mail address, please contact us from here.** link will proceed them here: 
+
+![cs](https://i.gyazo.com/550958e03296dae1b128be147f26968b.png)
+
+> **Controller Name:** `CsController`
+
+> **Routes:** `/cs/*`
+
+
+_<sup>(This is the page where they can find some of their concerns and address them to the **NativeCamp** Management Support Team)</sup>_
+
+Clicking any of the links will direct the users to a new page which will prompt them to write their concerns. _(Refer to the example below)_
 
 ![member inquiry](https://i.gyazo.com/bb54cbb30785b12a99868fb12854b7d1.png)
 
-&nbsp; &nbsp; _<sup>* This page will show up when the <u>About registration</u> link is click. *</sup>_
+&nbsp; &nbsp; _<sup>(This page will show up when the <u>About registration</u> link is click.)</sup>_
 
 </a>
+
+[Back to TOP](#login-top)
 
 ***
 

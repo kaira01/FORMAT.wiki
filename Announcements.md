@@ -1,10 +1,12 @@
 
 ***
+## LINKS 
+
 <a name="announcements-top">
 
-[Normal Announcements](#normal-announcements)
+[1. Normal Announcements](#normal-announcements)
 
-[Important Announcements](#important-announcements)
+[2. Important Announcements](#important-announcements)
 
 </a>
 

@@ -1,4 +1,6 @@
 ***
+<a name="back-to-top">
+
 
 [Create an Account](#create-an-account)
 
@@ -8,10 +10,10 @@
 
 [Notices](#notice)
 
+</a>
 
 ***
 
-<a name="back-to-top">
 
 #  STUDENT'S REGISTRATION
 
@@ -25,7 +27,7 @@ In order to start lessons, new users are highly advised to register and have a *
 
 Completing these stages will make a new user an official **NC** student. 
 
-</a>
+
 
 <a name="create-an-account">
 

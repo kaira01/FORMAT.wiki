@@ -2,25 +2,22 @@
 
 ## Table Names
 
-[announces](#announces)
+[1. announces](#announces)
 
-[notifications read](#notifications-read)
+[2. notifications read](#notifications-read)
 
-[phone sms auth](#phone-sms-auth)
+[3. phone sms auth](#phone-sms-auth)
 
-[users](#users) 
+[4. users](#users) 
 
-[users deactivation enquates](#users-deactivation-enquates)
+[5. users deactivation enquates](#users-deactivation-enquates)
 
-[z payment full logs](#z-paymentfull-logs)
+[6. z payment full logs](#z-paymentfull-logs)
 
 </a>
 
 
 ***
-
-***
-
 
 <a name="users">
 

@@ -1,62 +1,92 @@
 
+***
+<a name="user-top">
+
+[Banners](#banners)
+
+[Search Teacher](#search-teacher)
+
+</a>
+
+***
+
+
 <a name="banners">
 
 # User's Page
 
-## a. Banners
+## Banners
 
-As of May 28,2019 4:36 PM (Philippines Standard Time), there are 8 banners, four of which are campaigns. 
+As of June 4, 2019 11:05 AM (Philippines Standard Time), there are 8 banners, four are campaigns and the rest are regular ones. Admins can upload banners that the users can see every time they log into their **NC** accounts. Here are some _examples_ of banners that are on display as of the moment. 
 
-&nbsp; **_i. Regular Banners_**
+&nbsp; **_i. Regular Banner_**
 
 ![family plan](https://i.gyazo.com/843755ebf563321b6044db3c6e5c8f8d.png) 
 
-<br>
+&nbsp; **_i. Campaign Banner_**
 
-![e station](https://i.gyazo.com/89f12cd832d6338ef537367f450a4cef.png)
-
-<br>
-
-![side by side ](https://i.gyazo.com/28e889347cedf646d7fa3818ef2606f7.png)
-
-<br>
-
-![let's go kids](https://i.gyazo.com/0c862d699bb7bc8dab9188fa1d7ce96d.png)
-
-<br>
-
-***
-
-&nbsp; **_ii. Campaign Banners_**
-
-
-![coin campaign](https://i.gyazo.com/5441569cd2201f9c0616fdf205a02e32.png)
-
-<br>
-
-![popular teacher campaign](https://i.gyazo.com/eaac46f7d44de9fdfd80eda80ff7922b.png)
-
-<br>
-
-![global lesson campaign ](https://i.gyazo.com/95858510e4ae7fbb0000797087315615.png)
-
-<br>
-
-![invite friends campaign](https://i.gyazo.com/dbc23d91a7d9e67b068f17bb07b6bba2.png)
+![campaign popular teacher](https://i.gyazo.com/e0a7e8bba9530a6570aef65f5fcc29fb.png)
 
 </a>
 
+<br>
+
 <a name="search-teacher">
 
-## b. Search Teacher 
+## Search Teacher 
 
 This is where students can search for available teachers. Results are filtered based on the chosen criteria. Teacher's status are also displayed which will help the students decide eventually. 
 
-![search teacher](https://i.gyazo.com/360a3b7535c53287a0fae5c1ae19110f.png)
+![search teacher](https://i.gyazo.com/c6f6bda002b9f376364e61f33c732c80.png)
 > **Controller Name:** `MyPageController/teacherReserveList'`
 
 > **Routes:** `/mypage/teacherReserveList/*`
 
+<br>
 
+If native speakers are currently available, they are usually displayed first before the search result.
+
+![native speakers](https://i.gyazo.com/47cd58578773f14a2fa586f3e825adfd.png)
+
+
+<br>
+
+If there are available teachers based on the selected criteria, the system displays their **information** _(status, image, name, nationality, user's rating, number of lessons and self-introduction_) and can be arrange into a tile, middle or large format . A counselor is always displayed and available anytime found at the beginning of list/search result.
+
+![search result](https://i.gyazo.com/c871907864e41088e2805826d338f1fa.png)
+
+<sup>(This is an example of a middle format)</sup>
+
+<br>
+
+However, when the lessons are crowded, the display result is this
+
+![crowded lesson](https://i.gyazo.com/159253335ab14d2e01d9b95450e332a9.png)
+
+
+**Clearing the search criteria** removes everything that the user selects, thus returning the current values to default.
+
+***
+
+<br>
+
+![change teaching material](https://i.gyazo.com/736a1070b411e2a9d8b58e51aa647bee.png)
+
+<br>
+
+For users who have specific curriculum needs, they can click the **change** button which will proceed here:
+
+![lesson change dialog box](https://i.gyazo.com/711f8a4059fd897b78bb645327be026d.png)
+
+<br>
+
+For those who have a hard time choosing their instructor, recommendations are in queue which they can choose from. Users can especially choose between Native speakers or Japanese lecturers. Usually displayed at the bottom of page, this page displays the top-rated teachers based on user's ratings. Random user reviews are also found.
+
+![recommended teachers](https://i.gyazo.com/332f64b37712ffad51ea522e68f917b7.png)
 
 </a>
+
+
+[Back to TOP](#user-top)
+
+***

@@ -1,10 +1,12 @@
 
 ***
+## LINKS 
+
 <a name="account-top">
 
-[Steps on Withdrawing Account](#account-deactivation)
+[1. Steps on Withdrawing Account](#account-deactivation)
 
-[Account Deactivation-Campaign](#deactivation-campaign)
+[2. Account Deactivation-Campaign](#deactivation-campaign)
 
 </a>
 

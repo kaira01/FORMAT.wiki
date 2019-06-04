@@ -51,7 +51,7 @@ If native speakers are currently available, they are usually displayed first bef
 
 <br>
 
-If there are available teachers based on the selected criteria, the system displays their **information** _(status, image, name, nationality, user's rating, number of lessons and self-introduction_) and can be arrange into a tile, middle or large format . A counselor is always displayed and available anytime found at the beginning of list/search result.
+If teachers are found based on the selected criteria, the system displays their **information** _(status, image, name, nationality, user's rating, number of lessons and self-introduction_) and can be arrange into a tile, middle or large format. A counselor is always displayed and available anytime found at the beginning of list/search result.
 
 ![search result](https://i.gyazo.com/c871907864e41088e2805826d338f1fa.png)
 
@@ -64,7 +64,7 @@ However, when the lessons are crowded, the display result is this
 ![crowded lesson](https://i.gyazo.com/159253335ab14d2e01d9b95450e332a9.png)
 
 
-**Clearing the search criteria** removes everything that the user selects, thus returning the current values to default.
+**Clearing the search criteria** removes everything that the user selects, thus returning the current values to [default](https://i.gyazo.com/48fbee828f454bdbcfb04301fbde394c.png/ "default values").
 
 ***
 

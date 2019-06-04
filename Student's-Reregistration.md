@@ -1,3 +1,16 @@
+
+***
+<a name="reregister-top">
+
+[Re-registration](#re-registration)
+
+[Re-registration Credit Cards](#re-registration-cards)
+
+</a>
+
+***
+
+
 <a name="re-registration">
 
 # STUDENT'S RE-REGISTRATION 
@@ -46,6 +59,12 @@ For the re-registration process, the users have to complete the reinstatement pr
 
 <br>
 
+</a>
+
+<a name="re-registration-cards">
+
+## Re-registration Credit Cards
+
 There are two (2) kinds of credit card for the re-enrolled users: **(Registered Credit Card and the New Credit Card)**
 
 **<li>Registered Credit Card</li>**
@@ -72,5 +91,6 @@ There are two (2) kinds of credit card for the re-enrolled users: **(Registered 
 
 </a>
 
-***
+[Back to TOP](#reregister-top)
+
 ***

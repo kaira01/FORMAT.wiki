@@ -1,10 +1,12 @@
 
 ***
+## LINKS 
+
 <a name="foreign-top">
 
-[Korean Users](#korean)
+[1. Korean Users](#korean)
 
-[Thailand Users](#thailand)
+[2. Thailand Users](#thailand)
 
 </a>
 

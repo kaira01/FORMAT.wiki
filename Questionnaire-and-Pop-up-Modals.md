@@ -1,14 +1,17 @@
 
 ***
+
+## LINKS 
+
 <a name="quest-top">
 
-[Questionnaire](#questionnaire)
+[1. Questionnaire](#questionnaire)
 
-[Lesson Environment Check](#lesson-environment-check)
+[2. Lesson Environment Check](#lesson-environment-check)
 
-[Request SMS authentication](#request-sms-auth)
+[3. Request SMS authentication](#request-sms-auth)
 
-[Enter Authentication Number](#enter-auth-number)
+[4. Enter Authentication Number](#enter-auth-number)
 
 </a>
 

@@ -140,7 +140,11 @@ In order to continue using **NativeCamp** and to enjoy its privileges, users hav
 
 <br>
 
-:closed_lock_with_key: [Information is protected](https://github.com/kaira01/FORMAT/wiki/General-User's-Page-(PC)#free-trial-registration/ "We are protecting personal information with SSL encryption technology. Your entry will be sent securely through the encryption process. ※ There is no concern that a third party can steal the information.") - hovering on this link opens the value of the [tooltip](https://www.google.com/search?q=tooltip+define&oq=tooltip+define&aqs=chrome.0.69i59j0l5.1983j0j4&sourceid=chrome&ie=UTF-8/ "tooltip definition" )
+<a name="tooltip1">
+
+:closed_lock_with_key: [Information is protected](#tooltip1/ "We are protecting personal information with SSL encryption technology. Your entry will be sent securely through the encryption process. ※ There is no concern that a third party can steal the information.") - hovering on this link opens the value of the [tooltip](https://www.google.com/search?q=tooltip+define&oq=tooltip+define&aqs=chrome.0.69i59j0l5.1983j0j4&sourceid=chrome&ie=UTF-8/ "tooltip definition" )
+
+</a>
 
 <br>
 
@@ -479,7 +483,7 @@ Deactivating account follows some steps. Here are the important things that user
 
 4. Following that, users will have to choose between leaving **NC** or an "**Advance Withdrawal Procedure**" instead
 
-![leave NC](https://i.gyazo.com/d1a7bf6bbe2859fca9ed0a813a89f634.png)
+![leave NC](https://i.gyazo.com/e8f67654a8c05424877dc5999849ff95.png)
 > **Controller Name:** `AccountDeactivationController/pre_confirm`
 
 > **Routes:** `/account/deactivation/pre_confirm`
@@ -488,11 +492,13 @@ Deactivating account follows some steps. Here are the important things that user
 
 <br>
 
+:email: [Contact Us Here](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png) 
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; a. Choosing the **"Consider a little more"** button returns the user to /mypage. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; b. Choosing the "**Advance Withdrawal Procedure**" button pops up this message.
 
-![advance withdrawal](https://i.gyazo.com/eb33d9de65592854b15d38cac76d0c72.png)
+![advance withdrawal](https://i.gyazo.com/4591d2fa870b8595feb74b45260d0628.png)
 > **Controller Name:** `AccountDeactivationController`
 
 > **Routes:** `/account/deactivation`
@@ -586,6 +592,12 @@ There are two (2) kinds of credit card for the re-enrolled users: **(Registered 
 **<li>New Credit Card</li>**
 
 ![new credit card](https://i.gyazo.com/274b1ebdbbad8c7e04b9182a6255dfcc.png)
+
+<a name="tooltip2">
+
+:closed_lock_with_key: [Information is protected](#tooltip2/ "We are protecting personal information with SSL encryption technology. Your entry will be sent securely through the encryption process. ※ There is no concern that a third party can steal the information.") - hovering on this link opens the value of the [tooltip](https://www.google.com/search?q=tooltip+define&oq=tooltip+define&aqs=chrome.0.69i59j0l5.1983j0j4&sourceid=chrome&ie=UTF-8/ "tooltip definition" )
+
+</a>
 
 <sup>(Clicking the new credit card [radio button](https://www.google.com/search?q=radio+button+define&oq=radio+button+define&aqs=chrome..69i57j0l5.2593j0j7&sourceid=chrome&ie=UTF-8/ "radio button define") will prompt the user to input new credit card information.)</sup>
 

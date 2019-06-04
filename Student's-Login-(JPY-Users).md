@@ -27,7 +27,7 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 <br>
 
-&nbsp; &nbsp; **`i. Premium Paid and Free Users`** goes directly to /mypage which will allow them to search for teacher. Go to [User's Homepage](https://github.com/kaira01/FORMAT/wiki/General-User's-Page-(PC)#banners) for more details. 
+&nbsp; &nbsp; **`i. Premium Paid and Free Users`** goes directly to /mypage which will allow them to search for teacher. Go to [User's Page](https://github.com/kaira01/FORMAT/wiki/User's-Page) for more details. 
 
 ![Premium Paid and Free Users](https://i.gyazo.com/ba7bfed2c2e03e3d8a5b062a351f1b3f.png)
 
@@ -58,7 +58,7 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 <a name="withdrawn-users">
 
-&nbsp; &nbsp; **`iii. Withdrawn Users`** won't be able to login. They've unsubscribe with the program, but they can still rejoin and continue using **NC**. Know more about account deactivation [here](https://github.com/kaira01/FORMAT/wiki/General-User's-Page-(PC)#account-deactivation). 
+&nbsp; &nbsp; **`iii. Withdrawn Users`** won't be able to login. They've unsubscribe with the program, but they can still rejoin and continue using **NC**. Know more about account deactivation [here](https://github.com/kaira01/FORMAT/wiki/Account-Deactivation). 
 
 ![Withdrawn Users](https://i.gyazo.com/fe82388fbfbc9573992aaff42f89acd9.png)
 

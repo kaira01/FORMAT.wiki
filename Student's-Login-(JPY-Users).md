@@ -2,17 +2,19 @@
 ***
 <a name="jpyusers-top">
 
-[Premium Paid and Free Users](#Premium-paid-free-users)
+## LINKS
 
-[Temporary Users](#temporary-users)
+[1. Premium Paid and Free Users](#Premium-paid-free-users)
 
-[Withdrawn Users](#withdrawn-users)
+[2. Temporary Users](#temporary-users)
 
-[Free Users](#free-users)
+[3. Withdrawn Users](#withdrawn-users)
 
-[Corporate Users](#corporate-users)
+[4. Free Users](#free-users)
 
-[Family Users](#family-users)
+[5. Corporate Users](#corporate-users)
+
+[6. Family Users](#family-users)
 
 </a>
 

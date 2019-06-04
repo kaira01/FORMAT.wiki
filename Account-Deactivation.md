@@ -1,0 +1,70 @@
+
+<a name="account-deactivation">
+
+# ACCOUNT DEACTIVATION/ WITHDRAWAL 
+
+## a. Steps on Withdrawing Account 
+
+Deactivating account follows some steps. Here are the important things that users have to follow: 
+
+1. There are two ways to land on the deactivation page.: 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; a. First, users can visit the **"Configuration"** tab and click the User Setting or;
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; b. click their image found at the upper right side
+
+2. Either way, they will be directed to the account settings.
+
+3. At the bottom page, they will found this. 
+
+![procedure of withdrawal](https://i.gyazo.com/9df66c7a5b2b17241c8fd4cadc4c23a9.png)
+
+
+4. Following that, users will have to choose between leaving **NC** or an "**Advance Withdrawal Procedure**" instead
+
+![leave NC](https://i.gyazo.com/e8f67654a8c05424877dc5999849ff95.png)
+> **Controller Name:** `AccountDeactivationController/pre_confirm`
+
+> **Routes:** `/account/deactivation/pre_confirm`
+
+> [Table](https://github.com/kaira01/FORMAT/wiki/Tables#users)
+
+<br>
+
+:email: [Contact Us Here](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png) 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; a. Choosing the **"Consider a little more"** button returns the user to /mypage. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; b. Choosing the "**Advance Withdrawal Procedure**" button pops up this message.
+
+![advance withdrawal](https://i.gyazo.com/4591d2fa870b8595feb74b45260d0628.png)
+> **Controller Name:** `AccountDeactivationController`
+
+> **Routes:** `/account/deactivation`
+
+> [Table](https://github.com/kaira01/FORMAT/wiki/Tables#users-deactivation-enquates)
+
+
+5. Clicking the **"Withdraw"** button will pop up a display message: 
+
+![complete withdrawal](https://i.gyazo.com/c04581f6c777f93c0dbfbe749f0eaf67.png)
+> **Controller Name:** `AccountDeactivationController/complete`
+
+> **Routes:** `/account/deactivation/complete/*`
+
+<br>
+
+Before users can withdraw, they can decide whether to enroll on a campaign or proceed to the withdrawal procedure. Clicking the **join a campaign** button will complete the operation of campaign. 
+
+![notice before withdrawal](https://i.gyazo.com/bb0f9ef2f19b4bb449e9f7818d7b54c9.png)
+
+
+![deactivation campaign](https://i.gyazo.com/8caefa0bad78a8591f57521ad6a6fefc.png)
+> **Controller Name:** `AccountDeactivationController/campaign_complete`
+
+> **Routes:** `/account/deactivation/campaign_complete`
+
+</a>
+
+***
+***

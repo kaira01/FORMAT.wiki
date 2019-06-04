@@ -47,7 +47,7 @@ The re-registration or re-enrollment page allows previous **NativeCamp** members
 
 <br>
 
-[for those who have forgotten their password](#forgotten-passwords)
+[for those who have forgotten their password](https://github.com/kaira01/FORMAT/wiki/Student's-Login-(Main-Login)#forgotten-passwords)
 
 [Native Camp Members Support Center](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)
 

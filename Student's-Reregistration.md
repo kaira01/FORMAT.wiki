@@ -2,9 +2,11 @@
 ***
 <a name="reregister-top">
 
-[Re-registration](#re-registration)
+## LINKS 
 
-[Re-registration Credit Cards](#re-registration-cards)
+[1. Re-registration](#re-registration)
+
+[2. Re-registration Credit Cards](#re-registration-cards)
 
 </a>
 

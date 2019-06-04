@@ -1,9 +1,19 @@
 
+***
+
+[Account Deactivation-Campaign](#deactivation-campaign)
+
+[Steps on Withdrawing Account](#account-deactivation)
+
+
+***
+
+
 <a name="account-deactivation">
 
 # ACCOUNT DEACTIVATION/ WITHDRAWAL 
 
-## a. Steps on Withdrawing Account 
+## Steps on Withdrawing Account 
 
 Deactivating account follows some steps. Here are the important things that users have to follow: 
 
@@ -52,7 +62,14 @@ Deactivating account follows some steps. Here are the important things that user
 
 > **Routes:** `/account/deactivation/complete/*`
 
+</a>
+
+
 <br>
+
+<a name="deactivation-campaign">
+
+## Account Deactivation - Campaign
 
 Before users can withdraw, they can decide whether to enroll on a campaign or proceed to the withdrawal procedure. Clicking the **join a campaign** button will complete the operation of campaign. 
 
@@ -66,5 +83,4 @@ Before users can withdraw, they can decide whether to enroll on a campaign or pr
 
 </a>
 
-***
 ***

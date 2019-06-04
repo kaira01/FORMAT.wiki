@@ -1,3 +1,16 @@
+
+***
+<a name="announcements-top">
+
+[Normal Announcements](#normal-announcements)
+
+[Important Announcements](#important-announcements)
+
+</a>
+
+***
+
+
 # ANNOUNCEMENTS
 
 <a name="normal-announcements">
@@ -22,7 +35,6 @@ If there are announcements, they are usually displayed here and can be :heavy_ch
 
 </a>
 
-
-***
+[Back to TOP](#announcements-top)
 
 ***

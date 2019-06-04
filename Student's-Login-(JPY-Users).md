@@ -27,6 +27,8 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 <br>
 
+<a name="Premium-paid-free-users">
+
 &nbsp; &nbsp; **`i. Premium Paid and Free Users`** goes directly to /mypage which will allow them to search for teacher. Go to [User's Page](https://github.com/kaira01/FORMAT/wiki/User's-Page) for more details. 
 
 ![Premium Paid and Free Users](https://i.gyazo.com/ba7bfed2c2e03e3d8a5b062a351f1b3f.png)
@@ -35,24 +37,23 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 > **Routes:** `/mypage`
 
+</a>
 
 ***
 
 <br>
 
-<a name="Premium-paid-free-users">
+<a name="temporary-users">
 
  &nbsp; &nbsp; **`ii. Temporary Users`** go to Temporary Registration Page. By clicking the **Continue to Register** button and following the steps, users can complete the registration. 
 
-</a>
-
-
-<a name="temporary-users">
 
 ![Temporary Users](https://i.gyazo.com/520062d9d139d1d7b4ef7177f8b015b1.png)
 
-***
 </a>
+
+
+***
 
 <br>
 

@@ -1,14 +1,15 @@
 ***
 <a name="back-to-top">
 
+## LINKS 
 
-[Create an Account](#create-an-account)
+[1. Create an Account](#create-an-account)
 
-[User Information](#user-information)
+[2. User Information](#user-information)
 
-[Free Trial Registration](#free-trial-registration)
+[3. Free Trial Registration](#free-trial-registration)
 
-[Notices](#notice)
+[4. Notices](#notice)
 
 </a>
 

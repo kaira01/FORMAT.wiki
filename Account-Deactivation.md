@@ -100,7 +100,13 @@ Before users can withdraw, they can decide whether to enroll on a campaign or pr
 
 ![notice before withdrawal](https://i.gyazo.com/bb0f9ef2f19b4bb449e9f7818d7b54c9.png)
 
+> **Controller Name:** `AccountDeactivationController/trial_campaign`
 
+> **Routes:** `/account/deactivation/trial_campaign`
+
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Tables#users)
+
+<br>
 
 <img src="https://i.gyazo.com/8caefa0bad78a8591f57521ad6a6fefc.png" alt="campaign complete" width= 612, height=400 />
 

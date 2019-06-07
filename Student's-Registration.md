@@ -38,14 +38,13 @@ The first step in having a **NativeCamp** account is to fill up the necessary de
  
 <br>
 
-![account](https://i.gyazo.com/94cf533fda1998cc32e675d8a32836ee.png)
+<img src="https://i.gyazo.com/94cf533fda1998cc32e675d8a32836ee.png" alt="create account" width=700 height=500 />
 
 > **Controller Name:** `RegisterController/create_account` 
 
 > **Routes:** `/register`
 
->  [Table ](https://github.com/kaira01/FORMAT/wiki/Tables#users)
-
+>  **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Tables#users)
 
 <br>
 
@@ -60,6 +59,8 @@ _<li>Every field is required of the correct format to prevent having any of thes
 |_invalid format_ | "Incorrect email address format or invalid character is entered." (Full-width characters cannot be entered). ("メールアドレスの形式が正しくないか、使用できない文字が含まれています(全角文字などは設定できません")|
 |_existing account_| "The specified email address is already in use." ("指定されたメールアドレスは既に使用されています。") |
 |_mail add and email add(confirm) does not match_| "Email address (for confirmation) does not match." ("メールアドレス（確認用）が一致しません。") |
+|_include capital letters_| case-insensitive |
+
 
 | Password Conditions  |   Display Messages |
 |---	             |---	|
@@ -69,14 +70,12 @@ _<li>Every field is required of the correct format to prevent having any of thes
 |_password has special characters_ |"Please enter your password in half-width alphanumeric characters." ("パスワードは半角英数字で入力してください。") |
 |_password(confirm) is empty_ |"Password (for confirmation) is a required item. Please enter. ("パスワード（確認用）は必須項目です。入力してください。")|
 |_password and password(confirm) does not match_| "Passwords do not match." ("パスワードが一致しません。") |
-
-
-
-<br>
+|_include capital letters_| case-insensitive |
 
 </a>
 
 ***
+<br>
 
 <a name="user-information">
 
@@ -84,7 +83,7 @@ _<li>Every field is required of the correct format to prevent having any of thes
 
 After completing the first stage, the second step requires the users to input their desired nickname, birthdate and gender. 
 
-![User Information](https://i.gyazo.com/2c8682e11d1e8474ffcb1ad16a7dcd00.png)
+<img src="https://i.gyazo.com/2c8682e11d1e8474ffcb1ad16a7dcd00.png" alt="user information" width=700 height=500 />
 
 <br>
 
@@ -92,7 +91,7 @@ After completing the first stage, the second step requires the users to input th
 
 > **Routes:** `/register/user_info`
 
-> [Table](https://github.com/kaira01/FORMAT/wiki/Tables#users)
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Tables#users)
 
 <br>
 
@@ -102,8 +101,10 @@ _<li>New users are requested to input values on these fields. By doing so, they 
 
 | Nickname Conditions  |   Display Messages |
 |---	|---	|
-|_nickname is empty_ | "Nickname is required."("ニックネームは必須項目です。") |
-|_nickname has special character/s_ |"Please enter half-width alphanumeric characters." ("半角英数字でご入力ください。") |
+|_empty field_ | "Nickname is required."("ニックネームは必須項目です。") |
+|_contains special character/s_ |"Please enter half-width alphanumeric characters." ("半角英数字でご入力ください。") |
+|_include capital letters_ | case-insensitive |
+
 
 <br>
 
@@ -111,16 +112,17 @@ Both the _**birthday**_ and _**gender**_ fields are "<u>REQUIRED</u>" otherwise 
 
 </a>
 
+***
+
+<br>
 
 <a name="free-trial-registration">
-
-***
 
 ## Free Trial Registration
 
 This page shows a message that gives 7-day free trial for first time users. When the user agrees to the guidelines, they can click the **next** button to start the trial. 
 
-![free trial registration](https://i.gyazo.com/7514b75c64390f6db326fbdb3605908c.png)
+<img src="https://i.gyazo.com/7514b75c64390f6db326fbdb3605908c.png" alt="user information" width=700 height=500 />
 
 > **Controller Name:** `RegisterController/credit_form` 
 
@@ -141,7 +143,7 @@ In order to continue using **NativeCamp** and to enjoy its privileges, users hav
 
 > **Routes:** `/register/credit`
 
-> [Table](https://github.com/kaira01/FORMAT/wiki/Tables#z-paymentfull-logs)
+> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Tables#z-paymentfull-logs)
 
 <br>
 
@@ -180,6 +182,8 @@ After completing the three stages, these messages will display:
 ![notice to user](https://i.gyazo.com/6442772a591509e2c4e0b8494506cc3e.png )  
 > **Controller Name:** `RegisterController/notice_to_user` 
 
+<br>
+
 
 ![registration complete](https://i.gyazo.com/7bab5ece94a0378d8d1f88bb519e2e76.png)
 > **Controller Name:** `RegisterController/complete` 
@@ -194,7 +198,7 @@ After completing the three stages, these messages will display:
 
 Before user can gain access on his/her page, notices are displayed first. 
 
-<img src="https://i.gyazo.com/d1b60311e7c9b52cd14bbb7c4b297bee.png" align=left width=450>
+<img src="https://i.gyazo.com/d1b60311e7c9b52cd14bbb7c4b297bee.png" align=left width=450 />
 
 <br>
 <br>
@@ -211,13 +215,13 @@ Before user can gain access on his/her page, notices are displayed first.
 <br>
 <br>
 
-<img src="https://i.gyazo.com/b719b3dc6ca7c3de64acb39dd2dbebd4.png" align=left width=450>
+<img src="https://i.gyazo.com/b719b3dc6ca7c3de64acb39dd2dbebd4.png" align=left width=450 />
 
 <br>
 <br>
 <br>
 
-:arrow_forward: _This is the introductory message for the first-time users. It also explains the process, so users will gain idea on what **NC** is about_
+:arrow_forward: _This is the introductory message for the first-time users. It also explains the process through a short comic strip, so users will gain insight on what **NC** is about_
 
 <br>
 <br>
@@ -230,7 +234,6 @@ Before user can gain access on his/her page, notices are displayed first.
 <br>
 <br>
 <br>
-
 
 Following that, users will be ask to answer few questions. This is when [Questionnaire](https://github.com/kaira01/FORMAT/wiki/Questionnaire-and-Pop-up-Modals) comes next. 
 

@@ -48,11 +48,15 @@ The re-registration or re-enrollment page allows previous **NativeCamp** members
 |_mail add contains special character/s_ |"A part followed by “@” should not contain the symbol **_`<special character>`_** " |
 |_mail add contains wrong/extra letters_ |"The membership registration could not be confirmed at this email address. Please confirm your email address or register as a new member here." |
 |_existing mail add_ |" There is no need to rejoin. Please login from here" |
+|_includes capital letters_ |_case-insensitive_|
+
 
 |  Password Conditions  |   Display Messages |
 |---	|---	|
 |_password is empty_ | "Please fill out this field." |
 |_password is wrong / contains special character/s_ |" Password is incorrect." |
+|_includes capital letters_ | case-sensitive |
+
 
 <br>
 
@@ -83,6 +87,15 @@ There are two (2) kinds of credit card for the re-enrolled users: **(Registered 
 <img src="https://i.gyazo.com/b86762712c9f8c113d55e3959d26a403.png" alt="registeredcard" width=600 height=450/>
 
 <sup>(If the users agree on using the registered card, they'll only have to click the **"send"** button.)</sup>
+
+<br>
+
+_> Clicking the **"send"** button returns a Welcome Back message to the re-enrolled users._ 
+
+<img src="https://i.gyazo.com/ca8af8220f5b7164e39b6c903c02a551.png" alt="welcome back" width=600 />
+
+
+> **Controller Name:** `PaymentController/payment_credit_charge_complete`
 
 <br>
 

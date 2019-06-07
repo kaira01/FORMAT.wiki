@@ -35,6 +35,8 @@ In this page, enrolled users can now access the page with _/mypage_ as the defau
 
 <a name="thailand">
 
+***
+
 &nbsp; &nbsp; **For Thailand:**
 
 <br>

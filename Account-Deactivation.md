@@ -57,9 +57,9 @@ Deactivating account follows some steps. Here are the important things that user
 
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. Choosing the **"Consider a little more"** button returns the user to [/mypage](https://gyazo.com/a838bc266db2cf47dfed682334da2910). 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _1. Choosing the **"Consider a little more"** button returns the user to_ [/mypage](https://gyazo.com/a838bc266db2cf47dfed682334da2910). 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. Choosing the "**Advance Withdrawal Procedure**" button pops up this message.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _2. Choosing the "**Advance Withdrawal Procedure**" button pops up this message._
 
 ![advance withdrawal](https://i.gyazo.com/4591d2fa870b8595feb74b45260d0628.png)
 > **Controller Name:** `AccountDeactivationController`

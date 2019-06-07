@@ -34,7 +34,7 @@
 | created |  datetime | contains current date and time values |
 | deactivation_time |  datetime | contains the date and time of deactivation  |
 | double_check_flg |  int (2)| default value is 0; use to check condition/s  |
-| email |  varchar (100) | enrolled email address (gmail, yahoo, etc.) |
+| email |  varchar (100) | user's enrolled email address (gmail, yahoo, etc.) |
 | fail_flg |  int (2) |default value is 0; use to check condition/s   |
 | gender |   char (1) | has 3 values (male, female, other)   |
 | hash |   varchar (50)  | generates a hash value  |
@@ -66,7 +66,7 @@
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
 | cardnumber |  int (16) | users card number |
-| email|   varchar (50)  | email address of the user  |
+| email|   varchar (50)  | user's enrolled email address (gmail, yahoo, etc.)  |
 | expmm|    int (2)  | Expiry Month   |
 | expyy|    int (2)  | Expiry Year  |
 | money |   int (10)  | consists of numeric values  |
@@ -83,6 +83,8 @@
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
 | user_id|  int (11) | users ID; contains numeric values  |
+| etc_text |  text | users reason/s for leaving NC |
+
 
 </a>
 
@@ -90,11 +92,13 @@
 ***
 <a name="phone-sms-auth">
 
-> **Table_Name:** `PhoneSmsAuth`
+> **Table_Name:** `phone_sms_auths`
 
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
-| phone_number |  varchar (64) | consists of numeric values  |
+| phone_number |  varchar (64) | users phone number  |
+| auth_code |  varchar (64) | phone number authentication code  |
+
 
 </a>
 
@@ -127,7 +131,7 @@
 
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
-| created |  datetime |contains date and time values  |
+| created |  datetime |contains current date and time values  |
 | created_ip |  varchar (20) | contains 'string' characters   |
 | id |  int (11) | auto-increment ; contains numeric values   |
 | modified|  datetime | contains date and time values  |

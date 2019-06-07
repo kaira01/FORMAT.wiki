@@ -33,6 +33,12 @@ Since these questions are deemed necessary and important, users need to provide 
 
 > **Table Name:** [user](https://github.com/kaira01/FORMAT/wiki/Tables#users)
 
+| Conditions |      Display Messages |
+|----------|:-------------:|
+|_empty fields (Q1, Q2, Q3)_| "Please select one" ("どれか１つ選択してください。") |
+|_'Other' is chosen, but no response on textarea (Q1, Q2)_|"If "Other" is selected, please enter a comment" ("その他」を選択された場合はコメントを入力してください。") |
+|_'Other' is chosen, but lack answers (Q3)_|"Please select one or more." ("どれか１つ以上選択してください。") |
+
 </a>
 
 <a name="lesson-environment-check">

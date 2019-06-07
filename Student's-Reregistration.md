@@ -19,11 +19,11 @@
 
 <br>
 
-## a. Re-registration/Re-enrollment Page
+## Re-registration/Re-enrollment Page
 
 The re-registration or re-enrollment page allows previous **NativeCamp** members to once again enroll and use their account given they've entered their previously used mail address and password. <sup>_(Note: Both the mail address and password must be previously enrolled in **NC** and not a new one.)_</sup>
 
-![Re-registration page](https://i.gyazo.com/04310559860db9305be6fa8a043f59ee.png)
+<img src="https://i.gyazo.com/04310559860db9305be6fa8a043f59ee.png" alt="reregistration page" width=600 height=450/>
 
 <br>
 
@@ -31,8 +31,15 @@ The re-registration or re-enrollment page allows previous **NativeCamp** members
 
 > **Routes:** `/reregister`
 
->  [Table ](https://github.com/kaira01/FORMAT/wiki/Tables#users)
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Tables#users)
 
+<br>
+
+[for those who have forgotten their password](https://github.com/kaira01/FORMAT/wiki/Student's-Login-(Main-Login)#forgotten-passwords)
+
+[Native Camp Members Support Center](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)
+
+<br>
 
 |  Mail Address Conditions  |   Display Messages |
 |---	|---	|
@@ -49,19 +56,20 @@ The re-registration or re-enrollment page allows previous **NativeCamp** members
 
 <br>
 
-[for those who have forgotten their password](https://github.com/kaira01/FORMAT/wiki/Student's-Login-(Main-Login)#forgotten-passwords)
-
-[Native Camp Members Support Center](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)
-
-<br>
-
 For the re-registration process, the users have to complete the reinstatement procedure to complete their account settings: 
 
-![reinstatement](https://i.gyazo.com/ffda4b0c7882ab71af5567d5ef443e43.png)
+<img src="https://i.gyazo.com/ffda4b0c7882ab71af5567d5ef443e43.png" alt="reinstatement" width=600 height=450 />
 
 <br>
 
+> **Controller Name:** `PaymentController/payment_credit_charge`
+
+
 </a>
+
+
+***
+<br>
 
 <a name="re-registration-cards">
 
@@ -71,25 +79,23 @@ There are two (2) kinds of credit card for the re-enrolled users: **(Registered 
 
 **<li>Registered Credit Card</li>**
 
-![registered credit card](https://i.gyazo.com/b86762712c9f8c113d55e3959d26a403.png)
+<img src="https://i.gyazo.com/b86762712c9f8c113d55e3959d26a403.png" alt="registeredcard" width=600 height=450/>
 
-
-<sup>(If the users agree on using the registered card, they'll only have to click the next button.)</sup>
+<sup>(If the users agree on using the registered card, they'll only have to click the **"send"** button.)</sup>
 
 <br>
 
 **<li>New Credit Card</li>**
 
-![new credit card](https://i.gyazo.com/274b1ebdbbad8c7e04b9182a6255dfcc.png)
+<img src="https://i.gyazo.com/274b1ebdbbad8c7e04b9182a6255dfcc.png" alt="newcard" width=600 height=450/>
+
+<sup>(Clicking the new credit card [radio button](https://www.google.com/search?q=radio+button+define&oq=radio+button+define&aqs=chrome..69i57j0l5.2593j0j7&sourceid=chrome&ie=UTF-8/ "radio button define") will prompt the user to input new credit card information.)</sup>
 
 <a name="tooltip2">
 
 :closed_lock_with_key: [Information is protected](#tooltip2/ "We are protecting personal information with SSL encryption technology. Your entry will be sent securely through the encryption process. ※ There is no concern that a third party can steal the information.") - hovering on this link opens the value of the [tooltip](https://www.google.com/search?q=tooltip+define&oq=tooltip+define&aqs=chrome.0.69i59j0l5.1983j0j4&sourceid=chrome&ie=UTF-8/ "tooltip definition" )
 
 </a>
-
-<sup>(Clicking the new credit card [radio button](https://www.google.com/search?q=radio+button+define&oq=radio+button+define&aqs=chrome..69i57j0l5.2593j0j7&sourceid=chrome&ie=UTF-8/ "radio button define") will prompt the user to input new credit card information.)</sup>
-
 
 </a>
 

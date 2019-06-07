@@ -19,9 +19,13 @@
 
 ## a. Normal Announcements 
 
-If there are announcements, they are usually displayed here and can be :heavy_check_mark: **mark as read** whenever the user wants. 
+If there are announcements, they are usually displayed here and can be :heavy_check_mark: <u>[Mark all read](#mark-read)</u> whenever the user wants. 
+
+<a name="mark-read">
 
 <img src="https://i.gyazo.com/1b917342c7d04d0038d0369b1d26d1e4.png" alt="normal announcements" width=650, height=150 />
+
+</a>
 
 > **Controller Name:** `AnnounceController/allRead`
 

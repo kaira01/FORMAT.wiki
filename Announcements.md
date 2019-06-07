@@ -21,19 +21,23 @@
 
 If there are announcements, they are usually displayed here and can be :heavy_check_mark: **mark as read** whenever the user wants. 
 
-![announce](https://i.gyazo.com/1b917342c7d04d0038d0369b1d26d1e4.png)
+<img src="https://i.gyazo.com/1b917342c7d04d0038d0369b1d26d1e4.png" alt="normal announcements" width=650, height=150 />
 
 > **Controller Name:** `AnnounceController/allRead`
 
-> [Table 1](https://github.com/kaira01/FORMAT/wiki/Tables#announces) `JOIN` [Table 2](https://github.com/kaira01/FORMAT/wiki/Tables#notifications-read)
+> **Table Names:** [announces](https://github.com/kaira01/FORMAT/wiki/Tables#announces) `JOIN` [notifications_read](https://github.com/kaira01/FORMAT/wiki/Tables#notifications-read)
 
 </a>
+
+
+***
+
 
 <a name="important-announcements">
 
 ## b. Important Announcements 
 
-![important announcement](https://i.gyazo.com/c716e3f683c7fbea32527721849ce0f6.png)
+<img src="https://i.gyazo.com/c716e3f683c7fbea32527721849ce0f6.png" alt="important announcements" width=650, height=150 />
 
 </a>
 

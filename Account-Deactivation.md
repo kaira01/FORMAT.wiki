@@ -41,9 +41,11 @@ Deactivating account follows some steps. Here are the important things that user
 
 <a name="procedure-of-withdrawal">
 
-**D.** Clicking the <u>[Procedure of withdrawal is this >](#procedure-of-withdrawal )</u> link  will direct them to the next page. Following that, users will have to choose between leaving **NC** or an "**Advance Withdrawal Procedure**" instead.
+**D.** Clicking the <u>[Procedure of withdrawal is this >](#leave-nc)</u> link  will direct them to the next page. Following that, users will have to choose between leaving **NC** or an "**Advance Withdrawal Procedure**" instead.
 
 </a>
+
+<a name="leave-nc">
 
 ![leave NC](https://i.gyazo.com/e8f67654a8c05424877dc5999849ff95.png)
 > **Controller Name:** `AccountDeactivationController/pre_confirm`
@@ -51,7 +53,13 @@ Deactivating account follows some steps. Here are the important things that user
 > **Routes:** `/account/deactivation/pre_confirm`
 
 
-> **Table Name:** [Users](https://github.com/kaira01/FORMAT/wiki/Tables#users) &nbsp; &nbsp;&nbsp; :email: <u>[Contact Us Here](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)</u> 
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Tables#users) 
+
+</a>
+
+<br>
+
+ :email: <u>[Contact Us Here](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)</u> 
 
 <br>
 

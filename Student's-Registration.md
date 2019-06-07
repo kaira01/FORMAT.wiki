@@ -232,8 +232,6 @@ Before user can gain access on his/her page, notices are displayed first.
 <br>
 <br>
 <br>
-<br>
-<br>
 
 Following that, users will be ask to answer few questions. This is when [Questionnaire](https://github.com/kaira01/FORMAT/wiki/Questionnaire-and-Pop-up-Modals) comes next. 
 

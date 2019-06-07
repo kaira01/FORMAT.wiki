@@ -27,27 +27,37 @@ Deactivating account follows some steps. Here are the important things that user
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _2. click their image found at the upper right side_
 
+<br>
+
 **B.** Either way, they will be directed to the account settings.
+
+<br>
 
 **C.** At the bottom page, they will found this. 
 
 ![procedure of withdrawal](https://i.gyazo.com/9df66c7a5b2b17241c8fd4cadc4c23a9.png)
 
+<br>
 
-**D.** Clicking the <u>[Procedure of withdrawal is this >]()</u> link  will direct them to the next page. Following that, users will have to choose between leaving **NC** or an "**Advance Withdrawal Procedure**" instead
+<a name="procedure-of-withdrawal">
+
+**D.** Clicking the <u>[Procedure of withdrawal is this >](#procedure-of-withdrawal )</u> link  will direct them to the next page. Following that, users will have to choose between leaving **NC** or an "**Advance Withdrawal Procedure**" instead.
+
+</a>
 
 ![leave NC](https://i.gyazo.com/e8f67654a8c05424877dc5999849ff95.png)
 > **Controller Name:** `AccountDeactivationController/pre_confirm`
 
 > **Routes:** `/account/deactivation/pre_confirm`
 
-> **Table Name:** [Users](https://github.com/kaira01/FORMAT/wiki/Tables#users)
+
+> **Table Name:** [Users](https://github.com/kaira01/FORMAT/wiki/Tables#users) &nbsp; &nbsp;&nbsp; :email: <u>[Contact Us Here](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)</u> 
 
 <br>
 
-:email: [Contact Us Here](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png) 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. Choosing the **"Consider a little more"** button returns the user to /mypage. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. Choosing the **"Consider a little more"** button returns the user to [/mypage](https://gyazo.com/a838bc266db2cf47dfed682334da2910). 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. Choosing the "**Advance Withdrawal Procedure**" button pops up this message.
 
@@ -56,8 +66,9 @@ Deactivating account follows some steps. Here are the important things that user
 
 > **Routes:** `/account/deactivation`
 
-> [Table](https://github.com/kaira01/FORMAT/wiki/Tables#users-deactivation-enquates)
+> **Table Name:** [users_deactivation_enquates](https://github.com/kaira01/FORMAT/wiki/Tables#users-deactivation-enquates)
 
+<br>
 
 **E.** Clicking the **"Withdraw"** button will pop up a display message: 
 
@@ -71,16 +82,20 @@ Deactivating account follows some steps. Here are the important things that user
 
 <br>
 
+***
+
 <a name="deactivation-campaign">
 
 ## Account Deactivation - Campaign
 
-Before users can withdraw, they can decide whether to enroll on a campaign or proceed to the withdrawal procedure. Clicking the **join a campaign** button will complete the operation of campaign. 
+Before users can withdraw, they can decide whether to enroll on a campaign or proceed to the withdrawal procedure. Clicking the **"Join a campaign"** button will complete the operation of campaign. 
 
 ![notice before withdrawal](https://i.gyazo.com/bb0f9ef2f19b4bb449e9f7818d7b54c9.png)
 
 
-![deactivation campaign](https://i.gyazo.com/8caefa0bad78a8591f57521ad6a6fefc.png)
+
+<img src="https://i.gyazo.com/8caefa0bad78a8591f57521ad6a6fefc.png" width= 612, height=400 />
+
 > **Controller Name:** `AccountDeactivationController/campaign_complete`
 
 > **Routes:** `/account/deactivation/campaign_complete`

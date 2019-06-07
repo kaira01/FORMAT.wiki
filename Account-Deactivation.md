@@ -94,7 +94,7 @@ Before users can withdraw, they can decide whether to enroll on a campaign or pr
 
 
 
-<img src="https://i.gyazo.com/8caefa0bad78a8591f57521ad6a6fefc.png" width= 612, height=400 />
+<img src="https://i.gyazo.com/8caefa0bad78a8591f57521ad6a6fefc.png" alt="campaign complete" width= 612, height=400 />
 
 > **Controller Name:** `AccountDeactivationController/campaign_complete`
 

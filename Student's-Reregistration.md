@@ -61,6 +61,7 @@ For the re-registration process, the users have to complete the reinstatement pr
 <img src="https://i.gyazo.com/ffda4b0c7882ab71af5567d5ef443e43.png" alt="reinstatement" width=600 height=450 />
 
 <br>
+<br>
 
 > **Controller Name:** `PaymentController/payment_credit_charge`
 

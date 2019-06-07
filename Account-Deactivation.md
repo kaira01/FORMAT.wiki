@@ -59,7 +59,7 @@ Deactivating account follows some steps. Here are the important things that user
 
 <br>
 
-:email: <u><a href="https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png" target="blank"> Contact Us Here </a></u>
+:email: <u><a href="https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png" target="_blank"> Contact Us Here </a></u>
 
 <br>
 

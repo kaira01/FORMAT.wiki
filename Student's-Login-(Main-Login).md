@@ -29,7 +29,7 @@ This is the main login page which will ask a user for a valid mail address and p
 
 > **Routes:** `/login`
 
->  **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Tables-and-Database/_edit#users)
+>  **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users)
 
            
 <br>
@@ -65,7 +65,7 @@ _<li>For users who have forgotten their passwords, a link is provided which will
 ![forgot password](https://i.gyazo.com/24e9631f7a661c9ced59a431680bb24d.png)
 > **Controller Name:** `ForgotController`
 
->  **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Tables-and-Database/_edit#users)
+>  **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users)
 
 <br>
 

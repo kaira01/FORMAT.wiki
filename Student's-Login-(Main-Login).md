@@ -5,7 +5,7 @@
 
 [1. Main Login](#main-login)
 
-[2. Forgot Passwords](#forgotten-passwords)
+[2. Forgot Password](#forgotten-passwords)
 
 [3. Forgot Mail Address](#forgot-mail)
 
@@ -59,7 +59,7 @@ _<li>The following displays the important conditions which will allow the users 
 
 <a name="forgotten-passwords">
 
-## Forgot Passwords
+## Forgot Password
 
 _<li>For users who have forgotten their passwords, a link is provided which will be directed in here</li>_
 ![forgot password](https://i.gyazo.com/24e9631f7a661c9ced59a431680bb24d.png)

@@ -90,7 +90,7 @@ The contact history is a page where users can review their previous inquiries. A
 
 <br>
 
-_> Here is an example of a certain inquiry which contains the contents. If users are thinking of providing replies, all they have to do is to write them down and click the **send back** button._
+_> Here is an example of a certain inquiry which contains a content. If users are thinking of providing replies, all they have to do is to write them down and click the **send back** button._
 
 ![no reply cs](https://i.gyazo.com/2f7f34781fe5be91baf4d406b82246f7.png)
 

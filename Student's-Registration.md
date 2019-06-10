@@ -44,7 +44,7 @@ The first step in having a **NativeCamp** account is to fill up the necessary de
 
 > **Routes:** `/register`
 
->  **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Tables#users)
+>  **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Tables-and-Database/_edit#users)
 
 <br>
 
@@ -91,7 +91,7 @@ After completing the first stage, the second step requires the users to input th
 
 > **Routes:** `/register/user_info`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Tables#users)
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Tables-and-Database/_edit#users)
 
 <br>
 
@@ -143,7 +143,7 @@ In order to continue using **NativeCamp** and to enjoy its privileges, users hav
 
 > **Routes:** `/register/credit`
 
-> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Tables#z-paymentfull-logs)
+> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Tables-and-Database/_edit#z-paymentfull-logs)
 
 <br>
 

@@ -109,6 +109,17 @@ _> Clicking the **"send"** button returns a Welcome Back message to the re-enrol
 
 :closed_lock_with_key: [Information is protected](#tooltip2/ "We are protecting personal information with SSL encryption technology. Your entry will be sent securely through the encryption process. ※ There is no concern that a third party can steal the information.") - hovering on this link opens the value of the [tooltip](https://www.google.com/search?q=tooltip+define&oq=tooltip+define&aqs=chrome.0.69i59j0l5.1983j0j4&sourceid=chrome&ie=UTF-8/ "tooltip definition" )
 
+|  Conditions  |   Display Messages |
+|---	|---	|
+|_empty card number_ | "Please enter "card number." ("「カード番号」を入力してください。") |
+|_invalid card number_ |" Please input "Card number" correctly." ("「カード番号」を正しく入力してください。") |
+|_no selected MONTH for expiration date_ | "Please enter "expiration date (month)." ("「有効期限(月)」を入力してください。")|
+|_no selected YEAR for expiration date_ | "Please enter "expiration date (year)." ("「有効期限(年)」を入力してください。")|
+|_no selected MONTH AND YEAR for expiration date_ | "Please enter "expiration date (year)." ("「有効期限(年)」を入力してください。")|
+|_no credit card name_ | "Card name incorrect Please enter the name written on the credit card in single-byte alphabets."("カード名義が正しくありません　クレジットカードに記載されている名前を半角英字で入力してください。") |
+
+
+
 </a>
 
 </a>

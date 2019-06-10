@@ -29,7 +29,7 @@ If there are announcements, they are usually displayed here and can be :heavy_ch
 
 > **Controller Name:** `AnnounceController/allRead`
 
-> **Table Names:** [announces](https://github.com/kaira01/FORMAT/wiki/Tables#announces) `JOIN` [notifications_read](https://github.com/kaira01/FORMAT/wiki/Tables#notifications-read)
+> **Table Names:** [announces](https://github.com/kaira01/FORMAT/wiki/Tables-and-Database/_edit#announces) `JOIN` [notifications_read](https://github.com/kaira01/FORMAT/wiki/Tables-and-Database/_edit#notifications-read)
 
 </a>
 

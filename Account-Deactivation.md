@@ -54,7 +54,7 @@ Deactivating account follows some steps. Here are the important things that user
 > **Routes:** `/account/deactivation/pre_confirm`
 
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Tables#users) 
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Tables-and-Database/_edit#users) 
 
 </a>
 
@@ -75,7 +75,7 @@ Deactivating account follows some steps. Here are the important things that user
 
 > **Routes:** `/account/deactivation`
 
-> **Table Name:** [users_deactivation_enquates](https://github.com/kaira01/FORMAT/wiki/Tables#users-deactivation-enquates)
+> **Table Name:** [users_deactivation_enquates](https://github.com/kaira01/FORMAT/wiki/Tables-and-Database/_edit#users-deactivation-enquates)
 
 <br>
 
@@ -105,7 +105,7 @@ Before users can withdraw, they can decide whether to enroll on a campaign or pr
 
 > **Routes:** `/account/deactivation/trial_campaign`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Tables#users)
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Tables-and-Database/_edit#users)
 
 <br>
 

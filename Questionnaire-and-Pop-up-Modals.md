@@ -31,7 +31,7 @@ Since these questions are deemed necessary and important, users need to provide 
 ![part 2 questionnaire](https://i.gyazo.com/c3588d02e5ccde1c09e549ef57383d29.png)
 > **Controller Name:** `RegisterController/quiz`
 
-> **Table Name:** [user](https://github.com/kaira01/FORMAT/wiki/Tables#users)
+> **Table Name:** [user](https://github.com/kaira01/FORMAT/wiki/Tables-and-Database/_edit#users)
 
 | Conditions |      Display Messages |
 |----------|:-------------:|
@@ -73,7 +73,7 @@ Upon completion of the three stages of registration, users will be ask to input 
 
 > **Routes:** `/sms_auth/send` 
 
-> **Table Name:** [phone_sms_auths](https://github.com/kaira01/FORMAT/wiki/Tables#phone-sms-auth)
+> **Table Name:** [phone_sms_auths](https://github.com/kaira01/FORMAT/wiki/Tables-and-Database/_edit#phone-sms-auth)
 
 <br>
 
@@ -106,7 +106,7 @@ If the number they've provided is correct, chances are they will receive a confi
 
 > **Routes:** `/sms_auth/auth` 
 
-> **Table Name:** [phone_sms_auths](https://github.com/kaira01/FORMAT/wiki/Tables#phone-sms-auth)
+> **Table Name:** [phone_sms_auths](https://github.com/kaira01/FORMAT/wiki/Tables-and-Database/_edit#phone-sms-auth)
 
 <br>
 

@@ -1,23 +1,25 @@
 <a name="table-top">
 
-## Database
+## Database 
 
-Database name: **`english`**
+Database Name: **`english`**
 
 
 ## Table Names
 
 [1. announces](#announces)
 
-[2. notifications read](#notifications-read)
+[2. inquiries](#inquiries)
 
-[3. phone sms auth](#phone-sms-auth)
+[3. notifications read](#notifications-read)
 
-[4. users](#users) 
+[4. phone sms auth](#phone-sms-auth)
 
-[5. users deactivation enquates](#users-deactivation-enquates)
+[5. users](#users) 
 
-[6. z payment full logs](#z-paymentfull-logs)
+[6. users deactivation enquates](#users-deactivation-enquates)
+
+[7. z payment full logs](#z-paymentfull-logs)
 
 </a>
 
@@ -62,6 +64,26 @@ Database name: **`english`**
 
 </a>
 
+
+***
+<a name="inquiries">
+
+> **Table_Name:** `inquiries`
+
+| Column |      Data Type |  Description |
+|----------|:-------------:|------:|
+| admin_id | int(11) |   |
+| category| char(2) |   |
+| created |datetime  |  |
+| id | int(11) | auto-increment ; contains numeric values  |
+| last_reply_time | datetime  | |
+| message | text  | |
+| status| char(1) | 1 for unread, 2 for incorrespondence and 3 for completed   |
+| student_read_flg | int(10)  |  |
+| user_id| int(11)  |  |
+
+
+</a>
 
 ***
 <a name= "z-paymentfull-logs">

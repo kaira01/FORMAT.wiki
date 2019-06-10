@@ -8,8 +8,6 @@
 
 [2. Contact History](#contact-history)
 
-[3. Corporate, School and Media Inquiry](#csm-inquiry)
-
 </a>
 
 ***
@@ -37,7 +35,7 @@ Clicking any of the links will open a new page which will display like the one b
 
 ![about registration](https://i.gyazo.com/257028a0b7ff48d19d546052b3232927.png)
 
-_<li>If the field of content of inquiry is empty, an error message is displayed:</li>_
+_<li>If the content of inquiry's field is empty, an error message is displayed:</li>_
 `"Please enter the details of your inquiry." ("お問い合わせ内容を入力して下さい。")`
 
 
@@ -92,7 +90,7 @@ The contact history is a page where users can review their previous inquiries. A
 
 <br>
 
-_> Here is an example of a certain inquiry which contains the inquiry contents. If users are dissatisfied with the provided answer/s, they can write down their replies and click the **send back** button._
+_> Here is an example of a certain inquiry which contains the contents. If users are thinking of providing replies, all they have to do is to write them down and click the **send back** button._
 
 ![no reply cs](https://i.gyazo.com/2f7f34781fe5be91baf4d406b82246f7.png)
 
@@ -105,28 +103,6 @@ _> Here is an example of a certain inquiry which contains the inquiry contents. 
 
 </a>
 
-
-***
-
-<br>
-
-<a name="csm-inquiry">
-
-## Corporate, School and Media Inquiry
-
-//corporate
-
-![Corporate](https://i.gyazo.com/c0a175c4fbc7a6c077ad9fb1861b42d6.png)
-
-//school 
-
-![School](https://i.gyazo.com/92bb9be43e40cf4d70b058856cafb861.png)
-
-//media
-
-![media](https://i.gyazo.com/bb5ae0c6a2125db56c082105ae32e710.png)
-
-</a>
 
 [Back to TOP ](#cs-top)
 

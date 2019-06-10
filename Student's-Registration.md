@@ -147,11 +147,15 @@ In order to continue using **NativeCamp** and to enjoy its privileges, users hav
 
 <br>
 
-| Conditions  |   Display Messages |
+|  Conditions  |   Display Messages |
 |---	|---	|
-|_credit card number wrong format_ | "Please input "Card Number" correctly." ("「カード番号」を正しく入力してください。") |
-|_expired date_ |"Please enter "expiry date" correctly." ("「有効期限」を正しく入力してください。") |
-|_card name incorrect / empty / has special chars_ |" Card name incorrect. Please enter the name written on the credit card in single-byte alphabets" ("カード名義が正しくありません　クレジットカードに記載されている名前を半角英字で入力してください。") |
+|_empty card number_ | "Please enter "card number." ("「カード番号」を入力してください。") |
+|_invalid card number_ |" Please input "Card number" correctly." ("「カード番号」を正しく入力してください。") |
+|_no selected MONTH for expiration date_ | "Please enter "expiration date (month)." ("「有効期限(月)」を入力してください。")|
+|_no selected YEAR for expiration date_ | "Please enter "expiration date (year)." ("「有効期限(年)」を入力してください。")|
+|_no selected MONTH AND YEAR for expiration date_ | "Please enter "expiration date (year)." ("「有効期限(年)」を入力してください。")|
+|_credit card name is incorrect / empty/ has special chars_ | "Card name incorrect Please enter the name written on the credit card in single-byte alphabets."("カード名義が正しくありません　クレジットカードに記載されている名前を半角英字で入力してください。") |
+
 
 <br>
 

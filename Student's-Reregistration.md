@@ -31,7 +31,7 @@ The re-registration or re-enrollment page allows previous **NativeCamp** members
 
 > **Routes:** `/reregister`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Tables#users)
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Tables-and-Database/_edit#users)
 
 <br>
 

@@ -14,7 +14,6 @@
 
 ***
 
-
 <a name="account-deactivation">
 
 # ACCOUNT DEACTIVATION/ WITHDRAWAL 
@@ -90,9 +89,9 @@ Deactivating account follows some steps. Here are the important things that user
 </a>
 
 
-<br>
-
 ***
+
+<br>
 
 <a name="deactivation-campaign">
 

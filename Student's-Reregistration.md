@@ -111,6 +111,7 @@ _> Clicking the **"send"** button returns a Welcome Back message to the re-enrol
 
 |  Conditions  |   Display Messages |
 |---	|---	|
+|_letters are written on field_ | won't display; only numeric values are allowed |
 |_empty card number_ | "Please enter "card number." ("「カード番号」を入力してください。") |
 |_invalid card number_ |" Please input "Card number" correctly." ("「カード番号」を正しく入力してください。") |
 |_no selected MONTH for expiration date_ | "Please enter "expiration date (month)." ("「有効期限(月)」を入力してください。")|

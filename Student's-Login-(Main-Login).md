@@ -123,7 +123,7 @@ _<sup>(This is the page where they can find some of their concerns and address t
 
 Clicking any of the links will direct the users to a new page which will prompt them to write their concerns. _(Refer to the example below)_
 
-![member inquiry](https://i.gyazo.com/bb54cbb30785b12a99868fb12854b7d1.png)
+![member inquiry](https://i.gyazo.com/257028a0b7ff48d19d546052b3232927.png)
 
 &nbsp; &nbsp; _<sup>(This page will show up when the <u>About registration</u> link is click.)</sup>_
 

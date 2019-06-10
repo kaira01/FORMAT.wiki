@@ -8,6 +8,8 @@
 
 [2. Account Deactivation-Campaign](#deactivation-campaign)
 
+[3. Membership Type after Deactivation](#deactivation-type)
+
 </a>
 
 ***
@@ -116,6 +118,23 @@ Before users can withdraw, they can decide whether to enroll on a campaign or pr
 
 </a>
 
+
+***
+<br>
+
+<a name="deactivation-type">
+
+##  Membership Type after Deactivation
+
+<br>
+
+| Administrator's flag status | Membership Type | Remarks  |
+|----------|:-------------:|:-------------:|
+|  ON | FREE  | User can still withdraw  | 
+| OFF | WITHDRAWN  | User can't withdraw |
+
+</a>
+ 
 [Back to TOP](#account-top)
 
 ***

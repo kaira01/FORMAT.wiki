@@ -7,23 +7,19 @@ Database Name: **`english`**
 
 ## Table Names
 
-[1. announces](#announces)
+[1. inquiries](#inquiries)
 
-[2. inquiries](#inquiries)
+[2. phone sms auth](#phone-sms-auth)
 
-[3. notifications read](#notifications-read)
+[3. users](#users) 
 
-[4. phone sms auth](#phone-sms-auth)
+[4. users deactivation enquates](#users-deactivation-enquates)
 
-[5. users](#users) 
+[5. users_email_confirms](#email-confirm)
 
-[6. users deactivation enquates](#users-deactivation-enquates)
+[6. users_registration_questions](#registration-quest)
 
-[7. users_email_confirms](#email-confirm)
-
-[8. users_registration_questions](#registration-quest)
-
-[9. z payment full logs](#z-paymentfull-logs)
+[7. z payment full logs](#z-paymentfull-logs)
 
 </a>
 
@@ -45,9 +41,9 @@ Database Name: **`english`**
 | created |  datetime | contains current date and time values |
 | deactivation_time |  datetime | contains the date and time of deactivation  |
 | double_check_flg |  int (2)| default value is 0; use to check condition/s  |
-| email |  varchar (100) | user's enrolled email address (gmail, yahoo, etc.) |
+| email |  varchar (100) | user's enrolled email address |
 | fail_flg |  int (2) |default value is 0; use to check condition/s   |
-| gender |   char (1) | has 3 values (male, female, other)   |
+| gender |   char (1) | values (1 is male, 2 is female, 3 is other)   |
 | hash |   varchar (50)  | generates a hash value  |
 | hash16|  varchar (16) | returns 16 bits  |
 | id |  int (11) | auto-increment; user's member ID (ex. 1234)  |
@@ -134,27 +130,6 @@ Database Name: **`english`**
 
 
 ***
-<a name="announces">
-
-> **Table_Name:** `announces`
-
-| Columns|      Data Type |  Description |
-|----------|:-------------:|------:|
-| contents |  text | announcement contents; contains fixed max size |
-| currency_id |  int (11) | id of currency |
-| device_display |  tinyint (2) | values (0 for both, 1 for PC, 2 for app, 3 for ios, 4 for android app ) |
-| disp_date |  date | displays dates in descending order  |
-| end_time |  datetime | displays date and time in Y-m-d H:i:s format  |
-| id |  int (11)| announce id; sorts in descending order  |
-| kbn |  char (1)| default value is 0 |
-| language_id |  int (11) | contains the language id of a user  |
-| start_time |  datetime |  displays date and time in Y-m-d H:i:s format   |
-| status |  char (1)| default value is 0 |
-| title |  varchar(50) | announcement title  |
-
-</a>
-
-***
 
 <a name="email-confirm">
 
@@ -195,24 +170,6 @@ Database Name: **`english`**
 </a>
 
 ***
-<a name="notifications-read">
-
-> **Table_Name:** `notifications_read`
-
-| Columns|      Data Type |  Description |
-|----------|:-------------:|------:|
-| created |  datetime |contains current date and time values  |
-| created_ip |  varchar (20) | contains 'string' characters   |
-| id |  int (11) | auto-increment ; contains numeric values   |
-| modified|  datetime | contains date and time values  |
-| modified_ip |  varchar (20)| contains 'string' characters |
-| notif_id |  int (11) |notification ID; contains numeric values |
-| notif_type | int (10)| contains numeric values   |
-| read_flg|  char (1)| default value is 0; values (0 for unread and 1 for read) |
-| seen_flg |  char (1)| default value is 0; values (0 for not yet and 1 for seen)  |
-| user_id |  int (11) | users ID; contains numeric values |
-
-</a>
 
 [Back to TOP](#table-top)
 

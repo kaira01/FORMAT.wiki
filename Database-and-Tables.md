@@ -19,7 +19,11 @@ Database Name: **`english`**
 
 [6. users deactivation enquates](#users-deactivation-enquates)
 
-[7. z payment full logs](#z-paymentfull-logs)
+[7. users_email_confirms](#email-confirm)
+
+[8. users_registration_questions](#registration-quest)
+
+[9. z payment full logs](#z-paymentfull-logs)
 
 </a>
 
@@ -72,16 +76,15 @@ Database Name: **`english`**
 
 | Column |      Data Type |  Description |
 |----------|:-------------:|------:|
-| admin_id | int(11) |   |
-| category| char(2) |   |
-| created |datetime  |  |
+| admin_id | int(11) | admin's ID; contains numeric values |
+| category| char(2) | describes the kind of inquiry that user chooses (ex. about registration's category is 1)  |
+| created |datetime  | contains current date and time values |
 | id | int(11) | auto-increment ; contains numeric values  |
-| last_reply_time | datetime  | |
-| message | text  | |
-| status| char(1) | 1 for unread, 2 for incorrespondence and 3 for completed   |
-| student_read_flg | int(10)  |  |
-| user_id| int(11)  |  |
-
+| last_reply_time | datetime  | sets the date and time to the last reply period |
+| message | text  | contains user's message  |
+| status| char(1) | user's inquiry status; (1 for unread, 2 for incorrespondence and 3 for completed) |
+| student_read_flg | int(10)  | default value is 0  |
+| user_id| int(11)  | users ID; contains numeric values |
 
 </a>
 
@@ -148,6 +151,46 @@ Database Name: **`english`**
 | start_time |  datetime |  displays date and time in Y-m-d H:i:s format   |
 | status |  char (1)| default value is 0 |
 | title |  varchar(50) | announcement title  |
+
+</a>
+
+***
+
+<a name="email-confirm">
+
+> **Table_Name:** `users_email_confirms`
+
+| Columns|      Data Type |  Description |
+|----------|:-------------:|------:|
+| id |  int(11) | |
+| user_id|  int (11) |  |
+| hash |  varchar (50) | |
+| created|  datetime |   |
+| modified|  datetime |   |
+| created_ip|  varchar(20)|   |
+| modified_ip|  varchar(20)| |
+
+</a>
+
+***
+<a name="registration-quest">
+
+> **Table_Name:** `users_registration_questions`
+
+| Columns|      Data Type |  Description |
+|----------|:-------------:|------:|
+| id |  int(11) | |
+| user_id|  int (10) |  |
+| source |  char (1) | values (1 for SearchEngine, 2 for YouTube, 3 for WebAds, 4 for Facebook, 5 for NC Blog, 6 for Twitter, 7 for Acquaintance, 8 for Other) |
+| source_other |  text |   |
+| reason|  varchar (50)|   |
+| reason_other |  text |   |
+| expectation|  text| |
+| created |  datetime | |
+| created_ip|  varchar (20)| |
+| modified |  datetime| |
+| modified_ip | varchar (20)| |
+
 
 </a>
 

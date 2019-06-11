@@ -21,7 +21,7 @@
 
 ## Re-registration/Re-enrollment Page
 
-The re-registration or re-enrollment page allows previous **NativeCamp** members to once again enroll and use their account given they've entered their previously used mail address and password. <sup>_(Note: Both the mail address and password must be previously enrolled in **NC** and not a new one.)_</sup>
+The re-registration or re-enrollment page allows deactivated/ withdrawn **NativeCamp** members to once again enroll and use their account given they've entered their previously used mail address and password. <sup>_(Note: Both the mail address and password must be previously enrolled in **NC** and not a new one.)_</sup>
 
 <img src="https://i.gyazo.com/04310559860db9305be6fa8a043f59ee.png" alt="reregistration page" width=600 height=450/>
 
@@ -30,8 +30,6 @@ The re-registration or re-enrollment page allows previous **NativeCamp** members
 > **Controller Name:** `ReregisterController`
 
 > **Routes:** `/reregister`
-
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users)
 
 <br>
 
@@ -103,7 +101,7 @@ _> Clicking the **"send"** button returns a Welcome Back message to the re-enrol
 
 <img src="https://i.gyazo.com/274b1ebdbbad8c7e04b9182a6255dfcc.png" alt="newcard" width=600 height=450/>
 
-<sup>(Clicking the new credit card [radio button](https://www.google.com/search?q=radio+button+define&oq=radio+button+define&aqs=chrome..69i57j0l5.2593j0j7&sourceid=chrome&ie=UTF-8/ "radio button define") will prompt the user to input new credit card information.)</sup>
+<sup>(Choosing the new credit card [radio button](https://www.google.com/search?q=radio+button+define&oq=radio+button+define&aqs=chrome..69i57j0l5.2593j0j7&sourceid=chrome&ie=UTF-8/ "radio button define") will prompt the user to input new credit card information.)</sup>
 
 <a name="tooltip2">
 
@@ -118,7 +116,6 @@ _> Clicking the **"send"** button returns a Welcome Back message to the re-enrol
 |_no selected YEAR for expiration date_ | "Please enter "expiration date (year)." ("「有効期限(年)」を入力してください。")|
 |_no selected MONTH AND YEAR for expiration date_ | "Please enter "expiration date (year)." ("「有効期限(年)」を入力してください。")|
 |_credit card name is incorrect / empty/ has special chars_ | "Card name incorrect Please enter the name written on the credit card in single-byte alphabets."("カード名義が正しくありません　クレジットカードに記載されている名前を半角英字で入力してください。") |
-
 
 
 </a>

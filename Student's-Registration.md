@@ -18,7 +18,7 @@
 
 #  STUDENT'S REGISTRATION
 
-In order to start lessons, new users are highly advised to register and have a **NativeCamp** account. Registering allows them to login the next time they will use the program. Registration consists of three (3) steps:
+In order to start a lesson, new users are highly advised to register and have a **NativeCamp** account. Registering allows them to login the next time they will use the program. The registration consists of three (3) important steps:
 
 &nbsp; &nbsp; a. Create an Account 
 
@@ -26,7 +26,7 @@ In order to start lessons, new users are highly advised to register and have a *
 
 &nbsp; &nbsp; c. Free Trial Registration 
 
-Completing these stages will make a new user an official **NC** student. 
+Completing these stages (without any issues or mistakes) will make a new user an official **NC** student. 
 
 
 
@@ -34,7 +34,7 @@ Completing these stages will make a new user an official **NC** student.
 
 ## Create an Account 
 
-The first step in having a **NativeCamp** account is to fill up the necessary details on the form.
+The initial step in having a **NativeCamp** account is to fill up the necessary details on the 'create an account' form.
  
 <br>
 
@@ -50,7 +50,7 @@ The first step in having a **NativeCamp** account is to fill up the necessary de
 
 [Native Camp Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;[About Personal Information Handling](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
 
-_<li>Every field is required of the correct format to prevent having any of these error display messages:</li>_
+_<li>Every field follows specific formats that must be followed otherwise these display messages will hinder the user to the next step.</li>_
 
 
 | Mail Address Conditions  |   Display Messages |
@@ -81,7 +81,7 @@ _<li>Every field is required of the correct format to prevent having any of thes
 
 ## User Information 
 
-After completing the first stage, the second step requires the users to input their desired nickname, birthdate and gender. 
+Following that, the second step requires the users to input their desired nickname, birthdate and gender (all are strongly required and still follows some formats). 
 
 <img src="https://i.gyazo.com/2c8682e11d1e8474ffcb1ad16a7dcd00.png" alt="user information" width=700 height=500 />
 
@@ -97,7 +97,7 @@ After completing the first stage, the second step requires the users to input th
 
 &nbsp; [Terms of Service](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;[Handling of Personal Information](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
 
-_<li>New users are requested to input values on these fields. By doing so, they won't run into any error messages and they can also proceed to the next step. Should they fail to follow the set requirements, any of these messages will display on the screen.</li>_
+_<li>These fields are crucial for the user's information and can be used for future references. That is a reason why users need to be certain and accurate with their inputs. Any mistakes render the following display messages that will, again, restricts them to take the next step.</li>_
 
 | Nickname Conditions  |   Display Messages |
 |---	|---	|
@@ -105,10 +105,9 @@ _<li>New users are requested to input values on these fields. By doing so, they 
 |_contains special character/s_ |"Please enter half-width alphanumeric characters." ("半角英数字でご入力ください。") |
 |_include capital letters_ | case-insensitive |
 
-
 <br>
 
-Both the _**birthday**_ and _**gender**_ fields are "<u>REQUIRED</u>" otherwise the user can't proceed to the third step of registration. 
+Apparently, both the _**birthday**_ and _**gender**_ fields are also "<u>REQUIRED</u>" otherwise proceeding to the next step will be unlikely. 
 
 </a>
 
@@ -120,7 +119,7 @@ Both the _**birthday**_ and _**gender**_ fields are "<u>REQUIRED</u>" otherwise 
 
 ## Free Trial Registration
 
-This page shows a message that gives 7-day free trial for first time users. When the user agrees to the guidelines, they can click the **next** button to start the trial. 
+This page shows a 7-day free trial message for first time users. When they agree with all the presented guidelines, they can click the **next** button to start the trial. 
 
 <img src="https://i.gyazo.com/7514b75c64390f6db326fbdb3605908c.png" alt="user information" width=700 height=500 />
 
@@ -133,7 +132,7 @@ This page shows a message that gives 7-day free trial for first time users. When
 
 [Terms of Use](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
 
-In order to continue using **NativeCamp** and to enjoy its privileges, users have to enter their credit card information. All fields require a correct and valid input before the user gains access to the next stage. 
+In order to continue using **NativeCamp** and to enjoy more or all of its privileges, users have to enter their credit card information. Since this page contains important and sensitive details, conditions are set that will guide users and will give them insight especially if mistakes are made. 
 
 <br>
 
@@ -172,17 +171,17 @@ In order to continue using **NativeCamp** and to enjoy its privileges, users hav
 
 <br>
 
-- [x] **I agree** - by ticking this, the user can continue and can register for free for 7 days. 
+- [x] **I agree** - by ticking this, the user can continue on the next page and can avail of 7 days free trial. 
 
 <br>
 
-_<li>The screenshot below provides an information as to why users have to input their credit card information:</li>_
+_<li>The screenshot below features information about inputting credit card information:</li>_
 
 ![Why enter credit card information](https://i.gyazo.com/c34554743527b175e3b533df1a9f6335.png)
 
 <br>
 
-After completing the three stages, these messages will display: 
+Once all the stages are successfully completed, these welcome messages will soon follow.  
 
 ![notice to user](https://i.gyazo.com/6442772a591509e2c4e0b8494506cc3e.png )  
 > **Controller Name:** `RegisterController/notice_to_user` 
@@ -201,7 +200,7 @@ After completing the three stages, these messages will display:
 
 ## Notices
 
-Before user can gain access on his/her page, notices are displayed first. 
+To give users a brief idea of what to expect and how NC works, these notices will pop up on the screen. 
 
 <img src="https://i.gyazo.com/d1b60311e7c9b52cd14bbb7c4b297bee.png" align=left width=450 />
 
@@ -238,7 +237,7 @@ Before user can gain access on his/her page, notices are displayed first.
 <br>
 <br>
 
-Following that, users will be ask to answer few questions. This is when [Questionnaire](https://github.com/kaira01/FORMAT/wiki/Questionnaire-and-Pop-up-Modals) comes next. 
+Finally, users will be ask to answer few questions. This is when the [Questionnaire](https://github.com/kaira01/FORMAT/wiki/Questionnaire-and-Pop-up-Modals) comes next. 
 
 </a>
 

@@ -74,7 +74,7 @@ Deactivating an account follows some steps. Here are the important things that u
 
 > **Routes:** `/account/deactivation`
 
-> **Table Name:** [users_deactivation_enquates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users-deactivation-enquates) &nbsp;&nbsp;&nbsp; **Columns:** `user_id, etc_text`
+> **Table Name:** [users_deactivation_enquates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users-deactivation-enquates) &nbsp;&nbsp;&nbsp; **Column:** `etc_text`
 
 <br>
 

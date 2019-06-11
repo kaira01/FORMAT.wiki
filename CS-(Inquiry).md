@@ -35,6 +35,10 @@ Clicking any of the links will open a new page which will display like the one b
 
 ![about registration](https://i.gyazo.com/257028a0b7ff48d19d546052b3232927.png)
 
+> **Controller Name:** `CsController`
+
+> **Routes:** `/cs/*`
+
 _<li>If the content of inquiry's field is empty, an error message is displayed:</li>_
 `"Please enter the details of your inquiry." ("お問い合わせ内容を入力して下さい。")`
 

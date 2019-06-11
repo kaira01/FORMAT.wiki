@@ -20,13 +20,15 @@
 
 ## Steps on Withdrawing Account 
 
-Deactivating account follows some steps. Here are the important things that users have to follow: 
+Deactivating an account follows some steps. Here are the important things that users have to follow:
+ 
+<br>
 
-**A.** There are two ways to land on the deactivation page.: 
+**A.** REMINDERS: There are 2 ways to land on the deactivation page.: 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _1. First, users can visit the **"Configuration"** tab and click the User Setting or;_
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _1. First, users can visit the User Setting under the **"Configuration"** tab or;_
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _2. click their image found at the upper right side_
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _2. click their image found at the upper right side, sitting next to the word top_
 
 <br>
 
@@ -65,7 +67,7 @@ Deactivating account follows some steps. Here are the important things that user
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _1. Choosing the **"Consider a little more"** button returns the user to_ [/mypage](https://i.gyazo.com/a838bc266db2cf47dfed682334da2910.png). 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _2. Choosing the "**Advance Withdrawal Procedure**" button pops up this message._
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _2. Choosing the "**Advance Withdrawal Procedure**" button pops up this message instead._
 
 ![advance withdrawal](https://i.gyazo.com/4591d2fa870b8595feb74b45260d0628.png)
 > **Controller Name:** `AccountDeactivationController`
@@ -76,7 +78,7 @@ Deactivating account follows some steps. Here are the important things that user
 
 <br>
 
-**E.** Clicking the **"Withdraw"** button will pop up a display message: 
+**E.** Lastly, choosing to withdraw will display this message: 
 
 ![complete withdrawal](https://i.gyazo.com/c04581f6c777f93c0dbfbe749f0eaf67.png)
 > **Controller Name:** `AccountDeactivationController/complete`
@@ -94,7 +96,7 @@ Deactivating account follows some steps. Here are the important things that user
 
 ## Account Deactivation - Campaign
 
-Before users can withdraw, they can decide whether to enroll on a campaign or proceed to the withdrawal procedure. Clicking the **"Join a campaign"** button will complete the operation of campaign. 
+Before a complete account withdrawal, users can still decide whether to enroll in an ongoing campaign or proceed to the withdrawal procedure. Clicking the **"Join a campaign"** button will complete the campaign's operation. 
 
 ![notice before withdrawal](https://i.gyazo.com/bb0f9ef2f19b4bb449e9f7818d7b54c9.png)
 
@@ -122,7 +124,7 @@ Before users can withdraw, they can decide whether to enroll on a campaign or pr
 
 <br>
 
-The following shows the status of the users after they deactivated their accounts. Depending on the membership type, users can either withdraw or won't be able to. 
+The following table shows the status of the users after they deactivated their accounts. Depending on the membership type, users can either withdraw or won't be able to. 
 
 | Administrator's flag status | Membership Type | Remarks  |
 |----------|:-------------:|:-------------:|

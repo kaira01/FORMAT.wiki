@@ -59,7 +59,6 @@ _<li>Every field follows specific formats that must be followed otherwise these 
 |_invalid format_ | "Incorrect email address format or invalid character is entered." (Full-width characters cannot be entered). ("メールアドレスの形式が正しくないか、使用できない文字が含まれています(全角文字などは設定できません")|
 |_existing account_| "The specified email address is already in use." ("指定されたメールアドレスは既に使用されています。") |
 |_mail add and email add(confirm) does not match_| "Email address (for confirmation) does not match." ("メールアドレス（確認用）が一致しません。") |
-|_include capital letters_| case-insensitive |
 
 
 | Password Conditions  |   Display Messages |
@@ -70,7 +69,6 @@ _<li>Every field follows specific formats that must be followed otherwise these 
 |_password has special characters_ |"Please enter your password in half-width alphanumeric characters." ("パスワードは半角英数字で入力してください。") |
 |_password(confirm) is empty_ |"Password (for confirmation) is a required item. Please enter. ("パスワード（確認用）は必須項目です。入力してください。")|
 |_password and password(confirm) does not match_| "Passwords do not match." ("パスワードが一致しません。") |
-|_include capital letters_| case-insensitive |
 
 </a>
 
@@ -97,13 +95,12 @@ Following that, the second step requires the users to input their desired nickna
 
 &nbsp; [Terms of Service](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221-x9F1K8CogwB-CPVS-fZYD_nNkrr5gPU%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;[Handling of Personal Information](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221U-VbaGq0EmPzkN29tG5SDIupcDTd5JnE%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D) 
 
-_<li>These fields are crucial for the user's information and can be used for future references. That is a reason why users need to be certain and accurate with their inputs. Any mistakes render the following display messages that will, again, restricts them to take the next step.</li>_
+_<li>These fields are crucial for the user's information and can be used for future references. That is a reason why users need to be certain and accurate with their inputs. Any mistakes render the following display messages that will, again, restrict them to take the next step.</li>_
 
 | Nickname Conditions  |   Display Messages |
 |---	|---	|
 |_empty field_ | "Nickname is required."("ニックネームは必須項目です。") |
 |_contains special character/s_ |"Please enter half-width alphanumeric characters." ("半角英数字でご入力ください。") |
-|_include capital letters_ | case-insensitive |
 
 <br>
 
@@ -142,7 +139,7 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
 
 > **Routes:** `/register/credit`
 
-> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) &nbsp;&nbsp;&nbsp; **Columns:** `cardnumber, expyy, expmm` 
+> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) &nbsp;&nbsp;&nbsp; **Columns:** `cardnumber, expyy, expmm, username` 
 
 <br>
 
@@ -237,7 +234,7 @@ To give users a brief idea of what to expect and how NC works, these notices wil
 <br>
 <br>
 
-Finally, users will be ask to answer few questions. This is when the [Questionnaire](https://github.com/kaira01/FORMAT/wiki/Questionnaire-and-Pop-up-Modals) comes next. 
+Finally, users will be ask to answer few questions. This is when the [Questionnaire and Pop-Up Modals](https://github.com/kaira01/FORMAT/wiki/Questionnaire-and-Pop-up-Modals) come next. 
 
 </a>
 

@@ -53,9 +53,6 @@ Deactivating account follows some steps. Here are the important things that user
 
 > **Routes:** `/account/deactivation/pre_confirm`
 
-
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) 
-
 </a>
 
 <br>
@@ -75,7 +72,7 @@ Deactivating account follows some steps. Here are the important things that user
 
 > **Routes:** `/account/deactivation`
 
-> **Table Name:** [users_deactivation_enquates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users-deactivation-enquates)
+> **Table Name:** [users_deactivation_enquates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users-deactivation-enquates) &nbsp;&nbsp;&nbsp; **Columns:** `user_id, etc_text`
 
 <br>
 
@@ -105,8 +102,6 @@ Before users can withdraw, they can decide whether to enroll on a campaign or pr
 
 > **Routes:** `/account/deactivation/trial_campaign`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users)
-
 <br>
 
 <img src="https://i.gyazo.com/8caefa0bad78a8591f57521ad6a6fefc.png" alt="campaign complete" width= 612, height=400 />
@@ -126,6 +121,8 @@ Before users can withdraw, they can decide whether to enroll on a campaign or pr
 ##  Membership Type after Deactivation
 
 <br>
+
+The following shows the status of the users after they deactivated their accounts. Depending on the membership type, users can either withdraw or won't be able to. 
 
 | Administrator's flag status | Membership Type | Remarks  |
 |----------|:-------------:|:-------------:|

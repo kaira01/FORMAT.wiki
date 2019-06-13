@@ -64,6 +64,8 @@ _<li>For users who forgot their passwords, a link is provided which will be dire
 ![forgot password](https://i.gyazo.com/24e9631f7a661c9ced59a431680bb24d.png)
 > **Controller Name:** `ForgotController`
 
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp;&nbsp;&nbsp; **Column:** `id`
+
 
 <br>
 
@@ -82,6 +84,7 @@ _<li>By clicking the **send** button, users will proceed to the forgot/sent page
 
 _<li>An activation link is sent on the enrolled email address of users which they need to click to continue with the next step. Clicking the link will proceeds the user to a new page in which a new password is required.</li>_
 ![forgot change pass](https://i.gyazo.com/bed9da58e71bf157bf1e9c9015d74832.png)
+
 
 <br>
 
@@ -123,7 +126,13 @@ Clicking any of the links will direct the users to a new page which will prompt 
 
 ![member inquiry](https://i.gyazo.com/257028a0b7ff48d19d546052b3232927.png)
 
+> **Controller Name:** `CsController`
+
+> **Routes:** `/cs/*`
+
 &nbsp; &nbsp; _<sup>(This page will show up when the <u>About registration</u> link is click.)</sup>_
+
+Learn more about CS/ Inquiry [here](https://github.com/kaira01/FORMAT/wiki/CS-(Inquiry)). 
 
 </a>
 

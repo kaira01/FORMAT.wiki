@@ -48,19 +48,19 @@ The initial step in having a **NativeCamp** account is to fill up the necessary 
 
 > |  Conditions  |   Columns |
 > | ------------- |:-------------:|
-> |<li>check action to use</li>| password, email |
-> |<li>check for duplicate email address</li>| id, status |
-> |<li>in case of temporary registration even if duplicates, leave only the email address and prepare for overwriting</li>| email, password, api_token |
-> |<li>get user id</li>| id, nickname, birthday, gender, password, settlement_currency_id|
-> |<li>get timezone id</li>| id, email, created, platform, nickname, gender, birthday, password, settlement_currency_id, native_language2|
-> |<li>determine if campaign_code is friend referral</li>| referral_id|
-> |<li>check if campaign master exists and is valid</li>| campaign_id|
-> |<li>check when email exists or not</li>| native_language2, created, password|
-> |<li>removed update all emails and add  functionality</li>| id, password|
-> |<li>update user data with campaign code</li>| campaign_id, id|
-> |<li>validates user</li>| email, password, monthly_payment, api_token|
-> |<li>updates user's platform to SPLP</li>| id |
-> |<li>updates user's platform to PCLP</li>| platform, id |
+> |check action to use| password, email |
+> |check for duplicate email address| id, status |
+> |in case of temporary registration even if duplicates, leave only the email address and prepare for overwriting| email, password, api_token |
+> |get user id| id, nickname, birthday, gender, password, settlement_currency_id|
+> |get timezone id| id, email, created, platform, nickname, gender, birthday, password, settlement_currency_id, native_language2|
+> |determine if campaign_code is friend referral| referral_id|
+> |check if campaign master exists and is valid| campaign_id|
+> |check when email exists or not| native_language2, created, password|
+> |removed update all emails and add  functionality| id, password|
+> |update user data with campaign code| campaign_id, id|
+> |validates user| email, password, monthly_payment, api_token|
+> |updates user's platform to SPLP| id |
+> |updates user's platform to PCLP| platform, id |
 
 
 <br>
@@ -110,16 +110,16 @@ Following that, the second step requires the users to input their desired nickna
 
 > |  Conditions  |   Columns |
 > | ------------- |:-------------:|
-> |<li>check if user is already registered</li>| parent_id, charge_flg |
-> |<li>gets user's data</li>| parent_id, charge_flg |
-> |<li>if status is not yet 1 (member)</li>| nickname, birthday, gender  |
-> |<li>in the case of internal IP, add something that TEST can be found at the beginning of the name</li>| nickname, id, gender, birthday |
+> |check if user is already registered| parent_id, charge_flg |
+> |gets user's data| parent_id, charge_flg |
+> |if status is not yet 1 (member)| nickname, birthday, gender  |
+> |in the case of internal IP, add something that TEST can be found at the beginning of the name| nickname, id, gender, birthday |
 
 > **Table Name:** [payments](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#payments) 
 
 > |  Condition  |   Columns |
 > | ------------- |:-------------:|
-> |<li>check if user has card authorization</li>| user_id, form_type |
+> |check if user has card authorization| user_id, form_type |
 
 
 
@@ -178,18 +178,18 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
 
 > |  Conditions  |   Columns |
 > | ------------- |:-------------:|
-> |<li>register with credit card</li>| cardnumber, expyy, expmm, username, money |
-> |<li>card holder's name to UPPERCASE</li>| username |
+> |register with credit card| cardnumber, expyy, expmm, username, money |
+> |card holder's name to UPPERCASE| username |
 
 > **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) 
 
 > |  Conditions  |   Columns |
 > | ------------- |:-------------:|
-> |<li>set user id</li>| id|
-> |<li>check user id session</li>| id, hash16|
-> |<li>create payment transaction</li>| id, hash16|
-> |<li>get user's data</li>| email, id, parent_id, charge_flg|
-> |<li>check if user's already registered</li>| parent_id, charge_flg|
+> |set user id| id|
+> |check user id session| id, hash16|
+> |create payment transaction| id, hash16|
+> |get user's data| email, id, parent_id, charge_flg|
+> |check if user's already registered| parent_id, charge_flg|
 
 
 
@@ -197,19 +197,19 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
 
 > |  Conditions  |   Columns |
 > | ------------- |:-------------:|
-> |<li>check if user has card authorization</li>| user_id, form_type |
+> |check if user has card authorization| user_id, form_type |
 
 > **Table Name:** [payment_transactions](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#payment-transactions) 
 
 > |  Condition  |   Columns |
 > | ------------- |:-------------:|
-> |<li>register with credit card</li>| password |
+> |register with credit card| password |
 
 > **Table Name:** [z_payment_succeeded](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#zpayment-success) 
 
 > |  Condition  |   Columns |
 > | ------------- |:-------------:|
-> |<li>register with credit card</li>| clientip |
+> |register with credit card| clientip |
 
 <br>
 

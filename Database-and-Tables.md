@@ -9,17 +9,24 @@ Database Name: **`english`**
 
 [1. inquiries](#inquiries)
 
-[2. phone sms auth](#phone-sms-auth)
+[2. payments](#payments)
 
-[3. users](#users) 
+[3. payment transactions](#payment-transactions)
 
-[4. users deactivation enquates](#users-deactivation-enquates)
+[4. phone sms auth](#phone-sms-auth)
 
-[5. users_email_confirms](#email-confirm)
+[5. users](#users) 
 
-[6. users_registration_questions](#registration-quest)
+[6. users deactivation enquates](#users-deactivation-enquates)
 
-[7. z payment full logs](#z-paymentfull-logs)
+[7. users email confirms](#email-confirm)
+
+[8. users registration questions](#registration-quest)
+
+[9. z payment full logs](#z-paymentfull-logs)
+
+[10. z payment succeeded](#zpayment-success)
+
 
 </a>
 
@@ -108,28 +115,76 @@ Database Name: **`english`**
 
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
-| user_id|  int (11) | users ID; contains numeric values  |
 | etc_text |  text | users reason/s for leaving NC |
+| user_id|  int (11) | users ID; contains numeric values  |
 
 
 </a>
 
 
 ***
+
+<a name="zpayment-success">
+
+> **Table_Name:** `z_payment_succeeded`
+
+| Columns|      Data Type |  Description |
+|----------|:-------------:|------:|
+| clientip |  varchar (10)| user's IP address |
+
+
+</a>
+
+
+***
+
+<a name="payments">
+
+> **Table_Name:** `payments`
+
+| Columns|      Data Type |  Description |
+|----------|:-------------:|------:|
+| user_id|  int (11) | users ID; contains numeric values  |
+| form_type| int(11) |  |
+
+
+</a>
+
+
+***
+
 <a name="phone-sms-auth">
 
 > **Table_Name:** `phone_sms_auths`
 
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
-| phone_number |  varchar (64) | users phone number  |
 | auth_code |  varchar (64) | phone number authentication code  |
+| phone_number |  varchar (64) | users phone number  |
 
 
 </a>
 
 
 ***
+
+<a name="payment-transactions">
+
+> **Table_Name:** `payment_transactions`
+
+| Columns|      Data Type |  Description |
+|----------|:-------------:|------:|
+| password | varchar (16) |  |
+| payment_id | int (11) |  |
+| response_text | text |  |
+| status |  char (1)  |   |
+
+
+</a>
+
+
+***
+
 
 <a name="email-confirm">
 

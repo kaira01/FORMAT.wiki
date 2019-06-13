@@ -59,6 +59,8 @@ The initial step in having a **NativeCamp** account is to fill up the necessary 
 > |<li>removed update all emails and add  functionality</li>| id, password|
 > |<li>update user data with campaign code</li>| campaign_id, id|
 > |<li>validates user</li>| email, password, monthly_payment, api_token|
+> |<li>updates user's platform to SPLP</li>| id |
+> |<li>updates user's platform to PCLP</li>| platform, id |
 
 
 <br>
@@ -109,8 +111,9 @@ Following that, the second step requires the users to input their desired nickna
 > |  Conditions  |   Columns |
 > | ------------- |:-------------:|
 > |<li>check if user is already registered</li>| parent_id, charge_flg |
+> |<li>gets user's data</li>| parent_id, charge_flg |
 > |<li>if status is not yet 1 (member)</li>| nickname, birthday, gender  |
-> |<li>in the case of internal IP, add something that TEST can be found at the beginning of the name</li>| nickname , user_id, nickname, birthday, gender|
+> |<li>in the case of internal IP, add something that TEST can be found at the beginning of the name</li>| nickname, id, gender, birthday |
 
 > **Table Name:** [payments](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#payments) 
 
@@ -185,6 +188,10 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
 > |<li>set user id</li>| id|
 > |<li>check user id session</li>| id, hash16|
 > |<li>create payment transaction</li>| id, hash16|
+> |<li>get user's data</li>| email, id, parent_id, charge_flg|
+> |<li>check if user's already registered</li>| parent_id, charge_flg|
+
+
 
 > **Table Name:** [payments](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#payments) 
 

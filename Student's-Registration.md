@@ -44,7 +44,22 @@ The initial step in having a **NativeCamp** account is to fill up the necessary 
 
 > **Routes:** `/register`
 
->  **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users)  &nbsp;&nbsp;&nbsp;  **Columns:** `email, password` 
+>  **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users)  &nbsp;&nbsp;&nbsp;  
+
+> |  Conditions  |   Columns |
+> | ------------- |:-------------:|
+> |<li>check action to use</li>| password, email |
+> |<li>check for duplicate email address</li>| id, status |
+> |<li>in case of temporary registration even if duplicates, leave only the email address and prepare for overwriting</li>| email, password, api_token |
+> |<li>get user id</li>| id, nickname, birthday, gender, password, settlement_currency_id|
+> |<li>get timezone id</li>| id, email, created, platform, nickname, gender, birthday, password, settlement_currency_id, native_language2|
+> |<li>determine if campaign_code is friend referral</li>| referral_id|
+> |<li>check if campaign master exists and is valid</li>| campaign_id|
+> |<li>check when email exists or not</li>| native_language2, created, password|
+> |<li>removed update all emails and add  functionality</li>| id, password|
+> |<li>update user data with campaign code</li>| campaign_id, id|
+> |<li>validates user</li>| email, password, monthly_payment, api_token|
+
 
 <br>
 
@@ -89,7 +104,24 @@ Following that, the second step requires the users to input their desired nickna
 
 > **Routes:** `/register/user_info`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp;&nbsp;&nbsp; **Columns:** `nickname, birthday, gender`
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users)
+
+> |  Conditions  |   Columns |
+> | ------------- |:-------------:|
+> |<li>check if user is already registered</li>| parent_id, charge_flg |
+> |<li>if status is not yet 1 (member)</li>| nickname, birthday, gender  |
+> |<li>in the case of internal IP, add something that TEST can be found at the beginning of the name</li>| nickname , user_id, nickname, birthday, gender|
+
+> **Table Name:** [payments](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#payments) 
+
+> |  Condition  |   Columns |
+> | ------------- |:-------------:|
+> |<li>check if user has card authorization</li>| user_id, form_type |
+
+
+
+
+
 
 <br>
 
@@ -139,7 +171,38 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
 
 > **Routes:** `/register/credit`
 
-> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) &nbsp;&nbsp;&nbsp; **Columns:** `cardnumber, expyy, expmm, username` 
+> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) 
+
+> |  Conditions  |   Columns |
+> | ------------- |:-------------:|
+> |<li>register with credit card</li>| cardnumber, expyy, expmm, username, money |
+> |<li>card holder's name to UPPERCASE</li>| username |
+
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) 
+
+> |  Conditions  |   Columns |
+> | ------------- |:-------------:|
+> |<li>set user id</li>| id|
+> |<li>check user id session</li>| id, hash16|
+> |<li>create payment transaction</li>| id, hash16|
+
+> **Table Name:** [payments](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#payments) 
+
+> |  Conditions  |   Columns |
+> | ------------- |:-------------:|
+> |<li>check if user has card authorization</li>| user_id, form_type |
+
+> **Table Name:** [payment_transactions](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#payment-transactions) 
+
+> |  Condition  |   Columns |
+> | ------------- |:-------------:|
+> |<li>register with credit card</li>| password |
+
+> **Table Name:** [z_payment_succeeded](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#zpayment-success) 
+
+> |  Condition  |   Columns |
+> | ------------- |:-------------:|
+> |<li>register with credit card</li>| clientip |
 
 <br>
 

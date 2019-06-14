@@ -38,7 +38,7 @@ The initial step in having a **NativeCamp** account is to fill up the necessary 
  
 <br>
 
-<img src="https://i.gyazo.com/94cf533fda1998cc32e675d8a32836ee.png" alt="create account" width=700 height=500 />
+<img src="https://i.gyazo.com/cca24a9d162aaa40fd0cccb0f3776245.png" alt="create account" width=700 height=500 />
 
 > **Controller Name:** `RegisterController/create_account` 
 
@@ -46,7 +46,7 @@ The initial step in having a **NativeCamp** account is to fill up the necessary 
 
 >  **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users)  &nbsp;&nbsp;&nbsp;  
 
-> |  Conditions  |   Columns |
+> |  Methods/Functions | Affected Columns |
 > | ------------- |:-------------:|
 > |check action to use| password, email |
 > |check for duplicate email address| id, status |
@@ -70,7 +70,7 @@ The initial step in having a **NativeCamp** account is to fill up the necessary 
 _<li>Every field follows specific formats that must be followed otherwise these display messages will hinder the user to the next step.</li>_
 
 
-| Mail Address Conditions  |   Display Messages |
+| Mail Address (メールアドレス) Conditions  |   Display Messages |
 |---	             |---	|
 |_empty mail address_ | "The format of email address is incorrect or contains invalid characters (double-byte characters cannot be set." ("メールアドレスの形式が正しくないか、使用できない文字が含まれています(全角文字などは設定できません)")|
 |_invalid format_ | "Incorrect email address format or invalid character is entered." (Full-width characters cannot be entered). ("メールアドレスの形式が正しくないか、使用できない文字が含まれています(全角文字などは設定できません")|
@@ -78,7 +78,7 @@ _<li>Every field follows specific formats that must be followed otherwise these 
 |_mail add and email add(confirm) does not match_| "Email address (for confirmation) does not match." ("メールアドレス（確認用）が一致しません。") |
 
 
-| Password Conditions  |   Display Messages |
+| Password (パスワード) Conditions  |   Display Messages |
 |---	             |---	|
 |_empty password_ | "Please enter your password." ("パスワードを入力してください。")|
 |_password is < 8_ |"Please enter a password between 8 and 16 characters." ( "パスワードは8文字以上16文字以下で入力してください")|

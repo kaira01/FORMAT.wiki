@@ -44,13 +44,7 @@ The initial step in having a **NativeCamp** account is to fill up the necessary 
 
 > **Routes:** `/register`
 
->  **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users)  &nbsp;&nbsp;&nbsp;  
-
-> |  Conditions | Affected Columns |
-> | ------------- |:-------------:|
-> |check for duplicate email address| id, status |
-> |get timezone id| id, email, created, platform, nickname, gender, birthday, password, settlement_currency_id, native_language2|
-> |determine if campaign_code is friend referral| id |
+>  **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users)  &nbsp;&nbsp;&nbsp; **Columns:** `email, password`
 
 
 <br />
@@ -96,11 +90,8 @@ Following that, the second step requires the users to input their desired nickna
 
 > **Routes:** `/register/user_info`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users)
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp;&nbsp;&nbsp; **Columns:** `id, nickname, birthday, gender`
 
->  |   Columns |
-> | :-------------:|
-> | id, nickname, birthday, gender |
 
 <br />
 

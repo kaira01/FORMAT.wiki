@@ -44,13 +44,20 @@ Since these questions are deemed necessary and important, users need to provide 
 <a name="lesson-environment-check">
 
 ***
-<br>
+<br />
 
 ## Lesson Environment Check 
 
-The lesson environment check is performed to determine whether the devices (browser, camera and microphone) are working or not. When all fields are labeled **'ok'**, users can start a lesson anytime. 
+The lesson environment check is performed to determine whether the devices (browser, camera and microphone) are working or not. After the [registration's notice](https://github.com/kaira01/FORMAT/wiki/Student's-Registration#notice), a display dialog pops on the screen which will guide users on the next stage. 
 
-<img src="https://i.gyazo.com/ae3ca2b2f90731a97fa9b737972c512b.png" alt="lesson check" width=650 height=400>
+<img src="https://gyazo.com/de85753dd8b4acdcf3a1592abb62a2f2.png" alt="lesson check" width=650 height=400 />
+
+<br />
+<br />
+
+_> Users only have to follow the steps and a new tab will open which will direct them here._
+ 
+<img src="https://i.gyazo.com/b9edeea34dface4fc6d8a179d4c0d4c2.png" alt="lesson check" width=650 height=400 />
 
 > **Controller Name:** `TestConnectController/registerConnect`
 
@@ -61,13 +68,13 @@ The lesson environment check is performed to determine whether the devices (brow
 <a name="request-sms-auth">
 
 ***
-<br>
+<br />
 
 ## Request for SMS Authentication 
 
 Upon completion of the three stages of registration, users will be ask to input the correct values on both the **_country_** and the **_phone number_** fields. Once they've enrolled a valid phone number (which follows their country code), they will be ask to enter the authentication number next. 
 
-<img src="https://i.gyazo.com/6346acba7b3b54e5c434bbf487910911.png" alt="sms request" width=650 height=400>
+<img src="https://i.gyazo.com/1a2cb69e12a27c838ca24f5b182d6e1a.png" alt="sms request" width=650 height=400>
 
 > **Controller Name:** `SmsAuthController/send`
 
@@ -75,17 +82,17 @@ Upon completion of the three stages of registration, users will be ask to input 
 
 > **Table Name:** [phone_sms_auths](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#phone-sms-auth) &nbsp;&nbsp;&nbsp; **Column:** `phone_number`
 
-<br>
+<br />
 
 _<li>If phone number is already registered, an error message is displayed:</li>_ `"The phone number is already registered. If you would like to rejoin as a member before, please contact us from the inquiry"`
 
-[Corresponding Area](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%22179vRCdR4YVudJgB1ybomNqTNXWc4n6Xu%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D)
+[Corresponding Area](http://faq.nativecamp.net/print/faq/5542?category_id=187)
 
-[About SMS Authentication](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221LPj90GuYSa-AgU0wIy1uwRPIoA2mxWCj%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D)
+[About SMS Authentication](http://faq.nativecamp.net/print/faq/5789?category_id=193)
 
-[If you wish to join a family plan and do not have a mobile number](https://i.gyazo.com/32f52dd0227f4ec11d3842a5cb881a2a.png)
+[If you wish to join a family plan and do not have a mobile number](http://faq.nativecamp.net/print/faq/7945?category_id=187)
 
-[Native Camp Members Support Center](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)
+[Native Camp Members Support Center](https://i.gyazo.com/281d54218f0aee173406c256ba835792.png)
 
 
 </a>
@@ -93,14 +100,13 @@ _<li>If phone number is already registered, an error message is displayed:</li>_
 <a name="enter-auth-number">
 
 ***
-<br>
+<br />
 
 ## Enter Authentication Number
 
-If the number they've provided is correct, chances are they will receive a confirmation number which they will input before they can start a lesson. 
+If the provided phone number is correct, they will receive a confirmation number which can be use for authentication purpose. Naturally, inputting the right 4-digit code completes the process and proceeds the user to the search page for teachers. 
 
-
-<img src="https://i.gyazo.com/3f3aaf1d6af0cf8bb420acdf3f4f0f77.png" alt="auth number" width=650 height=400>
+<img src="https://i.gyazo.com/560d9c9881a3f9b297ba7b8f422a4dc3.png" alt="auth number" width=650 height=400>
 
 > **Controller Name:** `SmsAuthController/auth`
 
@@ -108,19 +114,19 @@ If the number they've provided is correct, chances are they will receive a confi
 
 > **Table Name:** [phone_sms_auths](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#phone-sms-auth) &nbsp;&nbsp;&nbsp; **Column:** `auth_code`
 
-<br>
+<br />
 
 _<li>If the authentication code turns out incorrect, the display message is:</li>_ `"※ Please enter the authentication code." ("※認証コードを入力してください。")`
 
-[Corresponding Area](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%22179vRCdR4YVudJgB1ybomNqTNXWc4n6Xu%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D)
+[Corresponding Area](http://faq.nativecamp.net/print/faq/5542?category_id=187)
 
-[About SMS Authentication](http://drive-html-viewer.pansy.at/?state=%7B%22ids%22:%5B%221LPj90GuYSa-AgU0wIy1uwRPIoA2mxWCj%22%5D,%22action%22:%22open%22,%22userId%22:%22108814499421595590720%22%7D)
+[About SMS Authentication](http://faq.nativecamp.net/print/faq/5789?category_id=193)
 
-[Native Camp Members Support Center](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)
+[Native Camp Members Support Center](https://i.gyazo.com/281d54218f0aee173406c256ba835792.png)
 
 </a>
 
-<br>
+<br />
 
 [Back to TOP](#quest-top)
 

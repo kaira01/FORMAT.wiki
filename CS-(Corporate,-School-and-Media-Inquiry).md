@@ -137,8 +137,7 @@ For media personnel and media-relevant concerns, users can choose the **Media an
 | Reply to email address (返信先メールアドレス)| _empty_  | Email address is a required item. Please enter. (メールアドレスは必須項目です。入力してください。) |
 | Reply to email address (for confirmation) (返信先メールアドレス(確認用)) | _empty_  | Email address does not match. Please try again. (メールアドレスが一致しません。再度入力してください。) |
 | phone number (電話番号) | _empty_  | Phone number is a required item. Please enter. (電話番号は必須項目です。入力してください。)|
-| Please tell us your questions and content (ご質問やご相談内容を
-お聞かせ下さい) | _empty_  | Please enter your inquiry details. (お問い合わせ内容を入力してください。)|
+| Please tell us your questions and content (ご質問やご相談内容をお聞かせ下さい) | _empty_  | Please enter your inquiry details. (お問い合わせ内容を入力してください。)|
 
 <br />
 

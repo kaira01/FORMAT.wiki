@@ -87,7 +87,16 @@ _<li>An activation link is sent on the enrolled email address of users which the
 <br />
 
 _<li>Should mistakes occur, the system displays this page along with the corresponding error messages:</li>_
-![forgot activate](https://gyazo.com/bbed55a2937acbce665967a734e49cf2.png)
+![forgot activate](https://gyazo.com/76bf75994ba900c2d4b93210bba18c38.png)
+
+| Password (パスワード) Conditions  |   Display Messages |
+|---	|---	|
+|_password is empty_ | "Please fill out this field." |
+|_password has 8 or less characters_ |"Please enter a password between 8 and 16 characters." ("パスワードは8文字以上16文字以下で入力してください。") |
+|_password (confirmation) has 8 or less characters_ |"Please enter a password confirmation using 8 to 16 characters." ("パスワード確認は8文字以上16文字以下で入力してください。")|
+|_password contains special characters_ | "Please enter your password in half-width alphanumeric characters. " ("パスワードは半角英数字で入力してください。") |
+|_password (confirmation) contains special characters_ | "Please enter your password confirmation in single-byte alphanumeric characters. "("パスワード確認は半角英数字で入力してください。") |
+|_both password fields didn't match_ | "Passwords do not match." ("パスワードが一致しません。") |
 
 <br />
 

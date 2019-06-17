@@ -31,7 +31,7 @@ This is the contact service/ inquiry page that allows users to raise queries reg
 
 <br>
 
-Clicking any of the links will open a new page which will display like the one below. This page shows the type of inquiry, user's mail address and the content of inquiry as well.
+Clicking any of the links will open a new page which will display like the one below. This page shows the inquiry items (お問い合わせ項目),  mail address (メールアドレス) and the content of inquiry (お問い合わせ内容) as well.
 
 ![about registration](https://i.gyazo.com/11eec2dee99a296bfb880c686c1ea72b.png)
 
@@ -51,7 +51,7 @@ Although all categories follow the same format and style, the value of the inqui
 
 <br />
 
-On the other hand, categories 3 (general lessons), 21 (video and audio problems) and 22 (interruption of lessons, etc.) have **The target lesson for inquiries(お問い合わせ対象のレッスン)** dropdown that contains related inquiries. 
+On the other hand, only categories 3 (general lessons), 21 (video and audio problems) and 22 (interruption of lessons, etc.) have **The target lesson for inquiries(お問い合わせ対象のレッスン)** dropdown that contains related inquiries. 
 
 _Example: /cs/22_
 
@@ -90,7 +90,7 @@ Sending the inquiry proceeds here whereas returning will return users to the pre
 
 ## Contact History
 
-The contact history is a page where users can review their previous inquiries. All submitted inquiries are displayed and listed in descending order according to the submission date. Users can view them anytime. For filtered results, a search bar is available that will only require keywords to display specific result. 
+The contact history is a page where users can review their previous inquiries. All submitted inquiries are displayed and listed in descending order according to the submission date. Users can view them anytime. For filtered results, a search bar is available that will ask users to **enter keyword (キーワードを入力)** to display a list of possible outputs. 
 
 ![cs history](https://i.gyazo.com/cec587ec18dcb4cb13164840c7b92f26.png)
 
@@ -102,9 +102,9 @@ The contact history is a page where users can review their previous inquiries. A
 
 <br>
 
-_> Here is an example of a certain inquiry which contains a content that will allow users to provide a follow-up feedback or short replies. Succeeding contents will then be displayed next to their previous inquiry._
+_> Here is an example of a certain inquiry which contains a **Content of Inquiry (お問い合わせ内容)** textarea that will allow users to provide a follow-up feedback or short replies. As contents are written and submitted by clicking the Reply(返信する) button, succeeding contents will then be displayed next to their initial inquiry._
 
-![no reply cs](https://i.gyazo.com/5efd6735d26a9f6ede78732ef9903aa2.png)
+![no reply cs](https://i.gyazo.com/f749ecc6d0783c063e0d21b79f012e08.png)
 
 > **Controller Name:** `CsController/history_detail`
 

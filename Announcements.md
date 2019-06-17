@@ -22,7 +22,7 @@ If there are announcements, they are usually displayed here and can be :heavy_ch
 
 <a name="mark-read">
 
-<img src="https://i.gyazo.com/1b917342c7d04d0038d0369b1d26d1e4.png" alt="normal announcements" width=650, height=150 />
+<img src="https://i.gyazo.com/fb6e4d4e95455b9b9049c8ac6132253a.png" alt="normal announcements" width=650, height=150 />
 
 </a>
 

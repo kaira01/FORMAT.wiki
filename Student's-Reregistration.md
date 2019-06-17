@@ -33,25 +33,23 @@ The re-registration or re-enrollment page allows deactivated/ withdrawn **Native
 
 <br />
 
-[for those who have forgotten their password](https://github.com/kaira01/FORMAT/wiki/Student's-Login-(Main-Login)#forgotten-passwords)
-
-[Native Camp Members Support Center](https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png)
+[for those who have forgotten their password](https://github.com/kaira01/FORMAT/wiki/Student's-Login-(Main-Login)#forgotten-passwords) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp; [Native Camp Members Support Center](https://camo.githubusercontent.com/ec6c3fc1380fd02493e4bef40444954acd0314ac/68747470733a2f2f692e6779617a6f2e636f6d2f34393866306437353236626339393164613262313762306436396633353266612e706e67)
 
 <br />
 
 |  Mail Address (メールアドレス) Conditions  |   Display Messages |
 |---	|---	|
-|_mail add is empty_ | "Please fill out this field." |
-|_mail add is incomplete_ |" Please enter a part following “@”. **_`<value>`_** is incomplete." |
-|_mail add contains special character/s_ |"A part followed by “@” should not contain the symbol **_`<special character>`_** " |
-|_mail add contains wrong/extra letters_ |"The membership registration could not be confirmed at this email address. Please confirm your email address or register as a new member here." ("このメールアドレスでは会員登録が確認できませんでした。メールアドレスをご確認いただくか、こちらから新規会員登録を行ってください。")|
-|_existing mail add_ |" There is no need to rejoin. Please login from here" ("再入会の必要がありません。こちらからログインしてください。") |
+|_empty field_ | "Please fill out this field." |
+|_incomplete_ |" Please enter a part following “@”. **_`<value>`_** is incomplete." |
+|_contains special character/s_ |"A part followed by “@” should not contain the symbol **_`<special character>`_** " |
+|_contains wrong/extra letters_ |"The membership registration could not be confirmed at this email address. Please confirm your email address or register as a new member here." ("このメールアドレスでは会員登録が確認できませんでした。メールアドレスをご確認いただくか、こちらから新規会員登録を行ってください。")|
+|_existing mail address_ |" There is no need to rejoin. Please login from here" ("再入会の必要がありません。こちらからログインしてください。") |
 
 
 |  Password (パスワード) Conditions  |   Display Messages |
 |---	|---	|
-|_password is empty_ | "Please fill out this field." |
-|_password is wrong / contains special character/s_ |" Password is incorrect." ("パスワードが正しくありません。")|
+|_empty field_ | "Please fill out this field." |
+|_contains wrong/ special character(s)_ |" Password is incorrect." ("パスワードが正しくありません。")|
 
 <br />
 
@@ -100,23 +98,18 @@ Changing the current credit card into a new one requires a new entry of card num
 
 <img src="https://i.gyazo.com/3ef794936b836d75cd373618ca290375.png" alt="newcard" width=600 height=450/>
 
-<sup>(Choosing the new credit card [radio button](https://www.google.com/search?q=radio+button+define&oq=radio+button+define&aqs=chrome..69i57j0l5.2593j0j7&sourceid=chrome&ie=UTF-8/ "radio button define") will prompt the user to input new credit card information.)</sup>
-
 > **Controller Name:** `PaymentController/payment_credit_change`
-
-> **Table Name:** 
 
 
 <br />
 
 <a name="tooltip2">
 
-:closed_lock_with_key: [Information is protected](#tooltip2/ "We are protecting personal information with SSL encryption technology. Your entry will be sent securely through the encryption process. ※ There is no concern that a third party can steal the information.") - hovering on this link opens the value of the [tooltip](https://www.google.com/search?q=tooltip+define&oq=tooltip+define&aqs=chrome.0.69i59j0l5.1983j0j4&sourceid=chrome&ie=UTF-8/ "tooltip definition" )
-
+:closed_lock_with_key: [Information is protected](#tooltip2/ "We are protecting personal information with SSL encryption technology. Your entry will be sent securely through the encryption process. ※ There is no concern that a third party can steal the information.") - hovering on this link opens the value of the tooltip. 
 </a>
 
-|  Conditions  |   Display Messages |
-|---	|---	|
+|  Fields  |  Display Messages |
+|:---:	|---  |
 |_empty credit card number (クレジットカード番号)_ | "Please enter "card number." ("「カード番号」を入力してください。") |
 |_invalid credit card number (クレジットカード番号)_ |" Please input "Card number" correctly." ("「カード番号」を正しく入力してください。") |
 |_no selected EXPIRATION date MONTH (有効期限　月)_ | "Please enter "expiration date (month)." ("「有効期限(月)」を入力してください。")|
@@ -126,7 +119,7 @@ Changing the current credit card into a new one requires a new entry of card num
 
 <br />
 
-Enrolling for a new credit card follows the same procedures as the registered credit card. Users can confirm the details before they will receive a welcome back message.  
+Enrolling for a new credit card follows the same procedures as the registered credit card. Users can confirm the details before they will receive a welcome back message. And, of course, it's very important that they have written the correct credit card information. 
 
 <img src="https://i.gyazo.com/7a5545ca3dbd6e8a766e9e210fb2a2e0.png" alt="payment_credit_charge_confirm " width=600 height=450/>
 

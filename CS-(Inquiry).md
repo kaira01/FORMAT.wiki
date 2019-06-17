@@ -23,7 +23,7 @@
 
 This is the contact service/ inquiry page that allows users to raise queries regarding any troubles, concerns, issues etc.  they've encountered while using **NC** site. 
 
-![cs](https://i.gyazo.com/550958e03296dae1b128be147f26968b.png)
+![cs](https://i.gyazo.com/498f0d7526bc991da2b17b0d69f352fa.png)
 
 > **Controller Name:** `CsController`
 
@@ -33,7 +33,7 @@ This is the contact service/ inquiry page that allows users to raise queries reg
 
 Clicking any of the links will open a new page which will display like the one below. This page shows the type of inquiry, user's mail address and the content of inquiry as well.
 
-![about registration](https://i.gyazo.com/257028a0b7ff48d19d546052b3232927.png)
+![about registration](https://i.gyazo.com/11eec2dee99a296bfb880c686c1ea72b.png)
 
 > **Controller Name:** `CsController`
 
@@ -45,9 +45,17 @@ _<li>If the content of inquiry's field is empty, an error message is displayed:<
 
 ***
 
-Although all categories follow the same format and style, the value of the inquiry item is altered when a different link is chosen. As you can see, the inquiry items changed into login password as soon as the user chooses it. The same thing happens when other links are chosen. 
+Although all categories follow the same format and style, the value of the inquiry item changes when a different link is chosen. As you can see, the inquiry items changed into login password as soon as the user chooses it. The same thing happens when other links are chosen. 
 
 [![inquiry items](https://i.gyazo.com/d5d748a027ff0edb327305f30b91b679.gif)](https://gyazo.com/d5d748a027ff0edb327305f30b91b679)
+
+<br />
+
+On the other hand, categories 3 (general lessons), 21 (video and audio problems) and 22 (interruption of lessons, etc.) have **The target lesson for inquiries(お問い合わせ対象のレッスン)** dropdown that contains related inquiries. 
+
+_Example: /cs/22_
+
+![cs category 22](https://i.gyazo.com/607e595a96ab2b87687aa7fad643c296.png)
 
 
 ***
@@ -55,7 +63,7 @@ Although all categories follow the same format and style, the value of the inqui
 
 Should the users complete their inquiry, clicking the **next** button proceeds them to the confirmation page which allows them to check whether the information they've input is right or wrong. 
 
-![confirm and send](https://i.gyazo.com/148d0685a6c0ba4f3060ff5c3fa504a6.png)
+![confirm and send](https://i.gyazo.com/4f7004f6fff93a8618b9630e136eccfc.png)
 
 > **Controller Name:** `CsController/confirm_inquiry`
 
@@ -65,7 +73,7 @@ Should the users complete their inquiry, clicking the **next** button proceeds t
 
 Sending the inquiry proceeds here whereas returning will return users to the previous page. 
 
-![complete](https://i.gyazo.com/778fd4c393feae3e00c7f7d01d38227e.png)
+![complete](https://i.gyazo.com/aa15220e9db7958c77b15642d0d7b19d.png)
 
 > **Controller Name:** `CsController/complete`
 
@@ -84,7 +92,7 @@ Sending the inquiry proceeds here whereas returning will return users to the pre
 
 The contact history is a page where users can review their previous inquiries. All submitted inquiries are displayed and listed in descending order according to the submission date. Users can view them anytime. For filtered results, a search bar is available that will only require keywords to display specific result. 
 
-![cs history](https://i.gyazo.com/9c800355a1727d5e4b828b5297151a56.png)
+![cs history](https://i.gyazo.com/cec587ec18dcb4cb13164840c7b92f26.png)
 
 > **Controller Name:** `CsController/history`
 
@@ -96,7 +104,7 @@ The contact history is a page where users can review their previous inquiries. A
 
 _> Here is an example of a certain inquiry which contains a content that will allow users to provide a follow-up feedback or short replies. Succeeding contents will then be displayed next to their previous inquiry._
 
-![no reply cs](https://i.gyazo.com/2f7f34781fe5be91baf4d406b82246f7.png)
+![no reply cs](https://i.gyazo.com/5efd6735d26a9f6ede78732ef9903aa2.png)
 
 > **Controller Name:** `CsController/history_detail`
 

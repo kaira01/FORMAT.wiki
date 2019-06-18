@@ -22,7 +22,11 @@ If there are announcements, they are usually displayed here and can be :heavy_ch
 
 <a name="mark-read">
 
-<img src="https://i.gyazo.com/fb6e4d4e95455b9b9049c8ac6132253a.png" alt="normal announcements" width=650, height=150 />
+<img src="https://gyazo.com/db6500e027a16caa2ae9a24ea0a50834.png" alt="normal announcements" width=650, height=150 />
+
+Clicking the to the news list link proceeds in here. 
+
+![allread announcements](https://gyazo.com/eeb69aae1e53b1ad15f2b1f17920927d.png) 
 
 </a>
 

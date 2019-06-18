@@ -18,6 +18,8 @@
 
 # ACCOUNT DEACTIVATION/ WITHDRAWAL 
 
+<br />
+
 ## Steps on Withdrawing Account 
 
 Deactivating an account follows some steps. Here are the important things that users have to follow:

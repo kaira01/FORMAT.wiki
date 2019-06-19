@@ -7,7 +7,7 @@ This page displays the users favorite teacher. Teachers who are like by their st
 
 ## No Favorite Teacher/s
 
-- Students who don't have any favorite teacher gets this page with a label `"There is no lecturer registered as a favorite."` It displays nothing except the programmed fields. Still, user can refresh the page. 
+- Students who don't have any favorite teacher has this page with a label `"There is no lecturer registered as a favorite."` It displays nothing except the default fields. Still, a user can refresh the page. 
 
 ![no fave teacher](https://gyazo.com/789cf061d5758145f44b802028223734.png)
 > **Controller Name:** `FavoriteController` &nbsp; **Routes:** `/favorite`
@@ -16,7 +16,7 @@ This page displays the users favorite teacher. Teachers who are like by their st
 
 ## Favorite Teacher/s
 
-- Teacher's lesson status come in [types](https://gyazo.com/c255e53e6a4bc04019468a6b2c194481.png).
+- Teacher's lesson status come in [types](https://gyazo.com/c255e53e6a4bc04019468a6b2c194481.png). Notice that every teacher has a colored circle below their photo. This suggests their current lesson status. 
   
   blue circle contains the value `"Lessons available now"("今すぐレッスン可能")` 
 
@@ -26,7 +26,7 @@ This page displays the users favorite teacher. Teachers who are like by their st
 
 <br />
 
-- Depending on the Instructor display format, teacher's profile can be arranged into many things. 
+- Depending on the Instructor display format, teacher's profile can be arranged into three (3) different ways. 
 
 _For tile display:_ 
 

@@ -42,6 +42,8 @@ In this page, users can view their account information and can even make some mo
 Users are allowed to update/ change/ add information on the respective fields anytime, except for the **nickname** and the **Member ID**. The nickname change requires **NativeCamp** Management's permission and the Member ID is a static field. It means that the user's member ID is for a lifetime to the extent of the program. 
 
 ***
+***
+
 <a name="user-settings">
 
 ## User Settings 
@@ -85,15 +87,13 @@ A [Nickname change](https://gyazo.com/6ab29cf67e1d55d82bc4b6bc077c9682.png) will
 
 **E-mail Address Change**
 
-For **email address change**, it is important to understand and follow the steps correctly. Not to mention the fields have certain conditions which will display error messages for any invalid inputs.
+For **email address change**, it is important to understand and follow the steps correctly. Not to mention the fields have certain conditions which will display error messages for any invalid inputs. [Native Camp Members Support Center](https://gyazo.com/e648a9156525e03650853f050796dbb1.png) &nbsp; AND &nbsp; [Questions](https://gyazo.com/e648a9156525e03650853f050796dbb1.png)
 
 ![Email address change](https://gyazo.com/b282c5324bcc3babc8dd2cf7ddcd04f2.png) 
 
 > **Controller:** `AccountController/changeEmail`
 
 > **Routes:** `/account/change-email`
-
-[Native Camp Members Support Center](https://gyazo.com/e648a9156525e03650853f050796dbb1.png) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp; [Questions](https://gyazo.com/e648a9156525e03650853f050796dbb1.png) 
 
 |Conditions| Display Messages |
 |:---:|--- |
@@ -121,15 +121,13 @@ _And clicking the e-mail address authentication URL on their email address will 
 
 **Change Password**
 
-In order to completely **change password**, conditions are set and must be strictly followed. 
+In order to completely **change password**, conditions are set and must be strictly followed. For users who've forgot their password, they can click the [link](http://faq.nativecamp.net/print/faq/3791) that will direct them to an inquiry page. 
 
 ![change password](https://gyazo.com/08bbfbe7b87aa4edcabb08db3c871a1c.png)
 
 > **Controller Name:** `AccountController/changePass `
 
 > **Routes:** `/account/change-pass`
-
-For users who've forgot their password, they can click the [link](http://faq.nativecamp.net/print/faq/3791) that will direct them to an inquiry page. 
 
 |Conditions| Display Messages |
 |:---:|--- |
@@ -172,38 +170,47 @@ Changing credit card information is similar with adding a new one. Users only ha
 
 <br />
 
-If successful, the display result would be like this:
+If successful, the display result would be like this. Clicking the **return to the setting page** button directs the user to the account setting.
 
 ![credit change success](https://gyazo.com/7ba47b6652116c7159209aae18987262.png)
 
-> **Controller Name:** `PaymentController/payment_credit_change_complete`
-
-Clicking the **return to the setting page** button directs the user to the account setting.  
+> **Controller Name:** `PaymentController/payment_credit_change_complete`  
 
 </a>
 
 ***
-//continue from here
 <a name="add-coin">
 
 **Add a Coin**
 
-**NativeCamp** coins are virtual money used for booking lessons. As the number of coins deplete, users can add more by buying them in which the currency is equivalent to a real life money. _(For example: yen for JPY Users)_. As users spend more, the higher is the **NativeCamp** coins and the service coin they will receive. 
+**NativeCamp** coins are virtual money used for booking lessons. As the number of coins deplete, users can add more by buying them in which the currency is equivalent to a real life money. _(For example: yen for JPY Users)_. As users spend more, the higher is the **NativeCamp** coins and the service coin they will receive. [about coin](https://gyazo.com/fd5d563a553e2624556c3be2940b4013.png)
 
-![Add coins](https://gyazo.com/1aa8487f3031b21e75fad9857235a92f.png) 
+![Add coins](https://gyazo.com/1aa8487f3031b21e75fad9857235a92f.png)
 
-/user/coin/confirm
+> **Controller Name:** `PointsController`
+
+> **Routes:** `/coin`
+
+<br />
+
+Once the user finds a specific amount, a confirmation page will show up before a final purchase is made. If the user wishes to buy and wants to complete a purchase, a [complete coin purchase dialog](https://gyazo.com/f44d7d025596d071f060a603c4acf8d5.png) pops next.  
 
 ![coin confirm](https://gyazo.com/37266d71f064b7c02b51fe6386506be1.png)
 
-![completed coin purchase dialog](https://gyazo.com/f44d7d025596d071f060a603c4acf8d5.png)
+> **Controller Name:** `PointsController/confirm` 
 
+> **Routes:** `/coin/confirm`
 
-/payment/failure_settlement
+<br />
+
+***
+However, there are certain factors (most likely the used cards) that will result to a failed settlement. If any problems occur, users won't be able to make a purchase and the total coin remains as it is. The user will then be ask to return to the [credit card information change page](https://github.com/kaira01/FORMAT/wiki/#credit-info-change)
 
 ![failure payment](https://gyazo.com/f8be7cbb3e95358a844ca4f6cea19866.png)
 
-If the presented credit card number turns out a failure, a settlement failure occurs which will ask the user to return to the [credit card information change page](https://github.com/kaira01/FORMAT/wiki/#credit-info-change)
+> **Controller Name:** `PaymentController/failure_settlement`
+
+***
 
 </a>
 
@@ -212,21 +219,31 @@ If the presented credit card number turns out a failure, a settlement failure oc
 
 <a name="usage-details">
 
-**Usage Details**
+**Usage Details (Web Receipt Issued)**
+
+For Premium Plan users, they can ask for receipts on every transaction made. _(For example: monthly payment)_ Choosing any of the following shows a virtual receipt.[sample receipt](https://i.gyazo.com/63f1d73b2c22ca69de8ca95e52f9ec5d.png)
 
 ![Usage details (web receipts issued)](https://gyazo.com/296e8ad3fbb7d461263e1b6fa55400f7.png) 
 
-![sample receipt](https://i.gyazo.com/63f1d73b2c22ca69de8ca95e52f9ec5d.png)
+
+***
+
+A Certificate of Attendance link can be seen above which contains a form field that will require valid and correct data before a virtual [certificate](https://gyazo.com/995d11a60a0779991677492c162b1f50.png) is presented. If the name field contains no value, an error message is displayed. `Please enter your address.("宛名を入力してください。")`
 
 ![certificate of attendance](https://gyazo.com/fd3d40399c74f5729a1be050937b71d1.png)
 
-![certificate of attendace-top](https://gyazo.com/f51bfdb0e2048522cbd4d1d4f3cac952.png)
+> **Controller Name:** `CertificateController`
 
-![certificate of attendance-bottom](https://i.gyazo.com/4c96675fa4d77c92f6393b3dc4cbf246.png)
+> **Routes:** `/certificate`
+
+<br />
+
+Another scenario of an error warning is when a user has not yet attended a class or haven't tried one before. In the example below, a user receives an error warning after the system recognizes that he/she has not completed a Callan Method stage. Because of that, all fields in the form is non-editable. The error code is `"There is still no stage of the Callan method that has been completed." ("修了したカランメソッドのStageがまだありません。")`
 
 ![callan error attendance](https://gyazo.com/3558d543110182cfba789db6d24939f7.png)
 
-error code ("There is still no stage of the Callan method that has been completed.")("修了したカランメソッドのStageがまだありません。")
+
+***
 
 </a>
 
@@ -237,27 +254,27 @@ error code ("There is still no stage of the Callan method that has been complete
 
 **Campaign Details**
 
+This section consists the details of a campaign. Currently, **NC** features refer a friend campaign which encourages the users to invite their family, friends, relatives, neighbors, etc to **NativeCamp**. Besides the steps on how to invite people, an invitation link and Q&A's are also presented which will further explain how the campaign works. 
+
 ![Click here for campaign details top](https://gyazo.com/9d20e4776ee35b94827d7ed84f0f5784.png)  
 
 ![Click here for campaign details bottom](https://gyazo.com/cfa384d46a11295a59905752829caabc.png)
 
 </a>
 
-
 ***
 <a name="family-management">
 
 **Family Management**
 
+In the family management section, users can add a family member that will also use the **NativeCamp** features. With that, they will automatically become the representative. Choosing the [add family member](https://gyazo.com/26b7befad27b29794c633f6b8e21ef26.png) button will open a new page for adding a new family member. [Details of family plan are here>](https://gyazo.com/96b2d17d86b21e4a7f44a107b836ebb1.png) link is found at the upper right side which explains a lot of things about family plan. 
+
 ![Family management](https://gyazo.com/0d69773bb09e239cc8fe9ffd24885678.png) 
 
-//details of family plan are here>
+> **Controller Name:** `FamilyController`
 
-/plan/family
+> **Routes:** `/family`
 
-//add family 
-
-![add family member](https://gyazo.com/26b7befad27b29794c633f6b8e21ef26.png)
 
 </a>
 
@@ -265,6 +282,8 @@ error code ("There is still no stage of the Callan method that has been complete
 
 
 ***
+***
+
 <a name="notification-setting">
 
 ## Notification Setting
@@ -280,7 +299,7 @@ In this section, users can choose between turning the notification on or off whe
 </a>
 
 ***
-
+***
 <a name ="profile-details">
 
 ## Profile Details
@@ -302,6 +321,7 @@ Empty fields return error messages which will restrict the user to save changes 
 
 </a>
 
+***
 ***
 
 <a name="unsubscribed">
@@ -325,3 +345,4 @@ For users who want to deactivate/ withdraw their account, simply clicking the ri
 
 
 
+1. 

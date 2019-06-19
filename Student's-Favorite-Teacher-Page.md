@@ -7,7 +7,7 @@ This page displays the users favorite teacher. Teachers who are like by their st
 
 ## No Favorite Teacher/s
 
-- Students who don't have any favorite teacher has this page with a label `"There is no lecturer registered as a favorite."` It displays nothing except the default fields. Still, a user can refresh the page. 
+- Students who don't have any favorite teacher has this page with a label `"There is no lecturer registered as a favorite."("お気に入りに登録された講師がいません。")` It displays nothing except the default fields. Still, a user can refresh the page. 
 
 ![no fave teacher](https://gyazo.com/789cf061d5758145f44b802028223734.png)
 > **Controller Name:** `FavoriteController` &nbsp; **Routes:** `/favorite`

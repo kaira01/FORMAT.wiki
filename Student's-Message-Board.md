@@ -21,6 +21,8 @@
 
 ## NC Plaza
 
+- In order to post topics, questions, concerns, etc., users will only have to click the **Create New Topic** button. Doing so opens a new page for adding a new topic. 
+
 ![nc plaza](https://gyazo.com/ac3907ee3aacff6bb635a8e58fdb39ff.png) 
 
 > **Controller Name:** `MessageBoardController`
@@ -29,22 +31,24 @@
 
 <br />
 
-1. In order to post topics, questions, concerns, etc., users will only have to click the **Create New Topic** button. Doing so opens a new page for adding a new topic.
-
-1. However, clicking the **create** button with a blank entry returns an error message. `"Please enter the content" ("内容を入力してください")`.
-
-1. Once completed and the system found no errors, the create button will open a [dialog box](https://gyazo.com/41e5921c6721b9e6982f6d415f360b62.png) next. 
+**Adding a New Topic:** 
 
 ![new topic](https://gyazo.com/7f5ba84992c219d8357c7d1f458c2213.png)
 
 > **Controller Name:** `MessageBoardController/new_topic`
 
 > **Routes:** `/message-board/new_topic`
+
+- Clicking the **create** button with a blank entry returns an error message. `"Please enter the content" ("内容を入力してください")`.
+
+- Once completed and the system found no errors, the create button will open a [dialog box](https://gyazo.com/41e5921c6721b9e6982f6d415f360b62.png) next. 
+
+
 <br />
 
 ***
 
-### Topic & Comment Conditions
+**Topic & Comment Conditions**
 
 - For editing topics, simply selecting the [Edit Topic](https://gyazo.com/6ea7eee5e418440c44c29428229c1b76.png) link allows users to make or cancel changes made.
 

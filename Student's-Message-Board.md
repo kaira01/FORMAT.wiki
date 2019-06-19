@@ -29,7 +29,11 @@
 
 <br />
 
-In order to post topics, questions, concerns, etc., users will only have to click the **Create New Topic** button. Doing so opens a new page for adding a new topic. However, clicking the **create** button with a blank entry returns an error message. `"Please enter the content" ("内容を入力してください")`. Once completed and the system found no errors, the create button will open a [dialog box](https://gyazo.com/41e5921c6721b9e6982f6d415f360b62.png) next. 
+1. In order to post topics, questions, concerns, etc., users will only have to click the **Create New Topic** button. Doing so opens a new page for adding a new topic.
+
+1. However, clicking the **create** button with a blank entry returns an error message. `"Please enter the content" ("内容を入力してください")`.
+
+1. Once completed and the system found no errors, the create button will open a [dialog box](https://gyazo.com/41e5921c6721b9e6982f6d415f360b62.png) next. 
 
 ![new topic](https://gyazo.com/7f5ba84992c219d8357c7d1f458c2213.png)
 

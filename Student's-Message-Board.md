@@ -15,7 +15,7 @@
 ***
 # MESSAGE BOARD
 
-**NativeCamp's** message board allows everyone to post a topic and start a conversation with other learners. It provides a space where learners can interact, learn and share information together, allowing greater learning and continuity when developing English skills. Comments, stories and other concerns related to **NC** can also be posted. [contact us](https://github.com/kaira01/FORMAT/wiki/CS-(Inquiry)#inquiries) &nbsp; AND &nbsp;[NativeCamp Plaza Usage Rules](https://gyazo.com/e4b6d3f0dd66eada3481bff9aa7eef05.png)
+**NativeCamp's** message board allows everyone to post a topic and start a conversation with other learners. It provides a space where learners can interact, learn and share information together, allowing greater learning and continuity when developing English skills. Comments, stories and other concerns related to **NC** can also be posted. 
 
 <br />
 
@@ -23,7 +23,7 @@
 
 ## NC Plaza
 
-- In order to post topics, questions, concerns, etc., users will only have to click the **Create New Topic** button. Doing so opens a new page for adding a new topic. 
+- In order to post topics, questions, concerns, etc., users will only have to click the **Create New Topic** button. Doing so opens a new page for adding a new topic. [contact us](https://github.com/kaira01/FORMAT/wiki/CS-(Inquiry)#inquiries) &nbsp; AND &nbsp;[NativeCamp Plaza Usage Rules](https://gyazo.com/e4b6d3f0dd66eada3481bff9aa7eef05.png)
 
 ![nc plaza](https://gyazo.com/ac3907ee3aacff6bb635a8e58fdb39ff.png) 
 

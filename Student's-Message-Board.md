@@ -36,10 +36,11 @@ In order to post topics, questions, concerns, etc., users will only have to clic
 > **Controller Name:** `MessageBoardController/new_topic`
 
 > **Routes:** `/message-board/new_topic`
+<br />
 
 ***
 
-### Editing Topics 
+### Topic & Comment Conditions
 
 - For editing topics, simply selecting the [Edit Topic](https://gyazo.com/6ea7eee5e418440c44c29428229c1b76.png) link allows users to make or cancel changes made.
 

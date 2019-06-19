@@ -204,7 +204,7 @@ Once the user finds a specific amount, a confirmation page will show up before a
 <br />
 
 ***
-However, there are certain factors (most likely the used cards) that will result to a failed settlement. If any problems occur, users won't be able to make a purchase and the total coin remains as it is. The user will then be ask to return to the [credit card information change page](https://github.com/kaira01/FORMAT/wiki/#credit-info-change)
+However, there are certain factors (most likely the used cards) that will result to a failed settlement. If any problems occur, users won't be able to make a purchase and the total coin remains as it is. The user will then be ask to return to the [credit card information change page](https://github.com/kaira01/FORMAT/wiki/Student's-Account-Setting#credit-info-change)
 
 ![failure payment](https://gyazo.com/f8be7cbb3e95358a844ca4f6cea19866.png)
 

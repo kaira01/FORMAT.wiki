@@ -312,6 +312,8 @@ This section basically describes the users basic information such as **sex, birt
 
 > **Routes:** `/account`
 
+<br />
+
 Empty fields return error messages which will restrict the user to save changes unless data are place. If the required items contain fields, the system returns a message at the top of the page that states `"Your profile has been updated"`. This denotes a successful update. 
 
 |Conditions| Display Messages|

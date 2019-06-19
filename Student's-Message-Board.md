@@ -25,19 +25,15 @@
 
 ![nc plaza](https://gyazo.com/ac3907ee3aacff6bb635a8e58fdb39ff.png) 
 
-> **Controller Name:** `MessageBoardController`
-
-> **Routes:** `/message-board`
+> **Controller Name:** `MessageBoardController` &nbsp; **Routes:** `/message-board`
 
 <br />
 
-**Adding a New Topic:** 
+_Adding a New Topic:_
 
 ![new topic](https://gyazo.com/7f5ba84992c219d8357c7d1f458c2213.png)
 
-> **Controller Name:** `MessageBoardController/new_topic`
-
-> **Routes:** `/message-board/new_topic`
+> **Controller Name:** `MessageBoardController/new_topic` &nbsp; **Routes:** `/message-board/new_topic`
 
 - Clicking the **create** button with a blank entry returns an error message. `"Please enter the content" ("内容を入力してください")`.
 
@@ -50,15 +46,41 @@
 
 **Topic & Comment Conditions**
 
-- For editing topics, simply selecting the [Edit Topic](https://gyazo.com/6ea7eee5e418440c44c29428229c1b76.png) link allows users to make or cancel changes made.
+- For editing topics, simply selecting the **Edit Topic** link allows users to make or cancel changes made.
 
-- When the [To comment](https://gyazo.com/9db76cdf08aa3eaf8e903eca1b9e3342.png) button is click, it allows the users to include additional comments which will create a [thread of comments](https://gyazo.com/fbbd1eb671ff341269b4d2beac8a3695.png) eventually. 
+![edit topic](https://gyazo.com/6ea7eee5e418440c44c29428229c1b76.png)
+
+> **Controller Name:** `MessageBoardController/edit` &nbsp; **Routes:** `/message-board/edit/*`
+
+<br />
+
+- When the **To comment** button is click, it allows the users to include additional comments which will create a thread of comments eventually. 
+
+_Include additional comments:_
+
+<img src ="https://gyazo.com/9db76cdf08aa3eaf8e903eca1b9e3342.png" alt="to comments" width=650 />
+
+> **Controller Name:** `MessageBoardController/detail` &nbsp; **Routes:** `/message-board/detail/*`
+<br />
+
+_Comment Thread:_
+
+![comment thread](https://gyazo.com/dcb0fbb713da36aff8e475b5ae7c4e95.png)
+
+> **Controller Name:** `MessageBoardController/detail` &nbsp; **Routes:** `/message-board/detail/*`
 
 - An error message, `"Please enter the content" ("内容を入力してください")`is displayed when data is not entered. 
 
 - Liking :thumbsup: and unliking :thumbsdown: comments can only be done ONCE. 
 
-- While adding comments is possible, [deleting](https://gyazo.com/6fdcc69e74e5a7e5fb92053b6557e29e.png) them is also likely. But removing contents can only be possible if the user created them. Deleting other contents on the topic list not owned by a user is unlikely. 
+
+<br />
+
+- While adding comments is possible, deleting them is also likely. But removing contents can only be possible if the user created them. Deleting other contents on the topic list not owned by a user is unlikely. 
+
+<img src="https://gyazo.com/fbfcc69db5613c057074b7af2e6b5d6a.png" alt="delete comment" width=650 />
+
+> **Controller Name:** `MessageBoardController/detail` &nbsp; **Routes:** `/message-board/detail/*`
 
 </a>
 
@@ -74,11 +96,10 @@
 
 - By default, the sorting condition is update order. This means that the first topic on display receives the latest update. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ![Topic List](https://gyazo.com/c066634d8d3bd1ce98253e67287081c6.png) 
+<img src="https://gyazo.com/c066634d8d3bd1ce98253e67287081c6.png" alt="topic list" width=650 />
 
-> **Controller Name:** `MessageBoardController`
-
-> **Routes:** `/message-board`
+> **Controller Name:** `MessageBoardController` &nbsp; **Routes:** `/message-board`
+<br />
 
 - In order for users to easily navigate through the lengthy topics and find a particular content, both [search bar and sort](https://gyazo.com/537954ea27a932c6c949232fdce80514.png) can be used. 
 

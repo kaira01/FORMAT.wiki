@@ -18,52 +18,54 @@
 
 #  STUDENT'S REGISTRATION
 
-In order to start a lesson, new users are highly advised to register and have a **NativeCamp** account. Registering allows them to login the next time they will use the program. The registration consists of three (3) important steps:
+New users are highly advised to register and have a **NativeCamp** account. Registering allows them to login the next time they will use the program. The registration consists of three (3) important steps:
 
-&nbsp; &nbsp; a. Create an Account 
+a. Create an Account 
 
-&nbsp; &nbsp; b. User Information 
+b. User Information 
 
-&nbsp; &nbsp; c. Free Trial Registration 
+c. Free Trial Registration 
 
 Completing these stages (without any issues or mistakes) will make a new user an official **NC** student. 
+
+<br />
 
 <a name="create-an-account">
 
 ## Create an Account 
 
-The initial step in having a **NativeCamp** account is to fill up the necessary details on the 'create an account' form. [Native Camp Terms of Use](https://docs.google.com/document/d/1JWc-rk7NpWgRnilwdUs0iSe1rLJJ5WDxnCPy9IfbmDg) &nbsp; AND &nbsp; [About Personal Information Handling](https://docs.google.com/document/d/1imhlJbifKUpFoJgNQwsa2aItVhKjmY6yH3p3Tcyms54) 
+- The initial step in having a **NativeCamp** account is to fill up the necessary details on the 'create an account' form. [Native Camp Terms of Use](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png) &nbsp; AND &nbsp; [About Personal Information Handling](https://gyazo.com/6bce0290700cc4cfb745673221525370.png) 
  
 <br />
 
 <img src="https://i.gyazo.com/cca24a9d162aaa40fd0cccb0f3776245.png" alt="create account" width=700 height=500 />
 
-> **Controller Name:** `RegisterController/create_account` 
+> **Controller Name:** `RegisterController/create_account` &nbsp; **Routes:** `/register`
 
-> **Routes:** `/register`
-
->  **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users)  &nbsp;&nbsp;&nbsp; **Columns:** `email, password`
+>  **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp; **Columns:** `email, password`
 
 <br />
 
 | Mail Address Conditions  |   Display Messages |
-|---	             |---	|
-|_empty mail address_ | "The format of email address is incorrect or contains invalid characters (double-byte characters cannot be set." ("メールアドレスの形式が正しくないか、使用できない文字が含まれています(全角文字などは設定できません)")|
+|---	 |---	|
+|_empty_ | "The format of email address is incorrect or contains invalid characters (double-byte characters cannot be set." ("メールアドレスの形式が正しくないか、使用できない文字が含まれています(全角文字などは設定できません)")|
 |_invalid format_ | "Incorrect email address format or invalid character is entered." (Full-width characters cannot be entered). ("メールアドレスの形式が正しくないか、使用できない文字が含まれています(全角文字などは設定できません")|
 |_existing account_| "The specified email address is already in use." ("指定されたメールアドレスは既に使用されています。") |
 |_mail add and email add(confirm) does not match_| "Email address (for confirmation) does not match." ("メールアドレス（確認用）が一致しません。") |
 
 
 | Password Conditions  |   Display Messages |
-|---	             |---	|
-|_empty password_ | "Please enter your password." ("パスワードを入力してください。")|
+|---	 |---	|
+|_empty_ | "Please enter your password." ("パスワードを入力してください。")|
 |_password is < 8_ |"Please enter a password between 8 and 16 characters." ( "パスワードは8文字以上16文字以下で入力してください")|
 |_password is > 16_ |"Password must be in 8 ～16 characters." ("パスワード確認は8文字以上16文字以下で入力してください。") |
-|_password has special characters_ |"Please enter your password in half-width alphanumeric characters." ("パスワードは半角英数字で入力してください。") |
+|_contains special characters_ |"Please enter your password in half-width alphanumeric characters." ("パスワードは半角英数字で入力してください。") |
 |_password(confirm) is empty_ |"Password (for confirmation) is a required item. Please enter. ("パスワード（確認用）は必須項目です。入力してください。")|
 |_password and password(confirm) does not match_| "Passwords do not match." ("パスワードが一致しません。") |
 
 </a>
+
+<br />
 
 ***
 ***
@@ -74,29 +76,30 @@ The initial step in having a **NativeCamp** account is to fill up the necessary 
 
 ## User Information 
 
-Following that, the second step requires the users to input their desired nickname, birthdate and gender (all are strongly required and still follows some formats). &nbsp; [Terms of Service](https://docs.google.com/document/d/1JWc-rk7NpWgRnilwdUs0iSe1rLJJ5WDxnCPy9IfbmDg) &nbsp; AND &nbsp; [Handling of Personal Information](https://docs.google.com/document/d/1imhlJbifKUpFoJgNQwsa2aItVhKjmY6yH3p3Tcyms54) 
+- Following that, the second step requires the users to input their desired nickname, birthdate and gender (all are strongly required and still follows some formats). &nbsp; [Terms of Service](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png) &nbsp; AND &nbsp; [Handling of Personal Information](https://gyazo.com/6bce0290700cc4cfb745673221525370.png) 
+
+- By default, the value of the gender radio button is male. 
 
 <img src="https://i.gyazo.com/9daa17eb2ef4c475d7a8fefb5aeb1b9e.png" alt="user information" width=700 height=500 />
 
 <br />
 
-> **Controller Name:** `RegisterController/profile_input` 
+> **Controller Name:** `RegisterController/profile_input` &nbsp;  **Routes:** `/register/user_info`
 
-> **Routes:** `/register/user_info`
-
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp;&nbsp;&nbsp; **Columns:** `id, nickname, birthday, gender`
-
-
-| Nickname Conditions  |   Display Messages |
-|---	|---	|
-|_empty field_ | "Nickname is required."("ニックネームは必須項目です。") |
-|_contains special character/s_ |"Please enter half-width alphanumeric characters." ("半角英数字でご入力ください。") |
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp; **Columns:** `id, nickname, birthday, gender`
 
 <br />
 
-Apparently, both the _**birthday**_ and _**gender**_ fields are also "<u>REQUIRED</u>" otherwise proceeding to the next step will be unlikely. 
+
+|  Conditions  |   Display Messages |
+|---	|---	|
+|_nickname is empty_ | "Nickname is a required item."("ニックネームは必須項目です。") |
+|_nickname contains special character/s_ |"Please enter half-width alphanumeric characters." ("半角英数字でご入力ください。") |
+|_birthdate is empty_ | "Date of birth is a required item."("生年月日は必須項目です。") |
 
 </a>
+
+<br />
 
 ***
 ***

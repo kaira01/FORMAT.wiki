@@ -6,6 +6,8 @@
 
 [1. NativeCamp Plaza](#nc-plaza)
 
+ - [Topic & Comment Conditions](#tcc)
+
 [2. Topic List](#topic-list)
 
 </a>
@@ -43,6 +45,7 @@ _Adding a New Topic:_
 <br />
 
 ***
+<a name="tcc">
 
 **Topic & Comment Conditions**
 
@@ -83,6 +86,7 @@ _Comment Thread:_
 > **Controller Name:** `MessageBoardController/detail` &nbsp; **Routes:** `/message-board/detail/*`
 
 </a>
+</a>
 
 ***
 ***
@@ -103,9 +107,9 @@ _Comment Thread:_
 
 - In order for users to easily navigate through the lengthy topics and find a particular content, both [search bar and sort](https://gyazo.com/537954ea27a932c6c949232fdce80514.png) can be used. 
 
-- Using the right keywords on the search bar display relevant topics. [Example](https://gyazo.com/ef4c2f735a047fcbb827a08258eeafdd.png). 
+- Using the right keywords on the search bar display relevant topics. [Example: aaaaa](https://gyazo.com/ef4c2f735a047fcbb827a08258eeafdd.png). 
 
-- The sort option, on the other hand, arranges the list based on condition. [Example](https://gyazo.com/6f7a83a5480aa6c562fb45bd48ac9b71.png). 
+- The sort option, on the other hand, arranges the list based on condition. [Example: In order of access](https://gyazo.com/6f7a83a5480aa6c562fb45bd48ac9b71.png). 
 
 </a>
 

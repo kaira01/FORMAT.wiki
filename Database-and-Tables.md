@@ -27,6 +27,8 @@ Database Name: **`english`**
 
 [10. z payment succeeded](#zpayment-success)
 
+[11.message board votes](#board-votes)
+
 
 </a>
 
@@ -221,6 +223,21 @@ Database Name: **`english`**
 | modified |  datetime| |
 | modified_ip | varchar (20)| |
 
+
+</a>
+
+
+
+<a name="board-votes">
+
+> **Table_Name:** `message_board_votes `
+
+| Columns|      Data Type |  Description |
+|----------|:-------------:|------:|
+| messageboard_id| int(10)  | |
+| vote | char(1)  |  |
+| user_id| int(10)  |  |
+| created | datetime  |  |
 
 </a>
 

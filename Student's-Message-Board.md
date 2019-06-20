@@ -59,11 +59,31 @@ _Adding a New Topic:_
 
 - When the **To comment** button is click, it allows the users to include additional comments which will create a thread of comments eventually. 
 
+
 _Include additional comments:_
 
 <img src ="https://gyazo.com/9db76cdf08aa3eaf8e903eca1b9e3342.png" alt="to comments" width=650 />
 
 > **Controller Name:** `MessageBoardController/detail` &nbsp; **Routes:** `/message-board/detail/*`
+
+<br />
+
+
+***
+
+_Virtual Fields:_ 
+
+> **Table Name:** [message_board_votes](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#board-votes) &nbsp; 
+**Columns:** `messageboard_id, vote, user_id, created` 
+
+> **Table Name:** [message_boards](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#message-board) &nbsp; 
+**Columns:** `id, parent_id, user_id, category, views, message, status, last_update, crawl_flg, created, modified, created_ip, modified_ip` 
+
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; 
+**Columns:** `nickname, id` 
+
+***
+
 <br />
 
 _Comment Thread:_
@@ -75,7 +95,6 @@ _Comment Thread:_
 - An error message, `"Please enter the content" ("内容を入力してください")`is displayed when data is not entered. 
 
 - Liking :thumbsup: and unliking :thumbsdown: comments can only be done ONCE. 
-
 
 <br />
 

@@ -86,10 +86,9 @@ Completing these stages (without any issues or mistakes) will make a new user an
 
 > **Controller Name:** `RegisterController/profile_input` &nbsp;  **Routes:** `/register/user_info`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp; **Columns:** `id, nickname, birthday, gender`
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp; **Columns:** `nickname, birthday, gender`
 
 <br />
-
 
 |  Conditions  |   Display Messages |
 |---	|---	|
@@ -110,29 +109,25 @@ Completing these stages (without any issues or mistakes) will make a new user an
 
 ## Free Trial Registration
 
-This page shows a 7-day free trial message for first time users. When they agree with all the presented guidelines, they can click the **next** button to start the trial. [Terms of Use](https://docs.google.com/document/d/1JWc-rk7NpWgRnilwdUs0iSe1rLJJ5WDxnCPy9IfbmDg) 
+- This page shows a 7-day free trial message for first time users. When they agree with all the presented guidelines, they can click the **next** button to start the trial. [Terms of Use](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png) 
 
 <img src="https://i.gyazo.com/142ec4793bbabfc43b8b4feb8b405a28.png" alt="user information" width=700 height=500 />
 
-> **Controller Name:** `RegisterController/credit_form` 
-
-> **Routes:** `/register/credit`
+> **Controller Name:** `RegisterController/credit_form` &nbsp; **Routes:** `/register/credit`
 
 <br />
 
-In order to continue using **NativeCamp** and to enjoy more or all of its privileges, users have to enter their credit card information. Since this page contains important and sensitive details, conditions are set that will guide users and will give them insight especially if mistakes are made. [Terms and Conditions](https://docs.google.com/document/d/1JWc-rk7NpWgRnilwdUs0iSe1rLJJ5WDxnCPy9IfbmDg) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;[Personal Information Protection Policy](https://docs.google.com/document/d/1imhlJbifKUpFoJgNQwsa2aItVhKjmY6yH3p3Tcyms54) 
+- In order to continue using **NativeCamp** and to enjoy more or all of its privileges, users have to enter their credit card information. 
+
+- Since this page contains important and sensitive details, conditions are set that will guide users and will give them insight to prevent any mistakes. [Terms and Conditions](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png) &nbsp; AND &nbsp;[Personal Information Protection Policy](https://gyazo.com/6bce0290700cc4cfb745673221525370.png) 
 
 ![Credit Card Information](https://i.gyazo.com/5d063c77403bc4bb5a2f01ea34ae2241.png)
 
-> **Controller Name:** `RegisterController/credit_form_process` 
+> **Controller Name:** `RegisterController/credit_form_process` &nbsp; **Routes:** `/register/credit`
 
-> **Routes:** `/register/credit`
+> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) &nbsp; **Columns:** `cardnumber, expyy, expmm` 
 
-> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) 
-
-> |   Columns |
-> |:-------------:|
-> | cardnumber, expyy, expmm, username, money |
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp; **Columns:** `email, id, hash16` 
 
 <br />
 
@@ -147,33 +142,40 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
 
 <br />
 
-
 ***
 
 <a name="tooltip1">
 
-:closed_lock_with_key: [Information is protected](#tooltip1/ "We are protecting personal information with SSL encryption technology. Your entry will be sent securely through the encryption process. ※ There is no concern that a third party can steal the information.") - hovering on this link opens the value of the tooltip.
+:closed_lock_with_key: [Information is protected](#tooltip1/ "We are protecting personal information with SSL encryption technology. Your entry will be sent securely through the encryption process. ※ There is no concern that a third party can steal the information.") (hovering on this link opens the value of the tooltip.)
+
 </a>
 
-- [x] **I agree** - by ticking this, the user can continue on the next page and can avail of 7 days free trial. For those who are unsure why placing credit card information is important, a link that states [Why enter credit card information](https://i.gyazo.com/8f1b8184dbdaab3d4f0222f1c5ec6991.png) is displayed which will at least give idea.
+- [x] **I agree** ( by ticking this, the user can continue on the next page and can avail of 7 days free trial. For those who are unsure why placing credit card information is important, a link that states [Why enter credit card information](https://i.gyazo.com/8f1b8184dbdaab3d4f0222f1c5ec6991.png) is displayed which will at least give some ideas.)
 
 ***
 
 <br />
 
-Once all the stages are successfully completed, these welcome messages will soon follow.  
+- Once all the stages are successfully completed, these welcome messages will soon follow.  
 
-![notice to user](https://i.gyazo.com/6442772a591509e2c4e0b8494506cc3e.png )  
+![notice to user](https://gyazo.com/684a6f202420856e08a9936df75a435e.png )  
 > **Controller Name:** `RegisterController/notice_to_user` 
 
 <br />
 
-![registration complete](https://i.gyazo.com/7bab5ece94a0378d8d1f88bb519e2e76.png)
+- Users will be ask to answer few questions. This is when the [Questionnaire](https://github.com/kaira01/FORMAT/wiki/Student's-Questionnaire-and-Pop-up-Modals#questionnaire) comes next. 
+
+<br />
+
+![registration complete](https://i.gyazo.com/207a4bf7e443a76fe2cd365532e5b2cd.png)
 > **Controller Name:** `RegisterController/complete` 
 
+<br />
 
 ***
 ***
+
+<br />
 
 </a>
 
@@ -183,7 +185,7 @@ Once all the stages are successfully completed, these welcome messages will soon
 
 To give users a brief idea of what to expect and how NC works, these notices will pop up on the screen. 
 
-<img src="https://i.gyazo.com/d1b60311e7c9b52cd14bbb7c4b297bee.png" align=left width=450 />
+<img src="https://gyazo.com/b6072c75baf46f43306446f7510c8400.png" align=left width=450 />
 
 <br />
 <br />
@@ -201,7 +203,7 @@ To give users a brief idea of what to expect and how NC works, these notices wil
 <br />
 
 
-<img src="https://i.gyazo.com/b719b3dc6ca7c3de64acb39dd2dbebd4.png" align=left width=450 />
+<img src="https://gyazo.com/7848ba7a373739bad97ef0a5e8807795.png" align=left width=450 />
 
 <br />
 <br />
@@ -219,7 +221,6 @@ To give users a brief idea of what to expect and how NC works, these notices wil
 <br />
 <br />
 
-Finally, users will be ask to answer few questions. This is when the [Questionnaire and Pop-Up Modals](https://github.com/kaira01/FORMAT/wiki/Questionnaire-and-Pop-up-Modals) come next. 
 
 </a>
 

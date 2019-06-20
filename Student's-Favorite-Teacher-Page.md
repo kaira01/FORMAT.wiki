@@ -1,9 +1,13 @@
 
 # FAVORITE LIST 
 
-This page displays the users favorite teacher. Teachers who are like by their students usually have this ![star fave](https://gyazo.com/c41de69a8c0c66d6a7e9bb5c087f2251.png) which have a word Favorite (お気に入り) plus the count of favorites on their profile. 
+This page displays the users favorite teacher/s. Teachers who are like by their students usually have this [this](https://gyazo.com/c41de69a8c0c66d6a7e9bb5c087f2251.png) which have a word Favorite (お気に入り) plus the count of favorites on their profile. 
 
 <br />
+
+
+***
+
 
 ## No Favorite Teacher/s
 
@@ -11,6 +15,11 @@ This page displays the users favorite teacher. Teachers who are like by their st
 
 ![no fave teacher](https://gyazo.com/789cf061d5758145f44b802028223734.png)
 > **Controller Name:** `FavoriteController` &nbsp; **Routes:** `/favorite`
+
+<br />
+
+***
+***
 
 <br />
 
@@ -47,5 +56,6 @@ _For large display:_
 <img src="https://gyazo.com/50ef5f665500e3b1e24948cdf207fc6a.png" alt="switch_large" width=730 height=550 />
 
 > **Controller Name:** `FavoriteController` &nbsp; **Routes:** `/favorite`
+
 
 ***

@@ -21,23 +21,19 @@
 
 ## Re-registration/Re-enrollment Page
 
-The re-registration or re-enrollment page allows deactivated/ withdrawn **NativeCamp** members to once again enroll and use their account given they've entered their previously used mail address and password. <sup>_(Note: Both the mail address and password must be previously enrolled in **NC** and not a new one.)_</sup>
+- The re-registration or re-enrollment page allows deactivated/ withdrawn **NativeCamp** members to once again enroll and use their account given they've entered their previously used mail address and password.
+
+- However, both the mail address and password must be previously enrolled in **NC** and not a new one. [for those who have forgotten their password](https://github.com/kaira01/FORMAT/wiki/Student's-Login-(Main-Login)#forgotten-passwords) &nbsp; AND &nbsp;[Native Camp Members Support Center](https://gyazo.com/a2475f49dd7b1d8bbe3d33e87e9e1f79.png)
 
 <img src="https://i.gyazo.com/737faaf6fdc8a23c95ded1908f90bbfd.png" alt="reregistration page" width=600 height=450/>
 
-<br />
+> **Controller Name:** `ReregisterController` &nbsp; **Routes:** `/reregister`
 
-> **Controller Name:** `ReregisterController`
-
-> **Routes:** `/reregister`
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp; **Columns:** `email, password, status, fail_flg`
 
 <br />
 
-[for those who have forgotten their password](https://github.com/kaira01/FORMAT/wiki/Student's-Login-(Main-Login)#forgotten-passwords) &nbsp;&nbsp;&nbsp; AND &nbsp;&nbsp;&nbsp; [Native Camp Members Support Center](https://camo.githubusercontent.com/ec6c3fc1380fd02493e4bef40444954acd0314ac/68747470733a2f2f692e6779617a6f2e636f6d2f34393866306437353236626339393164613262313762306436396633353266612e706e67)
-
-<br />
-
-|  Mail Address (メールアドレス) Conditions  |   Display Messages |
+|  Mail Address Conditions  |   Display Messages |
 |---	|---	|
 |_empty field_ | "Please fill out this field." |
 |_incomplete_ |" Please enter a part following “@”. **_`<value>`_** is incomplete." |
@@ -46,69 +42,76 @@ The re-registration or re-enrollment page allows deactivated/ withdrawn **Native
 |_existing mail address_ |" There is no need to rejoin. Please login from here" ("再入会の必要がありません。こちらからログインしてください。") |
 
 
-|  Password (パスワード) Conditions  |   Display Messages |
+|  Password Conditions  |   Display Messages |
 |---	|---	|
 |_empty field_ | "Please fill out this field." |
 |_contains wrong/ special character(s)_ |" Password is incorrect." ("パスワードが正しくありません。")|
 
 <br />
 
-For the re-registration process, the users have to complete the reinstatement procedure to complete their account settings: 
+
+***
+
+- For the re-registration process, the users have to complete the reinstatement procedure to complete their account settings: 
 
 <img src="https://i.gyazo.com/91503912fe4c2aac2450256d9424d302.png" alt="reinstatement" width=600 height=450 />
 
-<br />
-<br />
-
 > **Controller Name:** `PaymentController/payment_credit_charge`
 
+> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) &nbsp; **Columns:** `telno, money`
+
+<br />
 
 </a>
 
-
 ***
+***
+
 <br />
 
 <a name="re-registration-cards">
 
 ## Re-registration Credit Cards
 
-There are two (2) kinds of credit card for the re-enrolled users: **(Registered Credit Card and the New Credit Card)**
+- There are two (2) kinds of credit card for the re-enrolled users: **(Registered Credit Card and the New Credit Card)**
 
-**<li><u>Registered Credit Card</u></li>**
+**<u>1. Registered Credit Card</u>**
 
 <img src="https://i.gyazo.com/7a5545ca3dbd6e8a766e9e210fb2a2e0.png" alt="registeredcard" width=600 height=450/>
 
 > **Controller Name:** `PaymentController/payment_credit_charge_confirm`
 
+> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) &nbsp; **Columns:** `cardnumber`
+
 <br />
 
-_> Clicking the **"send"** button returns a Welcome Back message to the re-enrolled users._ 
+- Clicking the **"send"** button returns a Welcome Back message to the re-enrolled users. 
 
 <img src="https://i.gyazo.com/cdd0168d8ecb8a49ff48f1ea649dfa47.png" alt="welcome back" width=600 />
-
 
 > **Controller Name:** `PaymentController/payment_credit_charge_complete`
 
 <br />
 
-**<li><u>New Credit Card</u></li>**
+**<u>2. New Credit Card</u>**
 
-Changing the current credit card into a new one requires a new entry of card number, expiration dates and card name before the information is stored into the database. 
+- Changing the current credit card into a new one requires a new entry of card number, expiration dates and card name before the information is stored into the database. 
+
+<a name="tooltip2">
+
+- :closed_lock_with_key: [Information is protected](#tooltip2/ "We are protecting personal information with SSL encryption technology. Your entry will be sent securely through the encryption process. ※ There is no concern that a third party can steal the information.") (hovering on this link opens the value of the tooltip.) 
+
+</a>
+
+<br />
 
 <img src="https://i.gyazo.com/3ef794936b836d75cd373618ca290375.png" alt="newcard" width=600 height=450/>
 
 > **Controller Name:** `PaymentController/payment_credit_change`
 
+> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) &nbsp; **Columns:** `password, telno`
 
-<br />
-
-<a name="tooltip2">
-
-:closed_lock_with_key: [Information is protected](#tooltip2/ "We are protecting personal information with SSL encryption technology. Your entry will be sent securely through the encryption process. ※ There is no concern that a third party can steal the information.") - hovering on this link opens the value of the tooltip. 
-</a>
-
-|  Fields  |  Display Messages |
+|  Conditions|  Display Messages |
 |:---:	|---  |
 |_empty credit card number (クレジットカード番号)_ | "Please enter "card number." ("「カード番号」を入力してください。") |
 |_invalid credit card number (クレジットカード番号)_ |" Please input "Card number" correctly." ("「カード番号」を正しく入力してください。") |
@@ -119,17 +122,23 @@ Changing the current credit card into a new one requires a new entry of card num
 
 <br />
 
-Enrolling for a new credit card follows the same procedures as the registered credit card. Users can confirm the details before they will receive a welcome back message. And, of course, it's very important that they have written the correct credit card information. 
+- Enrolling for a new credit card follows the same procedures as the registered credit card. 
+
+- Users can confirm the details before they will receive a welcome back message. 
+
+- And, of course, it's very important that they have written the correct credit card information. 
 
 <img src="https://i.gyazo.com/7a5545ca3dbd6e8a766e9e210fb2a2e0.png" alt="payment_credit_charge_confirm " width=600 height=450/>
 
 > **Controller Name:** `PaymentController/payment_credit_charge_confirm` 
 
+> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) &nbsp; **Columns:** `cardnumber`
+
 <br />
 
 <img src="https://i.gyazo.com/cdd0168d8ecb8a49ff48f1ea649dfa47.png" alt="payment_credit_charge_complete" width=600/>
 
-> **Controller Name:** `PaymentController/payment_credit_charge_complete`
+> **Controller Name:** `PaymentController/payment_credit_change_complete`
 
 </a>
 

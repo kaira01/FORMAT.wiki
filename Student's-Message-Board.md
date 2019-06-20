@@ -71,8 +71,6 @@ _Include additional comments:_
 
 ***
 
-_Virtual Fields:_ 
-
 > **Table Name:** [message_board_votes](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#board-votes) &nbsp; 
 **Columns:** `messageboard_id, vote, user_id, created` 
 

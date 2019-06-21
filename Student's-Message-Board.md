@@ -23,7 +23,9 @@
 
 ## NC Plaza
 
-- In order to post topics, questions, concerns, etc., users will only have to click the **Create New Topic** button. Doing so opens a new page for adding a new topic. [contact us](https://github.com/kaira01/FORMAT/wiki/CS-(Inquiry)#inquiries) &nbsp; AND &nbsp;[NativeCamp Plaza Usage Rules](https://gyazo.com/e4b6d3f0dd66eada3481bff9aa7eef05.png)
+- In order to post topics, questions, concerns, etc., users will only have to click the **Create New Topic** button. Doing so opens a new page for adding a new topic.
+
+- LINKS: [contact us](https://github.com/kaira01/FORMAT/wiki/CS-(Inquiry)#inquiries) , [NativeCamp Plaza Usage Rules](https://gyazo.com/e4b6d3f0dd66eada3481bff9aa7eef05.png)
 
 ![nc plaza](https://gyazo.com/ac3907ee3aacff6bb635a8e58fdb39ff.png) 
 
@@ -104,6 +106,7 @@ _Comment Thread:_
 
 </a>
 </a>
+<br />
 
 ***
 ***
@@ -120,7 +123,6 @@ _Comment Thread:_
 <img src="https://gyazo.com/c066634d8d3bd1ce98253e67287081c6.png" alt="topic list" width=650 />
 
 > **Controller Name:** `MessageBoardController` &nbsp; **Routes:** `/message-board`
-<br />
 
 - In order for users to easily navigate through the lengthy topics and find a particular content, both [search bar and sort](https://gyazo.com/537954ea27a932c6c949232fdce80514.png) can be used. 
 

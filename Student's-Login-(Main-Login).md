@@ -59,7 +59,7 @@
 
 This feature follows some steps to ensure that users can have their account with the newly chosen password. 
 
-**A.** For users who forgot their passwords, a **for those who have forgotten their password** link is provided which will show this form. 
+A. For users who forgot their passwords, a **for those who have forgotten their password** link is provided which will show this form. 
 
 ![forgot password](https://i.gyazo.com/8d72ce5c57deac4dd9b856645ae7c4b3.png)
 
@@ -72,7 +72,7 @@ This feature follows some steps to ensure that users can have their account with
 
 <br />
 
-**B.** Next, users will get this page which has a message `"We sent the password change procedure to the email address you entered. Please confirm." ("ご入力いただきましたメールアドレスへパスワード変更手順をお送りさせて頂きました。ご確認ください。")` .
+B. Next, users will get this page which has a message `"We sent the password change procedure to the email address you entered. Please confirm." ("ご入力いただきましたメールアドレスへパスワード変更手順をお送りさせて頂きました。ご確認ください。")` .
 
 ![forgot sent](https://i.gyazo.com/6f1695ba272b8f424ed469b20d40e7f4.png)
 
@@ -80,7 +80,7 @@ This feature follows some steps to ensure that users can have their account with
 
 <br />
 
-**C.** An activation link is sent on the enrolled email address of users which they need to click to continue with the next step. Clicking the link will proceeds the user to a new page in which a new password is required. [Example: password error message](https://gyazo.com/76bf75994ba900c2d4b93210bba18c38.png)
+C. An activation link is sent on the enrolled email address of users which they need to click to continue with the next step. Clicking the link will proceeds the user to a new page in which a new password is required. [Example: password error message](https://gyazo.com/76bf75994ba900c2d4b93210bba18c38.png)
 
 ![forgot change pass](https://i.gyazo.com/caa2d2e30e753f3b05028de5f9e3adef.png)
 
@@ -88,7 +88,7 @@ This feature follows some steps to ensure that users can have their account with
 
 > **Table Name:** [users_email_confirms](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#email-confirm) &nbsp; **Columns:** `id, user_id`
 
-| Password (パスワード) Conditions  |   Display Messages |
+| Password Conditions  |   Display Messages |
 |---	|---	|
 |_password is empty_ | "Please fill out this field." |
 |_password has 8 or less characters_ |"Please enter a password between 8 and 16 characters." ("パスワードは8文字以上16文字以下で入力してください。") |
@@ -99,7 +99,7 @@ This feature follows some steps to ensure that users can have their account with
 
 <br />
 
-**D.** If successful, the user retrieves his/her account with a new password which can be used for logging in to system. But if certain conditions fail, it is expected that the above messages will be displayed. 
+D. If successful, the user retrieves his/her account with a new password which can be used for logging in to system. But if certain conditions fail, it is expected that the above messages will be displayed. 
 
 ![forgot complete](https://gyazo.com/13859a369b7e9f79d7bbf76c897c5097.png)
 

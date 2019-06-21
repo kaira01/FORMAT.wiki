@@ -1,7 +1,7 @@
 
 # FAVORITE LIST 
 
-This page displays the users favorite teacher/s. Teachers who are like by their students usually have this [this](https://gyazo.com/c41de69a8c0c66d6a7e9bb5c087f2251.png) which have a word Favorite (お気に入り) plus the count of favorites on their profile. 
+This page displays the users favorite teacher/s. Teachers who are like by their students usually have [this](https://gyazo.com/c41de69a8c0c66d6a7e9bb5c087f2251.png) which have a word Favorite (お気に入り) plus the count of favorites on their profile. 
 
 <br />
 

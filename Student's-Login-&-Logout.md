@@ -141,7 +141,7 @@ D. If successful, the user retrieves his/her account with a new password which c
 
 ## Logout 
 
-- By clicking the **'Other'** tab and choosing logout, users can log out of their account and will head back to the [main login page](https://github.com/kaira01/FORMAT/wiki/Student%27s-Login-%28Main-Login%29/#main-login). 
+- By clicking the **'Other'** tab and choosing logout, users can log out of their account and will head back to the [main login page](https://github.com/kaira01/FORMAT/wiki/Student's-Login-&-Logout#main-login). 
 
 [![Image from Gyazo](https://i.gyazo.com/c140bc74a50d693587bbb252645493bf.gif)](https://gyazo.com/c140bc74a50d693587bbb252645493bf)
 

@@ -34,7 +34,9 @@ Completing these stages (without any issues or mistakes) will make a new user an
 
 ## Create an Account 
 
-- The initial step in having a **NativeCamp** account is to fill up the necessary details on the 'create an account' form. [Native Camp Terms of Use](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png) &nbsp; AND &nbsp; [About Personal Information Handling](https://gyazo.com/6bce0290700cc4cfb745673221525370.png) 
+- The initial step in having a **NativeCamp** account is to fill up the necessary details on the 'create an account' form.
+
+- LINKS: [Native Camp Terms of Use](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png) , [About Personal Information Handling](https://gyazo.com/6bce0290700cc4cfb745673221525370.png) 
  
 <br />
 
@@ -76,9 +78,11 @@ Completing these stages (without any issues or mistakes) will make a new user an
 
 ## User Information 
 
-- Following that, the second step requires the users to input their desired nickname, birthdate and gender (all are strongly required and still follows some formats). &nbsp; [Terms of Service](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png) &nbsp; AND &nbsp; [Handling of Personal Information](https://gyazo.com/6bce0290700cc4cfb745673221525370.png) 
+- Following that, the second step requires the users to input their desired nickname, birthdate and gender (all are strongly required and still follows some formats). 
 
-- By default, the value of the gender radio button is male. 
+- By default, the value of the gender radio button is **male**. 
+
+- LINKS: [Terms of Service](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png) , [Handling of Personal Information](https://gyazo.com/6bce0290700cc4cfb745673221525370.png) 
 
 <img src="https://i.gyazo.com/9daa17eb2ef4c475d7a8fefb5aeb1b9e.png" alt="user information" width=700 height=500 />
 
@@ -109,7 +113,9 @@ Completing these stages (without any issues or mistakes) will make a new user an
 
 ## Free Trial Registration
 
-- This page shows a 7-day free trial message for first time users. When they agree with all the presented guidelines, they can click the **next** button to start the trial. [Terms of Use](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png) 
+- This page shows a 7-day free trial message for first time users. When they agree with all the presented guidelines, they can click the **next** button to start the trial.
+
+- LINK: [Terms of Use](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png) 
 
 <img src="https://i.gyazo.com/142ec4793bbabfc43b8b4feb8b405a28.png" alt="user information" width=700 height=500 />
 
@@ -119,7 +125,17 @@ Completing these stages (without any issues or mistakes) will make a new user an
 
 - In order to continue using **NativeCamp** and to enjoy more or all of its privileges, users have to enter their credit card information. 
 
-- Since this page contains important and sensitive details, conditions are set that will guide users and will give them insight to prevent any mistakes. [Terms and Conditions](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png) &nbsp; AND &nbsp;[Personal Information Protection Policy](https://gyazo.com/6bce0290700cc4cfb745673221525370.png) 
+- Since this page contains important and sensitive details, conditions are set that will guide users and will give them insight to prevent any mistakes.
+
+- LINKS: [Terms and Conditions](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png) , [Personal Information Protection Policy](https://gyazo.com/6bce0290700cc4cfb745673221525370.png) , [Why enter credit card information](https://i.gyazo.com/8f1b8184dbdaab3d4f0222f1c5ec6991.png)
+
+- - [x] **I agree** ( by ticking this, the user can continue on the next page and can avail of 7 days free trial. 
+
+<a name="tooltip1">
+
+- :closed_lock_with_key: [Information is protected](#tooltip1/ "We are protecting personal information with SSL encryption technology. Your entry will be sent securely through the encryption process. ※ There is no concern that a third party can steal the information.") (hovering on this link opens the value of the tooltip.)
+
+</a>
 
 ![Credit Card Information](https://i.gyazo.com/5d063c77403bc4bb5a2f01ea34ae2241.png)
 
@@ -144,13 +160,7 @@ Completing these stages (without any issues or mistakes) will make a new user an
 
 ***
 
-<a name="tooltip1">
 
-:closed_lock_with_key: [Information is protected](#tooltip1/ "We are protecting personal information with SSL encryption technology. Your entry will be sent securely through the encryption process. ※ There is no concern that a third party can steal the information.") (hovering on this link opens the value of the tooltip.)
-
-</a>
-
-- [x] **I agree** ( by ticking this, the user can continue on the next page and can avail of 7 days free trial. For those who are unsure why placing credit card information is important, a link that states [Why enter credit card information](https://i.gyazo.com/8f1b8184dbdaab3d4f0222f1c5ec6991.png) is displayed which will at least give some ideas.)
 
 ***
 
@@ -223,6 +233,8 @@ To give users a brief idea of what to expect and how NC works, these notices wil
 
 
 </a>
+
+<br />
 
 [Back to TOP](#back-to-top)
 

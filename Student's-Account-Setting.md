@@ -49,7 +49,7 @@ Users are allowed to update/ change/ add information on the respective fields an
 
 - The User Settings section consists of the users information in **Nativecamp**.
 
--  Links are provided at the left part which will allow the users to modify/ add/ manage details. Of course, each link _(except for the nickname change)_ opens to a new tab. 
+-  Links are provided at the right part which will allow the users to modify/ add/ manage details. Of course, each link _(except for the nickname change)_ opens to a new tab. 
 
 ![user settings](https://gyazo.com/7f111a0454488396f7e89e8f75ab71af.png)
 
@@ -63,7 +63,9 @@ Users are allowed to update/ change/ add information on the respective fields an
 
 ![failed photo upload](https://gyazo.com/0f757e39f58526f59fd063e94c6af932.png)
 
-> **Controller Name:** `AccountController/` &nbsp; **Routes:** `/account`
+> **Controller Name:** `AccountController/changeImage`
+
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; **Column:** `image_url`
 
 </a>
 
@@ -77,7 +79,7 @@ Users are allowed to update/ change/ add information on the respective fields an
 
 - A [Nickname change](https://gyazo.com/6ab29cf67e1d55d82bc4b6bc077c9682.png) will only happen once the user contacts the **NC** Management Team. 
 
-- With that said, a link is available which will direct the user to the [Member Information Page Inquiry](https://gyazo.com/f73f31777be5ba12bb5a9c611e3f5422.png). Click [here](https://github.com/kaira01/FORMAT/wiki/CS-(Inquiry)) for more information about CS/ INQUIRY.
+- With that said, a link is available which will direct the user to the [Member Information Page Inquiry](https://gyazo.com/f73f31777be5ba12bb5a9c611e3f5422.png). Click [here](https://github.com/kaira01/FORMAT/wiki/Student's-CS-(Inquiry)-Page) for more information about CS/ INQUIRY.
 
 </a>
 <br />
@@ -87,11 +89,15 @@ Users are allowed to update/ change/ add information on the respective fields an
 
 **E-mail Address Change**
 
-- For **email address change**, it is important to understand and follow the steps correctly. Not to mention the fields have certain conditions which will display error messages for any invalid inputs. [Native Camp Members Support Center](https://gyazo.com/e648a9156525e03650853f050796dbb1.png) &nbsp; AND &nbsp; [Questions](https://gyazo.com/e648a9156525e03650853f050796dbb1.png)
+- For **email address change**, it is important to understand and follow the steps correctly. Not to mention the fields have certain conditions which will display error messages for any invalid inputs. 
+
+- LINKS: [Native Camp Members Support Center](https://gyazo.com/e648a9156525e03650853f050796dbb1.png) , [Questions](https://gyazo.com/e648a9156525e03650853f050796dbb1.png)
 
 ![Email address change](https://gyazo.com/b282c5324bcc3babc8dd2cf7ddcd04f2.png) 
 
-> **Controller:** `AccountController/changeEmail`&nbsp; **Routes:** `/account/change-email`
+> **Controller Name:** `AccountController/changeEmail &nbsp; **Routes:** `/account/change-email`
+
+> **Table Name:** [users_email_confirms](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#email-confirm) **Columns:** `user_id, hash`  
 
 |Conditions| Display Messages |
 |:---:|--- |
@@ -112,6 +118,8 @@ Users are allowed to update/ change/ add information on the respective fields an
 
 ![change add complete](https://gyazo.com/13477d421583c89cae34bb083c8f6736.png)
 
+> **Controller Name:** `AccountController/changeEmailComplete `&nbsp; **Routes:** `/account/change-email/complete`
+
 </a>
 
 <br />
@@ -121,7 +129,7 @@ Users are allowed to update/ change/ add information on the respective fields an
 
 **Change Password**
 
-- In order to completely **change password**, conditions are set and must be strictly followed. For users who've forgot their password, they can click the [link](http://faq.nativecamp.net/print/faq/3791) that will direct them to an inquiry page. 
+- In order to completely **change password**, conditions are set and must be strictly followed. For users who've forgot their password, they can click the [link](http://faq.nativecamp.net/print/faq/3791) that will direct them to a new page. 
 
 ![change password](https://gyazo.com/08bbfbe7b87aa4edcabb08db3c871a1c.png)
 
@@ -158,6 +166,8 @@ If successful, a password complete dialog box will open. But if not, users can e
 
 > **Controller Name:** `PaymentController/payment_credit_change`
 
+> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#z-paymentfull-logs)   **Columns:** `password, telno`
+
 |Columns |Display Messages|
 |:---:|--- |
 |_empty card number_|"Please enter "card number"." ("「カード番号」を入力してください。")|
@@ -185,7 +195,9 @@ If successful, the display result would be like this. Clicking the **return to t
 
 - **NativeCamp** coins are virtual money used for booking lessons. As the number of coins deplete, users can add more by buying them in which the currency is equivalent to a real life money. _(For example: yen for JPY Users)_. 
 
-- As users spend more, the higher is the **NativeCamp** coins and the service coin they will receive. [about coin](https://gyazo.com/fd5d563a553e2624556c3be2940b4013.png)
+- As users spend more, the higher is the **NativeCamp** coins and the service coin they will receive. 
+
+- LINK: [about coin](https://gyazo.com/fd5d563a553e2624556c3be2940b4013.png)
 
 ![Add coins](https://gyazo.com/1aa8487f3031b21e75fad9857235a92f.png)
 
@@ -304,22 +316,21 @@ If successful, the display result would be like this. Clicking the **return to t
 
 - Users also get to choose between displaying their profile publicly or privately. 
 
+- Empty fields return error messages which will restrict the user to save changes unless data are place. If the required items contain fields, the system returns a message at the top of the page that states `"Your profile has been updated"("あなたのプロフィールが更新されました。")`. This suggests a successful update. 
+
 ![profile details](https://gyazo.com/e41f16a59f39acb2cc5ec9a2878b511d.png)
 
 > **Controller Name:** `AccountController`&nbsp; **Routes:** `/account`
 
-<br />
-
-- Empty fields return error messages which will restrict the user to save changes unless data are place. If the required items contain fields, the system returns a message at the top of the page that states `"Your profile has been updated"`. This denotes a successful update. 
-
 |Conditions| Display Messages|
-|:---:|--- |
+|--- |--- |
 |_empty field sex_|"Please fill out this field"|
 |_empty field birthday(year, moon and day)_|"Please select an item in the list"|
 
 </a>
 
 <br />
+
 ***
 ***
 
@@ -329,9 +340,9 @@ If successful, the display result would be like this. Clicking the **return to t
 
 ## Unsubscribed
 
-- For users who want to deactivate/ withdraw their account, simply clicking the right link will direct them to a new tab which contains some information on how to unsubscribed. To have more idea on how this works, [Procedure of Withdrawal is this>](https://github.com/kaira01/FORMAT/wiki/Account-Deactivation). 
+- For users who want to deactivate/ withdraw their account, simply clicking the right link will direct them to a new tab which contains some information on how to unsubscribed. To have more idea on how this works, [Procedure of Withdrawal is this>](https://github.com/kaira01/FORMAT/wiki/Student's-Account-Deactivation). 
 
-- Whether users are thinking of taking a short or a long-term break, **NativeCamp** accepts re-enrolled user. This is a reason why a link for the **re-enrollment procedure** is available. Choosing the [Click here](http://faq.nativecamp.net/print/faq/4900) link will open a faq page instead . 
+- Whether users are thinking of taking a short or a long-term break, **NativeCamp** accepts re-enrolled user. This is a reason why a link for the **re-enrollment procedure** is available. Choosing the [Click here](http://faq.nativecamp.net/print/faq/4900) link will open a faq page instead. 
 
 ![unsubscribed](https://gyazo.com/cb93d557cc0cd34872ea3ef2819847a9.png)
 

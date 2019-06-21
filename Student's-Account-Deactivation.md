@@ -52,7 +52,7 @@ Deactivating an account follows some steps. Here are the important things that u
 
 ![leave NC](https://i.gyazo.com/4aae3d76de3248f9e17bd8858391ebd2.png)
 
-> **Controller Name:** `AccountDeactivationController/pre_confirm` &nbsp; **Routes:** `/account/deactivation/pre_confirm`
+> **Controller Name:** `AccountDeactivationController/pre_confirm` &nbsp; **Routes:**`/account/deactivation/pre_confirm`
 
 > **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; **Columns:** `id, email, notify_settlement_email, hash16, fail_flg, charge_flg, next_charge_date, created`
 
@@ -64,7 +64,7 @@ Deactivating an account follows some steps. Here are the important things that u
 
 ![advance withdrawal](https://i.gyazo.com/9598a9e88fc2d2934c14fa9181d13b6f.png)
 
-> **Controller Name:** `AccountDeactivationController` &nbsp; **Routes:** `/account/deactivation`
+> **Controller Name:** `AccountDeactivationController` &nbsp; **Routes:**`/account/deactivation`
 
 > **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; **Columns:** `id, charge_flg, fail_flg, next_charge_date`
 
@@ -77,7 +77,7 @@ Deactivating an account follows some steps. Here are the important things that u
 
 ![complete withdrawal](https://i.gyazo.com/a61be130124fafa96a3503ace74739dd.png)
 
-> **Controller Name:** `AccountDeactivationController/complete` &nbsp; **Routes:** `/account/deactivation/complete/*`
+> **Controller Name:** `AccountDeactivationController/complete` &nbsp; **Routes:**`/account/deactivation/complete/*`
 
 > **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; **Columns:** `id, card_company, fail_flg,charge_flg, hash16, email, memo, nickname, admin_flg, hash, next_charge_date, native_language2, deactivation_time, double_check_flg, card_company, monthly_payment`
 
@@ -102,7 +102,7 @@ etc_text, user_agent`
 
 ![notice before withdrawal](https://i.gyazo.com/bb0f9ef2f19b4bb449e9f7818d7b54c9.png)
 
-> **Controller Name:** `AccountDeactivationController/trial_campaign` &nbsp; **Routes:** `/account/deactivation/trial_campaign`
+> **Controller Name:** `AccountDeactivationController/trial_campaign` &nbsp; **Routes:**`/account/deactivation/trial_campaign`
 
 > **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; **Columns:** `id, status, parent_id, card_company, next_charge_date, charge_flg, fail_flg, hash16, created `
 
@@ -113,7 +113,7 @@ etc_text, user_agent`
 
 <img src="https://i.gyazo.com/8caefa0bad78a8591f57521ad6a6fefc.png" alt="campaign complete" width= 612, height=400 />
 
-> **Controller Name:** `AccountDeactivationController/campaign_complete` &nbsp; **Routes:** `/account/deactivation/campaign_complete`
+> **Controller Name:** `AccountDeactivationController/campaign_complete` &nbsp; **Routes:**`/account/deactivation/campaign_complete`
 
 </a>
 

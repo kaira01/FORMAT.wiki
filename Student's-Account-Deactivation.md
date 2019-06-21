@@ -26,7 +26,7 @@ Deactivating an account follows some steps. Here are the important things that u
  
 <br />
 
-**A.** REMINDERS: There are 2 ways to land on the deactivation page.: 
+**A.** REMINDER: There are 2 ways to land on the deactivation page.: 
 
 &nbsp; _1. First, users can visit the User Setting under the **"Configuration"** tab or;_
 
@@ -51,7 +51,10 @@ Deactivating an account follows some steps. Here are the important things that u
 </a>
 
 ![leave NC](https://i.gyazo.com/4aae3d76de3248f9e17bd8858391ebd2.png)
+
 > **Controller Name:** `AccountDeactivationController/pre_confirm` &nbsp; **Routes:** `/account/deactivation/pre_confirm`
+
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; **Columns:** `id, email, notify_settlement_email, hash16, fail_flg, charge_flg, next_charge_date, created`
 
 <br />
 
@@ -63,6 +66,11 @@ Deactivating an account follows some steps. Here are the important things that u
 
 > **Controller Name:** `AccountDeactivationController` &nbsp; **Routes:** `/account/deactivation`
 
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; **Columns:** `id, charge_flg, fail_flg, next_charge_date`
+
+> **Table Name:** [users_deactivation_enquates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users-deactivation-enquates) &nbsp; **Column:** `etc_text`
+
+
 <br />
 
 **E.** Lastly, choosing to withdraw will display this message: 
@@ -70,6 +78,11 @@ Deactivating an account follows some steps. Here are the important things that u
 ![complete withdrawal](https://i.gyazo.com/a61be130124fafa96a3503ace74739dd.png)
 
 > **Controller Name:** `AccountDeactivationController/complete` &nbsp; **Routes:** `/account/deactivation/complete/*`
+
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; **Columns:** `id, card_company, fail_flg,charge_flg, hash16, email, memo, nickname, admin_flg, hash, next_charge_date, native_language2, deactivation_time, double_check_flg, card_company, monthly_payment`
+
+> **Table Name:** [users_deactivation_enquates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users-deactivation-enquates) &nbsp; **Columns:** `user_id, deactivation_time, deactivation_type, membership_type, 
+etc_text, user_agent`
 
 </a>
 
@@ -90,6 +103,11 @@ Deactivating an account follows some steps. Here are the important things that u
 ![notice before withdrawal](https://i.gyazo.com/bb0f9ef2f19b4bb449e9f7818d7b54c9.png)
 
 > **Controller Name:** `AccountDeactivationController/trial_campaign` &nbsp; **Routes:** `/account/deactivation/trial_campaign`
+
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; **Columns:** `id, status, parent_id, card_company, next_charge_date, charge_flg, fail_flg, hash16, created `
+
+> **Table Name:** [continuation_campaign](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#continue-campaign) &nbsp; **Columns:** `user_id, status`
+
 
 <br />
 

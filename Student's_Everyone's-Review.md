@@ -1,7 +1,5 @@
 <a name="to-top">
 
-//continue here on Monday (6-24)
-
 # EVERYONE'S REVIEW 
 
 Students get to view the reviews of teachers, including their individual reviews in everyone's review page. By default, it displays the latest reviews of the current month and year and are arranged in descending order by submission date. 
@@ -14,6 +12,13 @@ Students get to view the reviews of teachers, including their individual reviews
 
 > **Controller Name:** `ReviewsController` 
 
+> **Table Name:** [users_class_evaluations](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#userclass-evaluation) &nbsp; **Columns:** `id, user_comment, created`
+
+> **Table Name:** [teachers](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#teachers) &nbsp; **Columns:** `id, name, image_url, counseling_flg`
+
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; **Columns:** `gender, birthday, birthday_show_flg, gender_show_flg`
+
+<br />
 
 **System's Behavior**
 
@@ -27,7 +32,7 @@ Students get to view the reviews of teachers, including their individual reviews
 
 - Reviews are group according to dates.  
 
-- Students get to figure out who are reviewed since there are labels beside the name. _(For example: Teacher Name Lecturer/講師)_  
+- Students can figure out who are reviewed since there are labels beside the name. _(For example: Teacher Name Lecturer/講師)_  
 
 - Students name or profile are hidden. Only the submission date and time will be on display. 
 
@@ -35,9 +40,10 @@ Students get to view the reviews of teachers, including their individual reviews
 
 - Clicking the **translate(翻訳する)** simply translates the entire review text. Student's can also revert the text by selecting the **revert to original text(原文に戻す)**. Languages are: japanese(jp), korean(ko), thailand(th), english(en)
 
-- Students can also get to know more about the teacher by clicking their image. Doing so opens the teachers profile where related reviews are located at the bottom of the page. An explanation of user rating and the all five-star ratings will be on display too. Count of reviews are also found. [Example](https://gyazo.com/1374fa36113c28239866acd8f0c4eac8.png)
+- Students can also get to know more about the teacher by clicking their image. Doing so opens the teachers profile where related reviews are located at the bottom of the page. An explanation of user rating and the all five-star ratings will be on display. Count of reviews are also found. [Example](https://gyazo.com/1374fa36113c28239866acd8f0c4eac8.png)
 
-<br />
+- A counselor image is non-clickable, however.
+
 
 [Back to TOP](#to-top)
 

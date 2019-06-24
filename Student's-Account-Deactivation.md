@@ -30,7 +30,7 @@ Deactivating an account follows some steps. Here are the important things that u
 
 &nbsp; _1. First, users can visit the User Setting under the **"Configuration"** tab or;_
 
-&nbsp; _2. click their image found at the upper right side, sitting next to the word top_
+&nbsp; _2. click their image found at the upper right side of the page, sitting next to the word top_
 
 <br />
 

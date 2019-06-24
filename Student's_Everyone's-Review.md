@@ -19,7 +19,9 @@ Students get to view the reviews of teachers, including their individual reviews
 
 ![everyone's review](https://gyazo.com/c7831e6141bfc1cb57e404dd5a1195da.png)
 
-> **Controller Name:** `ReviewsController` 
+> **Controller Name:** `ReviewsController`
+
+**For Pagination:** 
 
 > **Table Name:** [users_class_evaluations](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#userclass-evaluation) &nbsp; **Columns:** `id, user_comment, created`
 
@@ -57,6 +59,7 @@ Students get to view the reviews of teachers, including their individual reviews
 
 </a>
 
+<br />
 
 [Back to TOP](#to-top)
 

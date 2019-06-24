@@ -1,3 +1,12 @@
+***
+
+## LINK
+
+[System's Behavior](#systems-behavior)
+
+***
+
+
 <a name="to-top">
 
 # EVERYONE'S REVIEW 
@@ -19,6 +28,8 @@ Students get to view the reviews of teachers, including their individual reviews
 > **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; **Columns:** `gender, birthday, birthday_show_flg, gender_show_flg`
 
 <br />
+
+<a name="systems-behavior">
 
 **System's Behavior**
 
@@ -43,6 +54,8 @@ Students get to view the reviews of teachers, including their individual reviews
 - Students can also get to know more about the teacher by clicking their image. Doing so opens the teachers profile where related reviews are located at the bottom of the page. An explanation of user rating and the all five-star ratings will be on display. Count of reviews are also found. [Example](https://gyazo.com/1374fa36113c28239866acd8f0c4eac8.png)
 
 - A counselor image is non-clickable, however.
+
+</a>
 
 
 [Back to TOP](#to-top)

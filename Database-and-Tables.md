@@ -96,7 +96,7 @@ Database Name: **`english`**
 | created |datetime  |contains both date and time |
 | id | int(11) | auto-increment ; contains numeric values  |
 | message | text  | contains user's message  |
-| user_id| int(11)  | default is NULL; users ID and contains numeric values |
+| user_id| int(11)  | contains user's identification number (ex. 123) |
 
 </a>
 
@@ -297,7 +297,7 @@ Database Name: **`english`**
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
 |teacher_id| int(11)| contains the teacher's identification|
-|user_id|int(11)  | contains the user's identification (ex. 12345)|
+|user_id|int(11)  | contains user's identification number (ex. 123) |
 
 
 </a>
@@ -372,7 +372,7 @@ Database Name: **`english`**
 ***
 <br />
 
-<a name="teacher-features ">
+<a name="teacher-features">
 
 > **Table_Name:** `teacher_features`
 
@@ -385,6 +385,28 @@ Database Name: **`english`**
 [Back to TOP](#table-top)
 
 ***
+
+<br />
+
+<a name="users-deactivation-enquates">
+
+> **Table_Name:** `users_deactivation_enquates`
+
+| Columns|      Data Type |  Description |
+|----------|:-------------:|------:|
+|deactivation_time| datetime| contains both date and time of deactivation period|
+|deactivation_type|char(1)  |default is 1; |
+|etc_text| text| contains texts/ messages|
+|membership_type|char(1)| default is NULL; values (1=free, 2=paid, 3=card_auth)|
+|user_agent| varchar(255)|default is NULL; user's platform|
+|user_id|int(11) |contains user's identification number (ex. 123) |
+
+</a>
+
+[Back to TOP](#table-top)
+
+***
+
 
 <br />
 
@@ -403,7 +425,7 @@ Database Name: **`english`**
 |notif_type|int(10)| value (1=announcements) |
 |read_flg|char(1)|values (0=unread and 1=read)|
 |seen_flg|char(1)|values (0=not yet seen and 1=seen) |
-|user_id|int(11)|NOT NULL; users ID and contains numeric values|
+|user_id|int(11)|contains user's identification number (ex. 123) |
 
 </a>
 

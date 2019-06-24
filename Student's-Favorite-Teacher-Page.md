@@ -21,8 +21,6 @@ This page displays the users favorite teacher/s. Teachers who are like by their 
 
 > **Controller Name:** `FavoriteController` &nbsp; **Routes:** `/favorite`
 
-**For Pagination:** 
-
 > **Table Name:** [teachers](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#teachers) &nbsp; **Columns:** `name, image_url, jp_name, lesson_count, id, native_speaker_flg, beginner_teacher_flg, callan_halfprice_flg, message_short`
 
 > **Table Name:** [users_favorites](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users-favorites) &nbsp; **Columns:** `user_id, teacher_id`

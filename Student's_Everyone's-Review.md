@@ -21,8 +21,6 @@ Students get to view the reviews of teachers, including their individual reviews
 
 > **Controller Name:** `ReviewsController`
 
-**For Pagination:** 
-
 > **Table Name:** [users_class_evaluations](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#userclass-evaluation) &nbsp; **Columns:** `id, user_comment, created`
 
 > **Table Name:** [teachers](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#teachers) &nbsp; **Columns:** `id, name, image_url, counseling_flg`

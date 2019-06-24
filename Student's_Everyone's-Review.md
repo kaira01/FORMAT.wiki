@@ -47,7 +47,7 @@ Students get to view the reviews of teachers, including their individual reviews
 
 - Students name or profile are hidden. Only the submission date and time will be on display. 
 
-- To navigate reviews from previous months or years, this feature will be useful. [Slider](https://i.gyazo.com/8d21a6dd8457b2f5c42690a125e24e4c.png) 
+- To navigate reviews from previous months or years, this feature will be useful. [Side Bar](https://i.gyazo.com/8d21a6dd8457b2f5c42690a125e24e4c.png) 
 
 - Clicking the **translate(翻訳する)** simply translates the entire review text. Student's can also revert the text by selecting the **revert to original text(原文に戻す)**. Languages are: japanese(jp), korean(ko), thailand(th), english(en)
 

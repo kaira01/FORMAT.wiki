@@ -12,6 +12,9 @@
 
 ***
 
+//not completed yet 
+
+
 # ANNOUNCEMENTS
 
 <br />
@@ -20,23 +23,36 @@
 
 ## Normal Announcements 
 
-- If there are announcements, they are usually displayed here and can be :heavy_check_mark: <u>[Mark all read](#mark-read)</u> whenever the user wants. 
+- If there are available announcements that are not read by the students yet, the [info circle](https://gyazo.com/47fa3e35390d56a19d8fedfaceb01a0b.png) besides the number of coins will give an indication.
+
+- Clicking the info circle displays a [list of notices](https://gyazo.com/2e71a5ecd789888d6e20283d106d7321.png) in shorter view. This means that only the contents that can accommodate the allotted size will be on display. If the announcement is longer, then the succeeding contents is followed by an ellipsis(...). [Example](https://i.gyazo.com/69ba1a64fc2714456cc7871d3bb94173.png) 
 
 <a name="mark-read">
 
-![normal announce](https://gyazo.com/db6500e027a16caa2ae9a24ea0a50834.png)
-
-<br />
-
-- Clicking the to the news list link proceeds in here. 
-
-![allread announcements](https://gyazo.com/eeb69aae1e53b1ad15f2b1f17920927d.png) 
+- All announcement titles will be on news list display and can be :heavy_check_mark: <u>[Mark all read](#mark-read)</u> whenever the user wants. Apparently, only the title and the announcement display date is seen. The full contents can be access by clicking the title. 
 
 </a>
+
+- Announcements are sorted in descending order based on display date. 
+
+![news list](https://gyazo.com/64dbb900880c4084b4edcf7b9c7097e1.png)
 
 > **Controller Name:** `AnnounceController/allRead`
 
+<br />
+
+- In the example below, there are two announcements for the month of JUNE. 
+
+- All announcements have **To the news list** link. And in order for users to easily navigate one announcement from the other, **forward and next** links are situated below. 
+
+![first announcement](https://i.gyazo.com/3a0b5adddcca2363c9c0e550ad797c40.png)
+
+<br />
+
+<img src="https://gyazo.com/8028730552f147470ab07d4024ead3f9.png" alt="second announce" width=650 />
+
 </a>
+
 <br />
 
 ***

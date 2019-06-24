@@ -67,7 +67,7 @@
 
 <a name="important-announcements">
 
-## b. Important Announcements 
+## Important Announcements 
 
 <img src="https://i.gyazo.com/c716e3f683c7fbea32527721849ce0f6.png" alt="important announcements" width=650, height=150 />
 

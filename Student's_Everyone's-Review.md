@@ -11,7 +11,11 @@
 
 # EVERYONE'S REVIEW 
 
-Students get to view the reviews of teachers, including their individual reviews in everyone's review page. By default, it displays the latest reviews of the current month and year and are arranged in descending order by submission date. 
+Students get to view the reviews of teachers, including their individual reviews in everyone's review page. By default, it displays the latest reviews of the current month and year and are arranged in descending order by submission date. Accessing this page can be done in two(2) ways: 
+
+ 1. One is through the students /mypage where it's usually found at the bottom. New reviews are mostly on display. By clicking the **"Everyone's Review"** button, the reviews page will open. 
+
+ 2. Secondly, clicking the 'Everyone's review' under the "Find a lecturer and make a reservation" tab will execute the same process.  
 
 </a>
 

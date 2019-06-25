@@ -17,6 +17,8 @@
 
 **NativeCamp's** message board allows everyone to post a topic and start a conversation with other learners. It provides a space where learners can interact, learn and share information together, allowing greater learning and continuity when developing English skills. Comments, stories and other concerns related to **NC** can also be posted. 
 
+Accessing the message board is easy. Users only have to visit the 'Native Camp Square' under the "Other" tab and they will be directed to the page. 
+
 <br />
 
 <a name="nc-plaza">

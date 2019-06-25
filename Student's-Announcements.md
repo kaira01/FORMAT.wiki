@@ -12,10 +12,9 @@
 
 ***
 
-//not completed yet 
-
-
 # ANNOUNCEMENTS
+
+Announcements posted by admins can be viewed and clicked by users. Usually, students are alerted every time there is a new announcement. Students can access this page by choosing 'Notice' under the "Other" tab. 
 
 <br />
 

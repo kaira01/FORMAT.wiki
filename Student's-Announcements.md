@@ -43,7 +43,9 @@
 
 - In the example below, there are two announcements for the month of JUNE. 
 
-- All announcements have **To the news list** link. And in order for users to easily navigate one announcement from the other, **forward and next** links are situated below. 
+- All announcements have **To the news list** link. This returns the students to the page above where they can choose between announcements. 
+
+- And in order for users to easily navigate one announcement from the other, **forward and next** links are situated below. 
 
 ![first announcement](https://i.gyazo.com/3a0b5adddcca2363c9c0e550ad797c40.png)
 

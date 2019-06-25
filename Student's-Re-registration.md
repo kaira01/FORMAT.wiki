@@ -21,9 +21,7 @@
 
 ## Re-registration/Re-enrollment Page
 
-- The re-registration or re-enrollment page allows deactivated/ withdrawn **NativeCamp** members to once again enroll and use their account given they've entered their previously used mail address and password.
-
-- However, both the mail address and password must be previously enrolled in **NC** and not a new one. 
+- The re-registration or re-enrollment page allows deactivated/ withdrawn **NativeCamp** members to once again enroll and use their account given they've entered their previously used mail address and password. Accessing it requires users to click the **Re-enrollment** button located at the login page. 
 
 - LINKS: [for those who have forgotten their password](https://github.com/kaira01/FORMAT/wiki/Student's-Login-(Main-Login)#forgotten-passwords) , [Native Camp Members Support Center](https://gyazo.com/a2475f49dd7b1d8bbe3d33e87e9e1f79.png)
 

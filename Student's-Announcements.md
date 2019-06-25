@@ -4,35 +4,41 @@
 
 <a name="announcements-top">
 
-[1. Normal Announcements](#normal-announcements)
+[1. Announcements](#announcements)
 
-[2. Important Announcements](#important-announcements)
+- [Normal Announcements](#normal-announcements)
+
+- [Important Announcements](#important-announcements)
 
 </a>
 
 ***
 
+<a name="announcemnts">
+
 # ANNOUNCEMENTS
 
-Announcements posted by admins can be viewed and clicked by users. Usually, students are alerted every time there is a new announcement. Students can access this page by choosing 'Notice' under the "Other" tab. 
+All the announcements posted by admins can be viewed and read by users. Usually, students are alerted every time there is a new announcement just like when they receive a reply from a submitted question. Students can access this page by choosing 'Notice' under the "Other" tab. 
 
 <br />
+
+</a>
 
 <a name="normal-announcements">
 
 ## Normal Announcements 
 
-- If there are available announcements that are not read by the students yet, the [info circle](https://gyazo.com/47fa3e35390d56a19d8fedfaceb01a0b.png) besides the number of coins will give an indication.
+- Either there's a new announcement available or the students haven't read one, the [info circle](https://gyazo.com/47fa3e35390d56a19d8fedfaceb01a0b.png) found next to the number of coins will give an indication. [Example](https://gyazo.com/7d21db076b459e4c5dac404399a2cb70.png)
 
 - Clicking the info circle displays a [list of notices](https://gyazo.com/2e71a5ecd789888d6e20283d106d7321.png) in shorter view. This means that only the contents that can accommodate the allotted size will be on display. If the announcement is longer, then the succeeding contents is followed by an ellipsis(...). [Example](https://i.gyazo.com/69ba1a64fc2714456cc7871d3bb94173.png) 
 
-<a name="mark-read">
+- For unread announcements, titles text style will remain in **bold**. [Example](https://i.gyazo.com/edbfc2df4e0cf4448047e0f6c75636ee.png)
 
-- All announcement titles will be on news list display and can be :heavy_check_mark: <u>[Mark all read](#mark-read)</u> whenever the user wants. Apparently, only the title and the announcement display date is seen. The full contents can be access by clicking the title. 
+- All announcement titles will be on news list display and can be :heavy_check_mark: Mark all read whenever the user wants. This sets the title text style in regular. 
 
-</a>
+- Only the title and the announcement display date is seen. The full contents can be access by clicking the title. 
 
-- Announcements are sorted in descending order based on display date. 
+- Announcements are arranged in descending order based on display date. 
 
 ![news list](https://gyazo.com/64dbb900880c4084b4edcf7b9c7097e1.png)
 
@@ -40,11 +46,13 @@ Announcements posted by admins can be viewed and clicked by users. Usually, stud
 
 <br />
 
-- In the example below, there are two announcements for the month of JUNE. 
+***
 
-- All announcements have **To the news list** link. This returns the students to the page above where they can choose between announcements. 
+- In the example below, there are two announcements for the month of JUNE 2019. 
 
-- And in order for users to easily navigate one announcement from the other, **forward and next** links are situated below. 
+- All announcements have **To the news list** link. This returns the students to the page above where they can choose any  announcements. 
+
+- And in order for users to easily navigate one announcement from the another, **forward and next** links are situated below. 
 
 ![first announcement](https://i.gyazo.com/3a0b5adddcca2363c9c0e550ad797c40.png)
 
@@ -57,13 +65,19 @@ Announcements posted by admins can be viewed and clicked by users. Usually, stud
 <br />
 
 ***
+<br />
+
 > **Controller Name:** `AnnounceController` 
 
 > **Table Name:** [announces](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#announces) &nbsp; **Columns:** `id, title, disp_date`  
 
 > **Table Name:** [notifications_read](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#notif-read) &nbsp; **Columns:** `id, notif_id, notif_type, user_id, seen_flg, read_flg, created, modified, created_ip, modified_ip` 
 
+<br />
+
 ***
+***
+
 <br />
 
 <a name="important-announcements">

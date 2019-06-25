@@ -62,6 +62,8 @@
 
 - After the [registration's notice](https://github.com/kaira01/FORMAT/wiki/Student's-Registration#notice), a display dialog pops on the screen which will guide users on the next stage. 
 
+- Since this modal is crucial for determining whether a lesson is possible or not, students can re-access it by selecting the 'lesson environment check' under the "Configuration" tab. 
+
 <img src="https://gyazo.com/de85753dd8b4acdcf3a1592abb62a2f2.png" alt="lesson check" width=650 height=400 />
 
 <br />

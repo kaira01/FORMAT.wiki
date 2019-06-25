@@ -49,6 +49,12 @@ Users are allowed to update/ change/ add information on the respective fields an
 
 - The User Settings section consists of the users information in **Nativecamp**.
 
+- It can be accessed in two different ways: 
+   
+  _a. Students can choose the 'User Setting' under the "Configuration" tab or;_
+
+  _b. Click their photo between the word top and the number of coins._
+ 
 -  Links are provided at the right part which will allow the users to modify/ add/ manage details. Of course, each link _(except for the nickname change)_ opens to a new tab. 
 
 ![user settings](https://gyazo.com/7f111a0454488396f7e89e8f75ab71af.png)

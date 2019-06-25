@@ -9,8 +9,7 @@
 
 # LESSON'S MESSAGE
 
-This page allows the students to review/ check the messages sent directly by the lecturer/s regarding a lesson. 
-
+This page allows the students to review/ check the messages sent directly by the lecturer/s regarding a lesson. To view every message sent by the lecturers, clicking 'Message' under the "Learning Management" tab makes it possible. 
 
 - By default, the display consists of the following: lecturer's profile photo, received date and time, lesson ID and the lesson content.  
 

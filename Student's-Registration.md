@@ -18,7 +18,7 @@
 
 #  STUDENT'S REGISTRATION
 
-New users are highly advised to register and have a **NativeCamp** account. Registering allows them to login the next time they will use the program. For starters, accessing the page will land them on the login page where they will found a **sign-up** button at the top part besides the login button. 
+New users are highly advised to register and have a **NativeCamp** account. Registering allows them to login the next time they will use the program. For starters, accessing the page will land them on the login page where they will found a **sign-up** button at the top part beside the login button. 
 
 The registration consists of three (3) important steps:
 

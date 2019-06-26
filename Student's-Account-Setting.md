@@ -198,6 +198,8 @@ If successful, the display result would be like this. Clicking the **return to t
 <a name="add-coin">
 
 **Add a Coin**
+//add a pagination on coin history 
+//use mona's sample account 
 
 - **NativeCamp** coins are virtual money used for booking lessons. As the number of coins deplete, users can add more by buying them in which the currency is equivalent to a real life money. _(For example: yen for JPY Users)_. 
 

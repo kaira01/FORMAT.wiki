@@ -38,7 +38,9 @@ All the announcements posted by admins can be viewed and read by users. Usually,
 
 - Only the title and the announcement display date is seen. The full contents can be access by clicking the title. 
 
-- Announcements are arranged in descending order based on display date. 
+- Announcements are arranged in descending order based on display date and id. 
+
+- The display limit per page is 10 and individual announcement can be access by clicking the info circle. Doing so will direct the student to the detail of the announcement. 
 
 ![news list](https://gyazo.com/64dbb900880c4084b4edcf7b9c7097e1.png)
 
@@ -83,6 +85,8 @@ All the announcements posted by admins can be viewed and read by users. Usually,
 <a name="important-announcements">
 
 ## Important Announcements 
+
+- Important announcements are flash at the student's mypage in which those who are currently login can immediately view them.  
 
 <img src="https://i.gyazo.com/c716e3f683c7fbea32527721849ce0f6.png" alt="important announcements" width=650, height=150 />
 

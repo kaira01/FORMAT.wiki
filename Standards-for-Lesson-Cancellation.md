@@ -21,10 +21,10 @@
 | Input | Type | Area/s Involved |Expected Result/s |
 |:---:|:---:|:---:| :---:| 
 ||Admin | Reservation List | reflects a 'LATE CANCELLATION' status| 
-||Admin Teacher|Work Status button | stays RED and name changes to OFF| 
+||Admin Teacher|Work Status | button stays RED and name changes to OFF| 
 || Lecturer | Scheduled Time | text changes to GRAY 
-||| | Receives email for cancellation |
-|| |Reservation history | status is 'Student's Late Cancellation'|
+|| Lecturer |Reservation history | status has 'Student's Late Cancellation'|
+||Lecturer | | Receives email for cancellation |
 ||Student|Number of Coins|:ballot_box_with_check: return coin|
 
 ***

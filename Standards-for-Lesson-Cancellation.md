@@ -1,54 +1,31 @@
-**General Standards for Lesson_Cancellation**
 
-<br />
+***
 
-|Test Case| Category/ Sub-category |Definition| Type | Affected Area/s |Expected Result/s |
-|--- |:---:|:---: |:---:|:---:| ---|
-|**Student's Late Cancellation**| Reservation Cancellation |1. Student made a reservation<br /> 2. Teacher is 'On Standy' but student fails to attend<br /> 3. AUTO-CANCEL if more than 6 mins passed|Admin |Reservation List |reflects a 'LATE CANCELLATION' status| 
-||||Admin Teacher|Work Status|button stays RED and name changes to OFF| 
-| ||| Lecturer | 1.Scheduled Time <br /> 2.Reservation History| 1. text changes to GRAY <br /> 2. receives email for cancellation <br /> 3. reservation history status is 'Student's Late Cancellation'||
-||||Student|Coin| return coin|
-|||||||
-|Student's Cancellation(0-1)|||||
-|Student's Cancellation(1-12)||||
-|Student's Cancellation(12-24)|||
-|Student's Cancellation(24-)|||||
+## LINKS 
 
-<br />
 
 
 ***
 
-|Test Case|Description|Result| Output |
-|--- |:---:|:---:| ---|
-|Teacher's Auto Cancellation||||
-|Teacher's Cancellation(0-1)||||
-|Teacher's Cancellation(1-12)||||
-|Teacher's Cancellation(12-24)||||
-|Teacher's Cancellation(24-)||||
+
+## General Standards for Lesson Cancellation
 
 <br />
 
+**Test Case:** Student's Late Cancellation
+
+**Category/ Sub-Category:** Reservation Cancellation
+
+**Definition:** Student made a reservation. Teacher is on 'Standby' but student fails to attend. AUTO-CANCEL if more than six (6) mins passed. 
+
+| Input | Type | Area/s Involved |Expected Result/s |
+|:---:|:---:|:---:| :---:| 
+||Admin | Reservation List | reflects a 'LATE CANCELLATION' status| 
+||Admin Teacher|Work Status button | stays RED and name changes to OFF| 
+|| Lecturer | Scheduled Time | text changes to GRAY 
+||| | Receives email for cancellation |
+|| |Reservation history | status is 'Student's Late Cancellation'|
+||Student|| Number of Coins |:ballot_box_with_check: return coin|
+
 ***
-
-|Test Case|Description|Result| Output |
-|--- |:---:|:---:| ---|
-|Admin Cancellation(0-1)||||
-|Admin Cancellation(1-12)||||
-|Admin Cancellation(12-24)||||
-|Admin Cancellation(24-)||||
-|Admin Cancellation(NP)||||
-
-
-<br />
-
-
-***
-
-|Test Case|Description|Result| Output |
-|--- |:---:|:---:| ---|
-|Settlement's Cancellation(0-1)||||
-|Settlement's Cancellation(1-12)||||
-|Settlement's Cancellation(12-24)||||
-|Settlement's Cancellation(24-)||||
 

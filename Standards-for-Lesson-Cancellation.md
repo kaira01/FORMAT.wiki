@@ -25,7 +25,7 @@
 || Lecturer | Scheduled Time | text changes to GRAY 
 ||| | Receives email for cancellation |
 || |Reservation history | status is 'Student's Late Cancellation'|
-||Student|| Number of Coins |:ballot_box_with_check: return coin|
+||Student|Number of Coins|:ballot_box_with_check: return coin|
 
 ***
 

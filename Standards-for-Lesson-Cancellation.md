@@ -11,32 +11,27 @@
 
 <br />
 
-**Test Case:** `Admin Cancellation(0-1)`
+**Test Case:** `Student's Late Cancellation`
 
-**Scenario:** A student booked a reservation. Admin cancels the reservation within an hour after reservation is made.
+**Category:** Reservation Cancellation 
 
-**Action:** Cancel a Reservation button is clicked 
+**Scenario:** Student booked a reservation. Teacher is on ''STANDBY but student fails to attend to the lesson. AUTO-CANCEL after six (6) mins passed.
 
-| TYPE | OUTPUT |
-|:---:|:---:| 
-|Admin| Teacher Work Status is OFF & Student's name and picture is removed|
-|Admin |Reservation List status is 'Admin Cancellation(0-1)' |
-|Teacher| Scheduled timeslot is OFF |
-|Teacher|Reservation History status is 'Admin Cancellation(0-1)'|
-|Student| Should receive a 'Notice of reservation lesson cancellation'|
-|Student| Should receive an email of cancelled lesson |
-|Student| Booking lesson fee (√) refund |
-|Student| Used coin (√) refund|
-|Student|On Instructor's profle, the cancelled timeslot is removed from the instructor's schedule|
+|TYPE| MENU| OUTPUT| 
+|:---:|:---:|:---:|
+|Admin| Teacher's Work Status| cancelled timeslot is OFF | 
+|Admin|Reservation List| status is 'Student's Late Cancellation'| 
+|Teacher|| should receive Reservation cancellation email | 
+|Teacher| Reservation History | status is 'Student's Late Cancellation' | 
+|Student|Coin | (√) Coin Return  |
+
 
 ***
 <br />
 
+**Test Case:** `Student's Cancellation(0-1)`
 
-**Test Case:** `Admin Cancellation (1-12), (12-24) and (24-)`
+**Category:** Reservation Cancellation  &nbsp; **Sub-Category:** Student fails to pay monthly payment / Account is withdrawn
 
-**Category/ Sub-Category:** Reservation Cancellation 
-
-**Scenario:** Student book a reservation. Then, the Teacher Work Status is turned OFF by the Admin one hour onward after the reservation 
-
+**Scenario:** Student booked a reservation. Reservation is cancelled within an hour
 

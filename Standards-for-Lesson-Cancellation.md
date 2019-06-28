@@ -17,13 +17,14 @@
 
 **Scenario:** Student booked a reservation. Teacher is on ''STANDBY but student fails to attend to the lesson. AUTO-CANCEL after six (6) mins passed.
 
-|TYPE| MENU| OUTPUT| 
-|:---:|:---:|:---:|
-|Admin| Teacher's Work Status| cancelled timeslot is OFF | 
-|Admin|Reservation List| status is 'Student's Late Cancellation'| 
-|Teacher|| should receive Reservation cancellation email | 
-|Teacher| Reservation History | status is 'Student's Late Cancellation' | 
-|Student|Coin | (√) Coin Return  |
+|TYPE| MENU| SUB-MENU |OUTPUT| 
+|:---:|:---:|:---:| :---:|
+|Admin| Teacher's Work Status| - |cancelled time is still ON but student's nickname is removed| 
+|Admin|Reservation List| - |status is 'Student's Late Cancellation'| 
+|Teacher| - | - |should receive a reservation cancellation email | 
+|Teacher| Reservation | Reservation History|status is 'Student's Late Cancellation' | 
+|Teacher| Schedule | - |cancelled time is CLOSED and disabled | 
+|Student|Coin |  |(√) coin return  |
 
 
 ***
@@ -33,5 +34,55 @@
 
 **Category:** Reservation Cancellation  &nbsp; **Sub-Category:** Student fails to pay monthly payment / Account is withdrawn
 
-**Scenario:** Student booked a reservation. Reservation is cancelled within an hour
+**Scenario:** Student booked a reservation. Reservation is cancelled within an hour after a lesson reservation. 
 
+|TYPE| MENU| SUB-MENU |OUTPUT| 
+|:---:|:---:|:---:| :---:|
+|Admin|Reservation List|- | status is 'Student's Cancellation(0-1)'|
+|Admin|Teacher's Work Status|-|cancelled time is still ON, but student's nickname is removed|
+|Teacher |Reservation| Reservation History| status is 'Student's Cancellation'|
+|Teacher| Schedule |-| cancelled time is still AVAILABLE |
+|Teacher|-|-| should receive a reservation cancellation email|
+|Student|-|-|should receive a notice of reserved lesson cancellation|
+|Student| Instructor's Detail| Instructor's Schedule| cancelled time is still AVAILABLE and student can reserve again|
+|Student|Coin| | (x) reserved coin|
+
+***
+<br />
+
+**Test Case:** `Student's Cancellation(1-12), (12-24) & (24-)`
+
+**Category:** Reservation Cancellation  &nbsp; **Sub-Category:** Student fails to pay monthly payment / Account is withdrawn
+
+**Scenario:** Student booked a reservation. Reservation is cancelled one (1) hour onwards after a lesson reservation.  
+
+|TYPE| MENU| SUB-MENU |OUTPUT| 
+|:---:|:---:|:---:| :---:|
+|Admin|Teacher's Work Status|-|cancelled time is still ON, but student's nickname is removed|
+|Admin|Reservation List|-|status is 'Student's Cancellation(1-12), (12-24) or (24-)'|
+|Teacher|Reservation| Reservation History|status is 'Student's Cancellation(1-12), (12-24) or (24-)'|
+|Teacher|-|-| should receive a reservation cancellation email|
+|Teacher| Schedule |-| cancelled time is still AVAILABLE |
+|Student|-|-|should receive a notice of reserved lesson cancellation|
+|Student| Instructor's Detail| Instructor's Schedule| cancelled time is still AVAILABLE and student can reserve again|
+|Student|Coin|-| (x) cancellation fee|
+|Student|Coin|-| (√) coin spent | 
+
+
+***
+***
+
+<br />
+
+**Test Case:** `Teacher's Auto Cancellation`
+
+**Category:** Reservation Cancellation  
+
+**Scenario:** Student booked a reservation. Teacher is either Offline or Not Standby although student is ONLINE. AUTO-CANCEL during the reservation time.
+
+
+|TYPE| MENU| SUB-MENU |OUTPUT| 
+|:---:|:---:|:---:| :---:|
+|||||
+|||||
+|||||

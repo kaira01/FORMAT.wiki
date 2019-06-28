@@ -3,13 +3,30 @@
 
 ## LINKS 
 
+**Student's Cancellation**    
+
+• [Late Cancellation](#late-cancel) •  [(0-1)](#studcancel-01) • [(1-12), (12-24) & (24-)](#studcancel-rest)
+
+**Teacher's Cancellation**
+
+• [Auto Cancellation](#auto-cancel) • [(0-1)](#teachercancel-01) • [(1-12), (12-24) & (24-)](#teachercancel-rest)
+
+**Admin Cancellation**
+
+• [(0-1)](#admincancel-01) • [(1-12), (12-24) & (24-)](#admincancel-rest) • [(NP)](#np) 
+
+**Settlement's Cancellation**
+
+• [(0-1)](#sett-01) • [(1-12), (12-24) & (24-)](#sett-rest)
+
 
 *** 
-
 
 ## General Standards for Lesson Cancellation 
 
 <br />
+
+<a name="late-cancel">
 
 **Test Case:** `Student's Late Cancellation`
 
@@ -26,9 +43,12 @@
 |Teacher| Schedule | - |cancelled time is CLOSED and disabled | 
 |Student|Coin |  |(√) coin return  |
 
+</a>
 
 ***
 <br />
+
+<a name="studcancel-01">
 
 **Test Case:** `Student's Cancellation(0-1)`
 
@@ -47,8 +67,14 @@
 |Student| Instructor's Detail| Instructor's Schedule| cancelled time is still AVAILABLE and student can reserve again|
 |Student|Coin| | (x) reserved coin|
 
+
+</a>
+
+
 ***
 <br />
+
+<a name="studcancel-rest">
 
 **Test Case:** `Student's Cancellation(1-12), (12-24) & (24-)`
 
@@ -68,11 +94,14 @@
 |Student|Coin|-| (x) cancellation fee|
 |Student|Coin|-| (√) coin spent | 
 
+</a>
 
 ***
 ***
 
 <br />
+
+<a name="auto-cancel">
 
 **Test Case:** `Teacher's Auto Cancellation`
 
@@ -83,6 +112,73 @@
 
 |TYPE| MENU| SUB-MENU |OUTPUT| 
 |:---:|:---:|:---:| :---:|
-|||||
-|||||
-|||||
+|Admin|Teacher's Work Status|-|cancelled time is OFF and student's nickname is removed|
+|Admin|Reservation List|-|status is 'Teacher's Auto Cancellation'|
+|Teacher|Reservation| Reservation History|status is 'Teacher's Auto Cancellation'|
+|Teacher| Schedule |-| cancelled time is CLOSED |
+|Student|-|-| should receive a reservation cancellation email|
+|Student| Instructor's Detail| Instructor's Schedule| cancelled time is DISABLED |
+|Student|-|-|should receive a notice of reserved lesson cancellation|
+|Student|Coin|-|(√) apology coin|
+|Student|Coin|-|(√) reservation coin|
+
+</a>
+
+***
+<br />
+
+<a name="teachercancel-01">
+
+**Test Case:** `Teacher's Cancellation(0-1)`
+
+**Category:** Reservation Cancellation  
+
+*Action:* Cancel button is 
+
+**Scenario:** Student booked a reservation. Teacher cancels within an hour after a lesson reservation.  
+
+|TYPE| MENU| SUB-MENU |OUTPUT| 
+|:---:|:---:|:---:| :---:|
+|Admin|Teacher's Work Status|-|cancelled time is OFF and student's nickname is removed|
+|Admin|Reservation List|-|status is 'Teacher's Cancellation(0-1)'|
+|Teacher|Reservation| Reservation History|status is 'Teacher's Cancellation(0-1)'|
+|Teacher| Schedule |-| cancelled time is OFF |
+|Teacher|-|-|should receive a Cancel Reservation dialog box|
+|Student| Instructor's Detail| Instructor's Schedule| cancelled time is REMOVED |
+|Student|-|-|should receive a notice of reserved lesson cancellation|
+|Student|-|-| should receive a reservation cancellation email|
+|Student|Coin|-|(√) apology coin|
+|Student|Coin|-|(√) reservation coin|
+
+</a>
+
+***
+<br />
+
+**Test Case:** `Teacher's Cancellation(1-12), (12-24) and (24-)`
+
+**Category:** Reservation Cancellation  
+
+**Scenario:** Student booked a reservation. Teacher cancels the reservation one(1) hour onwards after a lesson reservation.
+
+|TYPE| MENU| SUB-MENU |OUTPUT| 
+|:---:|:---:|:---:| :---:|
+|Admin|Teacher's Work Status|-|cancelled time is OFF and student's nickname is removed|
+|Admin|Reservation List|-|status is 'Teacher's Cancellation(1-12), (12-24), or (24-)'|
+|Teacher| Schedule |-| cancelled time is OFF |
+|Teacher|Reservation| Reservation History|status is 'Teacher's Cancellation(1-12), (12-24), or (24-)'|
+|Teacher|-|-|should receive a Cancel Reservation dialog box|
+|Student| Instructor's Detail| Instructor's Schedule| cancelled time is REMOVED |
+|Student|-|-|should receive a notice of reserved lesson cancellation|
+|Student|-|-| should receive a reservation cancellation email|
+|Student|Coin|-|(√) apology coin|
+|Student|Coin|-|(√) reservation coin|
+
+
+
+
+
+
+
+
+

@@ -1,53 +1,55 @@
 ***
 <a name="back-to-top">
 
-## LINKS 
+### Content Links  
 
-[1. Create an Account](#create-an-account)
+1. [Create an Account](#create-an-account)
 
-[2. User Information](#user-information)
+1. [User Information](#user-information)
 
-[3. Free Trial Registration](#free-trial-registration)
+1. [Free Trial Registration](#free-trial-registration)
 
-[4. Notices](#notice)
+1. [Notices](#notice)
 
 </a>
 
 ***
 
+##  STUDENT'S REGISTRATION
 
-#  STUDENT'S REGISTRATION
-
-New users are highly advised to register and have a **NativeCamp** account. Registering allows them to login the next time they will use the program. For starters, accessing the page will land them on the login page where they will found a **sign-up** button at the top part beside the login button. 
-
-The registration consists of three (3) important steps:
-
-a. Create an Account 
-
-b. User Information 
-
-c. Free Trial Registration 
+This page is about registering new students to make them official NC users. Requirements and conditions are set to make sure that the user can enroll and log in the NativeCamp anytime. 
 
 
-<br />
+### 3 Steps in Registration 
+
+- Create an Account 
+
+- User Information 
+
+- Free Trial Registration 
+
+
+***
 
 <a name="create-an-account">
 
-## Create an Account 
+### 1. Create an Account 
 
-- The initial step in having a **NativeCamp** account is to fill up the necessary details on the 'create an account' form.
-
-- LINKS: [Native Camp Terms of Use](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png) , [About Personal Information Handling](https://gyazo.com/6bce0290700cc4cfb745673221525370.png) 
+This form requires users to fill in a valid `'mail address'` and `'password'` before proceeding to the next step. 
  
-<br />
-
 <img src="https://i.gyazo.com/cca24a9d162aaa40fd0cccb0f3776245.png" alt="create account" width=700 height=500 />
 
-> **Controller Name:** `RegisterController/create_account` &nbsp; **Routes:** `/register`
+**Controller Name:** `RegisterController/create_account` &nbsp; **Routes:**`/register`
 
->  **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp; **Columns:** `email, password`
+**Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp; **Columns:** `email, password` 
 
-<br />
+**Page Links**
+
+- [Native Camp Terms of Use](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png)
+
+- [About Personal Information Handling](https://gyazo.com/6bce0290700cc4cfb745673221525370.png)
+
+**Field Conditions**
 
 | Mail Address Conditions  |   Display Messages |
 |---	 |---	|
@@ -68,32 +70,29 @@ c. Free Trial Registration
 
 </a>
 
-<br />
-
 ***
-***
-
-<br />
 
 <a name="user-information">
 
-## User Information 
+### 2. User Information 
 
-- Following that, the second step requires the users to input their desired nickname, birthdate and gender (all are strongly required and still follows some formats). 
+If all fields are correct and there are no error warnings, the second step requires the users to input their desired nickname, birthdate and gender _(all are strongly required and still follows some formats)_. 
 
-- By default, the value of the gender radio button is **male**. 
-
-- LINKS: [Terms of Service](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png) , [Handling of Personal Information](https://gyazo.com/6bce0290700cc4cfb745673221525370.png) 
+- Default value of gender radio button is **male**. 
 
 <img src="https://i.gyazo.com/9daa17eb2ef4c475d7a8fefb5aeb1b9e.png" alt="user information" width=700 height=500 />
 
-<br />
+**Controller Name:** `RegisterController/profile_input` &nbsp;  **Routes:** `/register/user_info`
 
-> **Controller Name:** `RegisterController/profile_input` &nbsp;  **Routes:** `/register/user_info`
+**Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp; **Columns:** `nickname, birthday, gender`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp; **Columns:** `nickname, birthday, gender`
+**Page Links:** 
 
-<br />
+- [Terms of Service](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png)
+
+- [Handling of Personal Information](https://gyazo.com/6bce0290700cc4cfb745673221525370.png) 
+
+**Field Conditions**
 
 |  Conditions  |   Display Messages |
 |---	|---	|
@@ -103,26 +102,29 @@ c. Free Trial Registration
 
 </a>
 
-<br />
 
 ***
-***
-
-<br />
 
 <a name="free-trial-registration">
 
-## Free Trial Registration
+## 3. Free Trial Registration
 
-- This page shows a 7-day free trial message for first time users. When they agree with all the presented guidelines, they can click the **next** button to start the trial.
-
-- LINK: [Terms of Use](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png) 
+This page shows a 7-day free trial message for first time users. When they agree with all the presented guidelines, they can click the **next** button to start the trial. 
 
 <img src="https://i.gyazo.com/142ec4793bbabfc43b8b4feb8b405a28.png" alt="user information" width=700 height=500 />
 
 > **Controller Name:** `RegisterController/credit_form` &nbsp; **Routes:** `/register/credit`
 
+**Page Link**
+
+- [Terms of Use](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png) 
+
+***
+
+resume here 
+
 <br />
+
 
 - In order to continue using **NativeCamp** and to enjoy more or all of its privileges, users have to enter their credit card information. 
 

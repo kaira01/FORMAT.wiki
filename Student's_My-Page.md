@@ -4,21 +4,19 @@
 
 ## LINKS 
 
-[1. Student's Mypage](#students-page)
+1. [Banners](#banners)
 
- - [Banners](#banners)
+1. [Teaching Material Selection](#tms)
 
- - [Teaching Material Selection](#tms)
+1. [Reserve Search](#reserve-search)
 
- - [Reserve Search](#reserve-search)
+1. [Crowded Lesson](#crowded-lesson)
 
- - [Crowded Lesson](#crowded-lesson)
+1. [Recommendations (Native Speaker, Japanese Lecturer & NC Environment)](#recommended)
 
- - [Recommendations (Native Speaker, Japanese Lecturer & NC Environment)](#recommended)
+1. [Everyone's Review](#reviews)
 
- - [Everyone's Review](#reviews)
-
- - [NC Square & Orientation Banners](#bottom-banners)
+1. [NC Square & Orientation Banners](#bottom-banners)
 
 
 </a>
@@ -29,61 +27,52 @@
 
 # STUDENT'S MYPAGE
 
-This page displays a lot of things such as the banners, reserve search form, a teacher list arranged alphabetically, recommended native speakers, recommended Japanese lecturer, everyone's reviews, two static banners (NC Square and Orientation) & the recommended environments for users. [Full Page View](https://gyazo.com/b9dec9f1d32ace1666f33034bcc7a367.png)
+This page displays a lot of things such as the banners, reserve search form, a teacher list arranged alphabetically (A-Z), recommended native speakers, recommended Japanese lecturer, everyone's reviews, two static banners (NC Square and Orientation) & the recommended environments for users. [Full Page View](https://gyazo.com/b9dec9f1d32ace1666f33034bcc7a367.png)
 
 > **Controller Name:** `MyPageController` &nbsp; **Routes:** `/mypage`
 
 </a>
 
-<br />
-
 <a name="banners">
 
-## Banners 
+## 1. Banners 
 
-- Banners are situated at the top of the page below the tabs. All banners can be click and will direct users to a page where a detailed content of the banner is presented. 
-
-- Viewing all banners is possible with the slider, allowing users to navigate to the next and previous display. 
+Banners are situated at the top of the page below the tabs. All banners are accessible and will direct users to a page where a detailed content of the banner is presented. Viewing all banners is possible with the slider, allowing users to navigate to the next and previous display. 
 
 [![Image from Gyazo](https://i.gyazo.com/a9d05ba8bcdcfd20cc1107167ae5b41e.gif)](https://gyazo.com/a9d05ba8bcdcfd20cc1107167ae5b41e)
 
-<br />
 
 </a>
 
 ***
-
-<br />
 
 <a name="tms">
 
-## Teaching Materials Selection 
+## 2. Teaching Materials Selection 
 
-- Changing the teaching material will open a new dialog box which will encourage users to take a diagnostic test to determine the types of materials suited for them. 
-
-- LINKS: [View teaching materials list]() , [With course, teaching materials diagnostics]()
+Changing the teaching material will open a new dialog box which will encourage users to take a diagnostic test to determine the types of materials suited for them. 
 
 ![textbook](https://gyazo.com/5f73f449a7bbe155e86a2e6cded49dc4.png) 
 
-
-- textbook/recommend_desc
+**Textbook Recommendation**
 
 ![textbook test](https://gyazo.com/221e6f4b36a41a423da50a90c3e0e79b.png)
 
+**Page Links**
+
+- [View teaching materials list]() 
+
+- [With course, teaching materials diagnostics]()
 
 </a>
 
-<br />
-
 ***
-
-<br />
 
 <a name="reserve-search">
 
-## Reserve Search 
+## 3. Reserve Search 
 
-- If the student has any reservation/s, the reservation information will be on display. The page limit is only 2 and having more than 1 reservations showcase a button to navigate through previous and next display. 
+If the student has any reservation/s, the reservation information will be on display. The page limit is only 2 and having more than 1 reservations showcase a button to navigate through previous and next display. 
 
 - No reservations render only the reserve search form display 
 
@@ -104,17 +93,14 @@ This page displays a lot of things such as the banners, reserve search form, a t
 
 <a name="crowded-lesson">
 
-## Crowded Lesson
+## 4. Crowded Lesson
 
-- A notice sign will be on display which will guide the students that the lessons are full. 
+A notice sign will be on display which will guide the students that the lessons are full. 
 
 ![crowded lesson](https://i.gyazo.com/e6b329728ab014456e5c5569a34f16ff.png)
 
-<br />
 
-- Choosing the crowd calendar opens a Crowd Calendar table that describes the lesson forecast on a particular time period and day. 
-
-- Indications signify the status of a lesson during a particular period and will guide students when to take a lesson and when not to. 
+Choosing the crowd calendar opens a Crowd Calendar table that describes the lesson forecast on a particular time period and day. Indications signify the status of a lesson during a particular period and will guide students when to take a lesson and when not to. Texts highlighted in 'red' signifies the days of the week while time periods are found on the left side with a 'green' highlight. 
 
   a. &copy; - signifies that its a preferable time for taking a lesson ? is the sign right? 
 
@@ -124,28 +110,21 @@ This page displays a lot of things such as the banners, reserve search form, a t
 
   d. x - signifies that within that period maintenance is ongoing 
 
-- Texts highlighted in 'red' signifies the days of the week while time periods are found on the left side with a 'green' highlight. 
-
-
 ![crowd calendar](https://gyazo.com/1895ee130e6299c73a076971f292799d.png)
 
 > **Controller Name:** `CrowdCalendarController` &nbsp; **Routes:** `/crowd_calendar`
 
-<br />
 
 </a>
 
 ***
 
-<br />
 
 <a name="recommended">
 
-## Recommendations 
+## 5. Recommendations 
 
-- This section covers some recommendations that will help students choose the right lecturer, speaker and environment suits for their needs. 
-
-- Profiles of recommended lecturers and speakers are randomly viewed and can be click as well. 
+This section covers some recommendations that will help students choose the right lecturer, speaker and environment suits for their needs. Profiles of recommended lecturers and speakers are randomly viewed and can be click as well. 
 
 - Page limit ? 
 
@@ -172,7 +151,7 @@ This page displays a lot of things such as the banners, reserve search form, a t
 
 <a name="reviews">
 
-## Everyone's Reviews
+## 6. Everyone's Reviews
 
 - This section is where users can read the newest reviews about the lecturers. 
 
@@ -193,7 +172,7 @@ This page displays a lot of things such as the banners, reserve search form, a t
 
 <a name="bottom-banners">
 
-## NC Square and Orientation Banners
+## 7. NC Square and Orientation Banners
 
 - There are two static banners found at the bottom of the page. 
 

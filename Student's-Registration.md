@@ -1,7 +1,7 @@
 ***
 <a name="back-to-top">
 
-### Content Links  
+### Links  
 
 1. [Create an Account](#create-an-account)
 
@@ -76,7 +76,7 @@ This form requires users to fill in a valid `'mail address'` and `'password'` be
 
 ### 2. User Information 
 
-If all fields are correct and there are no error warnings, the second step requires the users to input their desired nickname, birthdate and gender _(all are strongly required and still follows some formats)_. 
+If all fields are correct and there are no error warnings, the second step requires the users to input their desired `nickname`, `birthdate` and `gender` _(all are strongly required and still follows some formats)_. 
 
 - Default value of gender radio button is **male**. 
 
@@ -115,22 +115,27 @@ This page shows a 7-day free trial message for first time users. When they agree
 
 > **Controller Name:** `RegisterController/credit_form` &nbsp; **Routes:** `/register/credit`
 
-**Page Link**
-
-- [Terms of Use](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png) 
-
 ***
 
-resume here 
+In order to continue using **NativeCamp** and to enjoy more or all of its privileges, users have to enter their credit card information. 
 
-<br />
+<img src="https://i.gyazo.com/5d063c77403bc4bb5a2f01ea34ae2241.png" alt="credit card info" width=700 height=500 />
 
+> **Controller Name:** `RegisterController/credit_form_process` &nbsp; **Routes:** `/register/credit`
 
-- In order to continue using **NativeCamp** and to enjoy more or all of its privileges, users have to enter their credit card information. 
+> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) &nbsp; **Columns:** `cardnumber, expyy, expmm` 
 
-- Since this page contains important and sensitive details, conditions are set that will guide users and will give them insight to prevent any mistakes.
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp; **Columns:** `email, id, hash16` 
 
-- LINKS: [Terms and Conditions](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png) , [Personal Information Protection Policy](https://gyazo.com/6bce0290700cc4cfb745673221525370.png) , [Why enter credit card information](https://i.gyazo.com/8f1b8184dbdaab3d4f0222f1c5ec6991.png)
+**Page Links:** 
+
+-  [Terms and Conditions](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png)  
+
+-  [Personal Information Protection Policy](https://gyazo.com/6bce0290700cc4cfb745673221525370.png) 
+
+-  [Why enter credit card information](https://i.gyazo.com/8f1b8184dbdaab3d4f0222f1c5ec6991.png)
+
+**Added Feature:**
 
 - - [x] **I agree** ( by ticking this, the user can continue on the next page and can avail of 7 days free trial. 
 
@@ -140,15 +145,8 @@ resume here
 
 </a>
 
-![Credit Card Information](https://i.gyazo.com/5d063c77403bc4bb5a2f01ea34ae2241.png)
+**Field Conditions**
 
-> **Controller Name:** `RegisterController/credit_form_process` &nbsp; **Routes:** `/register/credit`
-
-> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) &nbsp; **Columns:** `cardnumber, expyy, expmm` 
-
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp; **Columns:** `email, id, hash16` 
-
-<br />
 
 |  Conditions  |   Display Messages |
 |---	|---	|
@@ -159,38 +157,21 @@ resume here
 |_no selected EXPIRATION date MONTH and Year_ | "Please enter "expiration date (year)." ("「有効期限(年)」を入力してください。")|
 |_credit card name is incorrect / empty/ has special chars_ | "Card name incorrect Please enter the name written on the credit card in single-byte alphabets."("カード名義が正しくありません　クレジットカードに記載されている名前を半角英字で入力してください。") |
 
-<br />
 
-***
-
-
-
-***
-
-<br />
-
-- Once all the stages are successfully completed, these welcome messages will soon follow.  
+Once all the stages are successfully completed, these welcome messages will soon follow.  
 
 ![notice to user](https://gyazo.com/684a6f202420856e08a9936df75a435e.png )  
 > **Controller Name:** `RegisterController/notice_to_user` 
 
-<br />
 
-- Users will be ask to answer few questions. This is when the [Questionnaire](https://github.com/kaira01/FORMAT/wiki/Student's-Questionnaire-and-Pop-up-Modals#questionnaire) comes next. 
+Users will be ask to answer few questions. This is when the [Questionnaire](https://github.com/kaira01/FORMAT/wiki/Student's-Questionnaire-and-Pop-up-Modals#questionnaire) comes next. 
 
-<br />
 
 ![registration complete](https://i.gyazo.com/207a4bf7e443a76fe2cd365532e5b2cd.png)
 > **Controller Name:** `RegisterController/complete` 
 
-<br />
 
 ***
-***
-
-<br />
-
-</a>
 
 <a name="notice">
 

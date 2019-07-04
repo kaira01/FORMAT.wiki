@@ -175,7 +175,7 @@ Users will be ask to answer few questions. This is when the [Questionnaire](http
 
 <a name="notice">
 
-## Notices
+## 4. Notices
 
 To give users a brief idea of what to expect and how NC works, these notices will pop up on the screen. 
 

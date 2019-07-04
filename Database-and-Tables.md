@@ -134,7 +134,9 @@ Database Name: **`english`**
 |----------|:-------------:|------:|
 |created |datetime | contains both date and time |
 | id | int(10) |NOT NULL; auto-increment; contains numeric values  |
+|rate|smallint(1)|user's rating ranging from 1-5|
 |user_comment |text | contains user's comments/ texts|
+
 
 </a>
 

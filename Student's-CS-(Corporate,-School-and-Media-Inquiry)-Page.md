@@ -4,11 +4,11 @@
 
 <a name="csm-top">
 
-[1. Corporate Inquiry](#corporate-inquiry)
+1. [Corporate Inquiry](#corporate-inquiry)
 
-[2. School Inquiry](#school-inquiry)
+1. [School Inquiry](#school-inquiry)
 
-[3. Media Inquiry](#media-inquiry)
+1. [Media Inquiry](#media-inquiry)
 
 </a>
 
@@ -20,15 +20,15 @@
 
 <a name="corporate-inquiry">
 
-## Corporate Inquiry 
+## 1. Corporate Inquiry 
 
-- For corporate-related concerns, users can choose the [Click here for companies](https://i.gyazo.com/577808d99a4db18552ada96fc4a9d2ba.png) button which is found at the right side of the cs/ inquiry page. 
-
-- Clicking the image opens a form which will request the user to input valid and not empty fields before the page proceeds to the next step. 
+For corporate-related concerns, users can choose the [Click here for companies](https://i.gyazo.com/577808d99a4db18552ada96fc4a9d2ba.png) button which is found at the right side of the cs/ inquiry page. 
 
 ![Corporate](https://i.gyazo.com/a2b06f06753422dfcccf51486ad7c6ce.png)
 
 > **Controller Name:** `CorporateController/cs` &nbsp; **Routes:** `/corporate/cs`
+
+**Field Conditions**
 
 | Conditions | Display Messages | 
 | ---- | ---- |
@@ -40,17 +40,14 @@
 | _phone number is empty_  | Phone number is a required item. Please enter. (電話番号は必須項目です。入力してください。)|
 | _content of inquiry is empty_ | Please enter your inquiry details. (お問い合わせ内容を入力してください。)|
 
-<br />
 
-- Users can review whether they've put exactly everything they want to inquire. If they are dissatisfied, they can either choose to **return** or to **send** the inquiry instead. 
+Users can review whether they've put exactly everything they want to inquire. If they are dissatisfied, they can either choose to **return** or to **send** the inquiry instead. 
 
 ![corporation confirm ](https://i.gyazo.com/96fb3f8eb01fec9293153d957c8b2de7.png)
 
 > **Controller Name:** `CorporateController/cs_confirm` &nbsp; **Routes:** `/corporate/cs/confirm`
 
-<br />
-
-- Sending the inquiry completes the process, and they can choose **back to the top** where they will head to the corporation page.  
+Sending the inquiry completes the process, and they can choose **back to the top** where they will head to the corporation page.  
 
 ![corporation complete](https://i.gyazo.com/bb426361010a13ac8d6bb7af4ae11afa.png)
 
@@ -62,23 +59,20 @@
 
 </a>
 
-<br />
 
 ***
-***
-
-<br />
-
 
 <a name="school-inquiry">
 
-## School Inquiry
+## 2. School Inquiry
 
-- With regard to school concerns and such, users can choose the [Click here for educational institutions](https://i.gyazo.com/7a16568a79777068208dc450c8f737b6.png) button, found below the corporate image. Same with the corporate/cs, users must fill up the required fields before they can proceed to the confirmation phase.
+With regard to school concerns and such, users can choose the [Click here for educational institutions](https://i.gyazo.com/7a16568a79777068208dc450c8f737b6.png) button, found below the corporate image. Same with the corporate/cs, users must fill up the required fields before they can proceed to the confirmation phase.
 
 ![School](https://i.gyazo.com/a2b06f06753422dfcccf51486ad7c6ce.png)
 
 > **Controller Name:** `CorporateController/school_cs` &nbsp; **Routes:** `/school/cs`
+
+**Field Conditions**
 
 | Conditions | Display Messages | 
 | ---- | ---- |
@@ -90,17 +84,15 @@
 | _phone number is empty_  | Phone number is a required item. Please enter. (電話番号は必須項目です。入力してください。)|
 | _content of inquiry is empty_  | Please enter your inquiry details. (お問い合わせ内容を入力してください。)|
 
-<br />
 
-- Users can review whether they've put exactly everything they want to inquire. If they are dissatisfied, they can either choose to **return** or to **send** the inquiry instead. 
+Users can review whether they've put exactly everything they want to inquire. If they are dissatisfied, they can either choose to **return** or to **send** the inquiry instead. 
 
 ![School confirm ](https://i.gyazo.com/96fb3f8eb01fec9293153d957c8b2de7.png)
 
 > **Controller Name:** `CorporateController/school_cs_confirm` &nbsp; **Routes:** `/school/cs/confirm`
 
-<br />
 
-- Sending the inquiry completes the process, and they can choose **back to the top** where they will head to the school page.  
+Sending the inquiry completes the process, and they can choose **back to the top** where they will head to the school page.  
 
 ![School complete](https://i.gyazo.com/bb426361010a13ac8d6bb7af4ae11afa.png)
 
@@ -111,22 +103,20 @@
 > **Table Name:** [corporates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users)  &nbsp; **Columns:** `company_name, name, url, email, contact_number, memo`
 
 </a>
-<br />
 
 ***
-***
-
-<br />
 
 <a name="media-inquiry">
 
 ## Media Inquiry 
 
-- For media personnel and media-relevant concerns, users can choose the [Media and media related people are here](https://i.gyazo.com/67f894869de63b86c8d52717c2404e1c.png) button which is directly below the **Click here for educational institutions** button. 
+For media personnel and media-relevant concerns, users can choose the [Media and media related people are here](https://i.gyazo.com/67f894869de63b86c8d52717c2404e1c.png) button which is directly below the **Click here for educational institutions** button. 
 
 ![media](https://i.gyazo.com/7d7afdf986f1ce4ab75ed8dae13a4f28.png)
 
 > **Controller Name:** `CsController/media` &nbsp; **Routes:** `/cs/media`
+
+**Field Conditions**
 
 | Conditions | Display Messages | 
 | ---- | ---- |
@@ -137,17 +127,15 @@
 | _phone number is empty_  | Phone number is a required item. Please enter. (電話番号は必須項目です。入力してください。)|
 | Please tell us your questions and content (ご質問やご相談内容をお聞かせ下さい) | _empty_  | Please enter your inquiry details. (お問い合わせ内容を入力してください。)|
 
-<br />
 
-- Users can review whether they've put exactly everything they want to inquire. If they are dissatisfied, they can either choose to **return** or to **send** the inquiry instead. 
+Users can review whether they've put exactly everything they want to inquire. If they are dissatisfied, they can either choose to **return** or to **send** the inquiry instead. 
 
 ![media confirm ](https://i.gyazo.com/96fb3f8eb01fec9293153d957c8b2de7.png )
 
 > **Controller Name:** `CsController/media_confirm` &nbsp; **Routes:** `/cs/media_confirm`
 
-<br />
 
-- Sending the inquiry completes the process, and they can choose **back to the top** where they will head to the [main page](https://github.com/kaira01/FORMAT/wiki/Student's-Main-Page).  
+Sending the inquiry completes the process, and they can choose **back to the top** where they will head to the [main page](https://github.com/kaira01/FORMAT/wiki/Student's-Main-Page).  
 
 ![media complete](https://i.gyazo.com/bb426361010a13ac8d6bb7af4ae11afa.png)
 

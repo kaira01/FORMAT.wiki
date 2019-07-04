@@ -36,9 +36,9 @@ All the announcements posted by admins can be viewed and read by users. Usually,
 
 - All announcement titles will be on news list display and can be :heavy_check_mark: Mark all read whenever the user wants. This sets the title text style in regular. 
 
-- Only the title and the announcement display date is seen. The full contents can be access by clicking the title. 
+- Only the Title and the Announcement Display Date is seen. The full contents can be access by clicking the title. 
 
-- Announcements are arranged in descending order based on display date and id. 
+- Announcements are arranged in DESCENDING order based on display date and id. 
 
 - The display limit per page is 10 and individual announcement can be access by clicking the info circle. Doing so will direct the student to the detail of the announcement. 
 
@@ -46,7 +46,6 @@ All the announcements posted by admins can be viewed and read by users. Usually,
 
 > **Controller Name:** `AnnounceController/allRead`
 
-<br />
 
 ***
 
@@ -58,16 +57,13 @@ All the announcements posted by admins can be viewed and read by users. Usually,
 
 ![first announcement](https://i.gyazo.com/3a0b5adddcca2363c9c0e550ad797c40.png)
 
-<br />
 
 <img src="https://gyazo.com/8028730552f147470ab07d4024ead3f9.png" alt="second announce" width=650 />
 
 </a>
 
-<br />
 
 ***
-<br />
 
 > **Controller Name:** `AnnounceController` 
 
@@ -75,12 +71,8 @@ All the announcements posted by admins can be viewed and read by users. Usually,
 
 > **Table Name:** [notifications_read](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#notif-read) &nbsp; **Columns:** `id, notif_id, notif_type, user_id, seen_flg, read_flg, created, modified, created_ip, modified_ip` 
 
-<br />
 
 ***
-***
-
-<br />
 
 <a name="important-announcements">
 

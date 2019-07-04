@@ -1,25 +1,27 @@
 ***
+<a name="to-top">
 
 ## LINK
 
-[System's Behavior](#systems-behavior)
+1. [Everyone's Review](#everyone-review)
 
-***
-
-
-<a name="to-top">
-
-# EVERYONE'S REVIEW 
-
-Students get to view the reviews of teachers, including their individual reviews in everyone's review page. By default, it displays the latest reviews of the current month and year and are arranged in descending order by submission date. Accessing this page can be done in two(2) ways: 
-
- 1. One is through the students /mypage where it's usually found at the bottom. New reviews are mostly on display. By clicking the **"Everyone's Review"** button, the reviews page will open. 
-
- 2. Secondly, clicking the 'Everyone's review' under the "Find a lecturer and make a reservation" tab will execute the same process.  
+1. [System's Behavior](#systems-behavior)
 
 </a>
 
-<br />
+***
+
+<a name="everyone-review">
+
+## 1. Everyone's Review 
+
+Students get to view the reviews of teachers, including their individual reviews in everyone's review page. By default, it displays the latest reviews of the current month and year and are arranged in descending order by submission date. Accessing this page can be done in two(2) ways: 
+
+- One is through the students /mypage where it's usually found at the bottom. New reviews are mostly on display. By clicking the **"Everyone's Review"** button, the reviews page will open. 
+
+- Secondly, clicking the 'Everyone's review' under the "Find a lecturer and make a reservation" tab will execute the same process.  
+
+</a>
 
 ![everyone's review](https://gyazo.com/c7831e6141bfc1cb57e404dd5a1195da.png)
 
@@ -31,11 +33,12 @@ Students get to view the reviews of teachers, including their individual reviews
 
 > **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; **Columns:** `gender, birthday, birthday_show_flg, gender_show_flg`
 
-<br />
+
+***
 
 <a name="systems-behavior">
 
-**System's Behavior**
+## 2. System's Behavior
 
 - Review information display consist of submission date and time, name of lecturer, counselor, content of review and a translate feature. While lecturers have their names written beside the word 'Lecturer', counselor names are not on display. 
 

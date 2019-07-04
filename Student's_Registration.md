@@ -218,7 +218,6 @@ To give users a brief idea of what to expect and how NC works, these notices wil
 
 </a>
 
-<br />
 
 [Back to TOP](#back-to-top)
 

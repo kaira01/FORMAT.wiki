@@ -26,3 +26,5 @@ This page displays the instructor's user rating and reviews from students.
 - 10 is the maximum number of reviews per page. 
 
 - Every review has a translate and revert to original text feature for user's convenience. 
+
+- translation didn't work 

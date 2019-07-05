@@ -1,3 +1,5 @@
+//modify the structure,, tables are getting longer and consuming up much space 
+
 <a name="table-top">
 
 ## Database 
@@ -11,6 +13,7 @@ Database Name: **`english`**
 |--- |--- |
 |[announces](#announces)|[notifications_read](#notif-read)|
 |[continuation_campaign](#continue-campaign)|[onair_status_logs](#onair-status-logs)|
+||[shift_workons](#shift-workons)|
 |[corporates](#corporates)|[teachers](#teachers)|
 |[country_codes](#country-codes)|[teacher_features](#teacher-features)|
 |[inquiries](#inquiries)|[teacher_ratings_lessons](#teacher-rating-lessons)|
@@ -27,8 +30,6 @@ Database Name: **`english`**
 
 
 ***
-
-<br />
 
 ## Tables and their Columns
 
@@ -83,7 +84,6 @@ Database Name: **`english`**
 [Back to TOP](#table-top)
 
 ***
-<br />
 
 <a name="inquiries">
 
@@ -104,8 +104,6 @@ Database Name: **`english`**
 
 ***
 
-<br />
-
 <a name= "z-paymentfull-logs">
 
 > **Table_Name:** `z_payment_full_logs`
@@ -124,8 +122,6 @@ Database Name: **`english`**
 
 ***
 
-<br />
-
 <a name="userclass-evaluation">
 
 > **Table_Name:** `users_class_evaluations`
@@ -135,6 +131,7 @@ Database Name: **`english`**
 |created |datetime | contains both date and time |
 | id | int(10) |NOT NULL; auto-increment; contains numeric values  |
 |rate|smallint(1)|user's rating ranging from 1-5|
+|teacher_id|int(11)|contains the teacher's identification number|
 |user_comment |text | contains user's comments/ texts|
 
 
@@ -143,7 +140,6 @@ Database Name: **`english`**
 [Back to TOP](#table-top)
 
 ***
-<br />
 
 <a name="teachers">
 
@@ -158,17 +154,17 @@ Database Name: **`english`**
 |image_url|varchar(1024) |contains the url of an image|
 |jp_name|varchar(50)| equivalent japanese name|
 |lesson_count|int(10)| contains the number of times that lessons are completed|
+|message|text|contains messages|
 |message_short|varchar(150)| contains a short message|
 |name |varchar(50)|default is NULL; contains name of lecturer |
 |native_speaker_flg|tinyint(2)| NOT NULL; default is 0|
+|status|char(1)| returns a single value that suggests teacher's status |
 
 </a>
 
 [Back to TOP](#table-top)
 
 ***
-
-<br />
 
 <a name="email-confirm">
 
@@ -185,8 +181,6 @@ Database Name: **`english`**
 [Back to TOP](#table-top)
 
 ***
-
-<br />
 
 <a name="registration-quest">
 
@@ -207,8 +201,6 @@ Database Name: **`english`**
 
 ***
 
-<br />
-
 <a name="board-votes">
 
 > **Table_Name:** `message_board_votes `
@@ -224,8 +216,6 @@ Database Name: **`english`**
 
 ***
 
-<br />
-
 <a name="message-board">
 
 > **Table_Name:** `message_boards`
@@ -240,7 +230,7 @@ Database Name: **`english`**
 |last_update| datetime  | default is NULL; contains date and time of last update   |
 |message |text   | contains random message  |
 |modified|datetime   | contains date and time of modification  |
-|modified_ip|varchar(20)   | contains the IP address of modified column |
+|modified_ip|varchar(20)  | contains the IP address of modified column |
 |parent_id |int(10)   | contains numeric values; parent's identification (ex. 123456)  |
 |status |char(1)   | default is 1; values (1=show and 0=hide ) |
 |user_id |int(10)   | contains user's identification number (ex. 123) |
@@ -251,8 +241,6 @@ Database Name: **`english`**
 [Back to TOP](#table-top)
 
 ***
-
-<br />
 
 <a name="continue-campaign">
 
@@ -269,7 +257,6 @@ Database Name: **`english`**
 
 ***
 
-<br />
 
 <a name="corporates">
 
@@ -290,15 +277,13 @@ Database Name: **`english`**
 
 ***
 
-<br />
-
 <a name="users-favorites">
 
 > **Table_Name:** `users_favorites`
 
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
-|teacher_id| int(11)| contains the teacher's identification|
+|teacher_id| int(11)| contains the teacher's identification number |
 |user_id|int(11)  | contains user's identification number (ex. 123) |
 
 
@@ -307,8 +292,6 @@ Database Name: **`english`**
 [Back to TOP](#table-top)
 
 ***
-
-<br />
 
 <a name="onair-status-logs">
 
@@ -323,8 +306,6 @@ Database Name: **`english`**
 [Back to TOP](#table-top)
 
 ***
-
-<br />
 
 <a name="teacher-status">
 
@@ -342,8 +323,6 @@ Database Name: **`english`**
 
 ***
 
-<br />
-
 <a name="country-codes">
 
 > **Table_Name:** `country_codes`
@@ -357,7 +336,6 @@ Database Name: **`english`**
 [Back to TOP](#table-top)
 
 ***
-<br />
 
 <a name="teacher-rating-lessons">
 
@@ -372,7 +350,6 @@ Database Name: **`english`**
 [Back to TOP](#table-top)
 
 ***
-<br />
 
 <a name="teacher-features">
 
@@ -387,8 +364,6 @@ Database Name: **`english`**
 [Back to TOP](#table-top)
 
 ***
-
-<br />
 
 <a name="users-deactivation-enquates">
 
@@ -408,10 +383,6 @@ Database Name: **`english`**
 [Back to TOP](#table-top)
 
 ***
-
-
-<br />
-
 <a name="notif-read">
 
 > **Table_Name:** `notifications_read`
@@ -430,6 +401,21 @@ Database Name: **`english`**
 |user_id|int(11)|contains user's identification number (ex. 123) |
 
 </a>
+
+***
+<a name="shift-workons">
+
+> **Table_Name:** `shift_workons`
+
+| Columns|      Data Type |  Description |
+|----------|:-------------:|------:|
+|created |datetime| contains both date and time |
+|created_ip |varchar(20)|contains the IP address of created column |
+|id |int(11)| NOT NULL; auto-increment; contains numeric values |
+|lesson_time |datetime|contains date and time of a lesson |
+|modified |datetime| contains date and time of modification |
+|modified_ip |varchar(20)|contains the IP address of modified column  |
+|teacher_id |int(11)|contains the teacher's identification number |
 
 [Back to TOP](#table-top)
 

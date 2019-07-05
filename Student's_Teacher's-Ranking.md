@@ -1,9 +1,7 @@
 
 # TEACHER'S RANKING 
 
-This page displays the top 20 teachers who excel within a specific period of aggregation. 
-
-![Full Page View](https://gyazo.com/078979fd582186fb5d24401aa946880d.png)
+This page displays the top 20 teachers who excel within a specific period of aggregation. [Full Page View](https://gyazo.com/078979fd582186fb5d24401aa946880d.png)
 
 > **Controller Name:** `RankingController` 
 
@@ -41,7 +39,7 @@ There are three arrows used to indicate the rank movement of the teachers. _(All
 
 - **`arrow-down`** - signifies that the teacher ranks lower than previous rank number
 
-- **`arrow-right`** - signifies that the teacher's rank stay the same. 
+- **`arrow-right`** - signifies that the teacher's rank stays the same. 
 
 
 ***

@@ -250,7 +250,7 @@ Here are some updates of NC which mostly center on message boards and everyone's
 
 **A. Native Camp Square**
 
-> **Table Name:** [message_boards](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#message-board) &nbsp; **Columns:** `created, message, id`
+> **Table Name:** [message_boards](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28A-to-M%29/#message-board) &nbsp; **Columns:** `created, message, id`
 
   - page limit is 20 
 
@@ -258,7 +258,7 @@ Here are some updates of NC which mostly center on message boards and everyone's
 
 **B. Everyone's Review**
 
-> **Table Names:** [users_class_evaluations](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#userclass-evaluation) | [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) | [teachers](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#teachers)
+> **Table Names:** [users_class_evaluations](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#userclass-evaluation) | [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) | [teachers](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#teachers)
 
 > **Columns:** `UsersClassEvaluation.created, UsersClassEvaluation.created, UsersClassEvaluation.created, Teacher.name, User.nickname, User.gender, User.birthday`
 

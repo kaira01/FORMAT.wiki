@@ -25,7 +25,7 @@ The re-registration or re-enrollment page allows deactivated/ withdrawn **Native
 
 > **Controller Name:** `ReregisterController` &nbsp; **Routes:** `/reregister`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp; **Columns:** `id, email, password, status, settlement_currency_id, fail_flg`
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) &nbsp; **Columns:** `id, email, password, status, settlement_currency_id, fail_flg`
 
 **Page Links** 
 
@@ -57,7 +57,7 @@ For the re-registration process, the users have to complete the reinstatement pr
 
 > **Controller Name:** `PaymentController/payment_credit_charge`
 
-> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) &nbsp; **Columns:** `ip, telno, money`
+> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#z-paymentfull-logs) &nbsp; **Columns:** `ip, telno, money`
 
 </a>
 
@@ -76,7 +76,7 @@ There are two (2) kinds of credit card for the re-enrolled users: **(Registered 
 
 > **Controller Name:** `PaymentController/payment_credit_charge_confirm`
 
-> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) &nbsp; **Columns:** `cardnumber`
+> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#z-paymentfull-logs) &nbsp; **Columns:** `cardnumber`
 
 <br />
 
@@ -136,7 +136,7 @@ Changing the current credit card into a new one requires a new entry of card num
 
 > **Controller Name:** `PaymentController/payment_credit_change`
 
-> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) &nbsp; **Columns:** `password, telno`
+> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#z-paymentfull-logs) &nbsp; **Columns:** `password, telno`
 
 **Tooltip info**
 
@@ -173,7 +173,7 @@ Enrolling for a new credit card follows the same procedures as the registered cr
 
 > **Controller Name:** `PaymentController/payment_credit_charge_confirm` 
 
-> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) &nbsp; **Columns:** `cardnumber`
+> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#z-paymentfull-logs) &nbsp; **Columns:** `cardnumber`
 
 <img src="https://i.gyazo.com/cdd0168d8ecb8a49ff48f1ea649dfa47.png" alt="payment_credit_charge_complete" width=600/>
 

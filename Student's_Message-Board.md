@@ -63,13 +63,13 @@ For editing topics, simply selecting the **Edit Topic** link allows users to mak
 
 ***
 
-> **Table Name:** [message_board_votes](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#board-votes) &nbsp; 
+> **Table Name:** [message_board_votes](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28A-to-M%29/#board-votes) &nbsp; 
 **Columns:** `messageboard_id, vote, user_id, created` 
 
-> **Table Name:** [message_boards](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#message-board) &nbsp; 
+> **Table Name:** [message_boards](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28A-to-M%29/#message-board) &nbsp; 
 **Columns:** `id, parent_id, user_id, category, views, message, status, last_update, crawl_flg, created, modified, created_ip, modified_ip` 
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; 
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) &nbsp; 
 **Columns:** `nickname, id` 
 
 ***

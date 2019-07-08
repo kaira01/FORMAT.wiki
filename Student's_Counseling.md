@@ -4,11 +4,19 @@
 
 ## LINKS
 
+```
+//more on counselors detail
+
+//reserve button  
+
+//make a reservation 
+```
+
 1. [Counseling](#counseling)
 
- - [Counseling Overview](#counseling-overview)
+   - [Counseling Overview](#counseling-overview)
 
- - [Starting a Counseling](#starting-counseling)
+   - [Starting a Counseling](#starting-counseling)
 
 2. [Counselor's Detail](#counselors-detail)
 
@@ -18,29 +26,15 @@
 
 <a name="counseling">
 
-## 1. COUNSELING 
+## 1. Counseling 
 
-In this department, students can seek guidance from a counselor. But before they can reserve a counselor, they can visit the counseling page where all required information is presented via texts and images, so users can get an idea of how it works. Counseling is also helpful for students asking support on **NC-related** matters whether its about finding the best lecturer or getting through a lesson, etc. 
-
-To access such page, clicking the 'About Counseling' under the "Find a lecturer and make a reservation" tab will direct the students to the counseling page. 
+In this department, students will have a general idea of what counseling is about and how it can help them. 
 
 </a>
-
 
 <a name="counseling-overview">
 
 ### Counseling Overview
-
-There are at least four (4) general concerns that students can consult to a counselor when starting a counseling session:
- 
-  a. English language diagnostic test
-
-  b. Guidance of teaching materials
-
-  c. Worries about learning methods
-
-  d. Guidance of recommended lecturer 
-
 
 ![counseling details](https://gyazo.com/1d2fee0ef2fbb6d0dc92f7749010305c.png)
 
@@ -58,7 +52,7 @@ There are at least four (4) general concerns that students can consult to a coun
 
 ### Starting a Counseling
 
-A one-on-one counseling with a counselor is the basic approach when taking counseling. To start one, choosing the **Go to counseling** button found at the bottom of the counseling page will direct to the counselor detail page. There, the schedule and reviews of a counselor are found. 
+A one-on-one counseling with a counselor is the basic approach when taking counseling. To start one, choosing the **Go to counseling** button found at the bottom of the counseling page will direct to the counselor detail page.
 
 ![go to counseling](https://gyazo.com/645cba25a7baf6071c92613cb02f6bb5.png)
 
@@ -70,13 +64,22 @@ A one-on-one counseling with a counselor is the basic approach when taking couns
 
 ## 2. Counselor's Detail
 
-This is the page where students can check the schedule and reviews of a counselor. To get to this page directly, users can click the counselor's picture on /mypage which is usually found first before the teachers.  The number of reviews on display would be four(4). Selecting the **see more** loads an additional of four reviews. 
+This is the page where students can check the schedule and reviews of a counselor. The number of reviews on display would be four(4). Selecting the **see more** loads an additional of four(4) reviews. 
 
 <img src="https://gyazo.com/85e6961b0b9cb0a68ca5906ddfdbdcbd.png" alt="counselor detail" width=700 />
 
 > **Controller Name:** `WaitingController` &nbsp; **Routes:** `/counselor_detail` 
 
 </a>
+
+```
+1. schedule reservation 
+
+2. the process is the same with booking a lesson 
+
+3. 
+
+```
 
 <br />
 

@@ -1,10 +1,10 @@
-# INSTRUCTOR REVIEW 
+# INSTRUCTOR'S REVIEW 
 
-This page displays the instructor's user rating and reviews from students. 
+This page displays the reviews and ratings from students. Student's information is not disclosed, however. Only their reviews and ratings can be seen. 
+
+![instructor review](https://gyazo.com/08eedaaee219127c84a6574b96b884a9.png)
 
 **For first page:**
-
-![instructor review](https://gyazo.com/1482e090bd2f86f902ca342e00d434d8.png)
 
 > **Controller Name:** `InstructorReviewController`  &nbsp; **Routes:** `/waiting/reviews/:tId`
 
@@ -17,14 +17,15 @@ This page displays the instructor's user rating and reviews from students.
 
 ### Top Section  
 
-- The line graph found at the right side represent the number of stars ranked from the highest to lowest. It also shows the count of students who rate a particular star. _(See screenshot above for example)_
+![top section](https://gyazo.com/16dd7d955b3abc3a9014c961b6ed2e97.png)
 
-- Based on average user rating, the decimal percentage is found at the left side beside the line graph. 
+- The line graph found at the right side represent the number of stars with 5 as the highest and 1 as the lowest. It also shows the count of students who rate a particular star. _(See screenshot above for example)_
 
-### Reviews and Added Feature 
+- Based on average user rating, the decimal percentage is calculated and displayed at the left side beside the line graph. 
 
-- 10 is the maximum number of reviews per page. 
+### Added Feature 
 
-- Every review has a translate and revert to original text feature for user's convenience. 
+- 10 is the maximum number of reviews that will be on display per page. 
 
-- translation didn't work 
+- Every review section has a translate and revert to original text feature.  
+

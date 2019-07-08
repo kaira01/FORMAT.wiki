@@ -7,7 +7,7 @@ This page displays the top 20 teachers who excel within a specific period of agg
 
 > **Controller Name:** `RankingController` 
 
-> **Table Names:** [teacher_rankings](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#teacher-rankings) | [teachers](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#teachers)  &nbsp; **Column:** `teacher_rankings.start_date, teachers.id, teachers.name, teachers. jp_name, teachers.birthday, teachers.image_url`
+> **Table Names:** [teacher_rankings](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#teacher-rankings) | [teachers](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#teachers)  &nbsp; **Columns:** `teacher_rankings.start_date, teachers.id, teachers.name, teachers. jp_name, teachers.birthday, teachers.image_url`
 
 ### Tabs
 

@@ -39,9 +39,9 @@ This form requires users to fill in a valid `'mail address'` and `'password'` be
  
 <img src="https://i.gyazo.com/cca24a9d162aaa40fd0cccb0f3776245.png" alt="create account" width=700 height=500 />
 
-**Controller Name:** `RegisterController/create_account` &nbsp; **Routes:**`/register`
+> **Controller Name:** `RegisterController/create_account` &nbsp; **Routes:**`/register`
 
-**Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp; **Columns:** `email, password` 
+**Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) &nbsp; **Columns:** `email, password, monthly_payment, api_token`
 
 **Page Links**
 
@@ -84,7 +84,7 @@ If all fields are correct and there are no error warnings, the second step requi
 
 **Controller Name:** `RegisterController/profile_input` &nbsp;  **Routes:** `/register/user_info`
 
-**Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp; **Columns:** `nickname, birthday, gender`
+**Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) &nbsp; **Columns:** `id, nickname, birthday, gender`
 
 **Page Links:** 
 
@@ -124,9 +124,7 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
 > **Controller Name:** `RegisterController/credit_form_process` &nbsp; **Routes:** `/register/credit`
 
 > **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) &nbsp; **Columns:** `cardnumber, expyy, expmm` 
-
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp; **Columns:** `email, id, hash16` 
-
+ 
 **Page Links:** 
 
 -  [Terms and Conditions](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png)  
@@ -135,7 +133,7 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
 
 -  [Why enter credit card information](https://i.gyazo.com/8f1b8184dbdaab3d4f0222f1c5ec6991.png)
 
-**Added Feature:**
+**Tooltip and Checkbox:**
 
 - - [x] **I agree** ( by ticking this, the user can continue on the next page and can avail of 7 days free trial. 
 
@@ -164,7 +162,7 @@ Once all the stages are successfully completed, these welcome messages will soon
 > **Controller Name:** `RegisterController/notice_to_user` 
 
 
-Users will be ask to answer few questions. This is when the [Questionnaire](https://github.com/kaira01/FORMAT/wiki/Student's-Questionnaire-and-Pop-up-Modals#questionnaire) comes next. 
+Users will be ask to answer few questions. This is when the [Questionnaire](https://github.com/kaira01/FORMAT/wiki/Student's_Questionnaire_and_Pop_-up_Modals) comes next. 
 
 
 ![registration complete](https://i.gyazo.com/207a4bf7e443a76fe2cd365532e5b2cd.png)

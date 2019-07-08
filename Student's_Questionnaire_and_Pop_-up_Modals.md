@@ -67,7 +67,6 @@ Users only have to follow the steps and a new tab will open which will direct th
 
 ***
 
-
 ### Request for SMS Authentication 
 
 Users will be ask to input the correct values on both the `country` and the `phone number` fields. Once they've enrolled a valid phone number (which follows their country code), they will be ask to enter the authentication number next. If phone number is already registered, an error message is displayed: `"The phone number is already registered. If you would like to rejoin as a member before, please contact us from the inquiry"`

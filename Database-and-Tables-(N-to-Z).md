@@ -81,6 +81,7 @@ Database Name: **`english`**
 | Columns| Data Type |  Description |
 |----------|:-------------:|------:|
 |beginner_teacher_flg|char(1)|NOT NULL; default value is 0|
+|birthday|date|teacher's birthdate (Y-M-D)|
 |callan_halfprice_flg|tinyint(2)|NOT NULL; default value is 0|
 |counseling_flg|char(1) | default is 0; contains only one numeric value |
 | id | int(11) |NOT NULL; auto-increment; contains numeric values |
@@ -142,6 +143,7 @@ Database Name: **`english`**
 | Columns | Data Type |  Description |
 |----------|:-------------:|------:|
 |admin_flg|char(1)| default is 0 |
+|api_token|varchar(50)| |
 | birthday |   date  |registered birthdate of user (y/m/d) |
 | birthday_show_flg | tinyint(2) | default is 1; 0=hide and 1=show |
 |card_company| int(10)| default is NULL; contains numeric value |
@@ -228,8 +230,8 @@ Database Name: **`english`**
 
 
 </a>
-***
 
+***
 
 <a name="teacher-rankings">
 
@@ -238,7 +240,6 @@ Database Name: **`english`**
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
 |start_date|date|contains the start date of a teacher|
-
 
 
 </a>
@@ -271,6 +272,7 @@ Database Name: **`english`**
 | cardnumber |  int(16) | users card number; contains numeric values |
 | expmm|    int(2)  | Expiry Month in number (ex. 1 for January)  |
 | expyy|    int(2)  | Expiry Year in number (ex. 19 for 2019) |
+|ip|varchar(30)| client's IP address|
 | money |   int(10)  | NOT NULL; default is 0 |
 | telno|    int(11)  |  enrolled tel/cellphone number |
 

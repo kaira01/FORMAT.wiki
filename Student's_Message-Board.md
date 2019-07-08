@@ -15,16 +15,14 @@
 ***
 # MESSAGE BOARD
 
-**NativeCamp's** message board allows everyone to post a topic and start a conversation with other learners. It provides a space where learners can interact, learn and share information together, allowing greater learning and continuity when developing English skills. Comments, stories and other concerns related to **NC** can also be posted. 
-
-Accessing the message board is easy. Users only have to visit the 'Native Camp Square' under the "Other" tab and they will be directed to the page. It is also found at the bottom of /mypage in which it takes the form of a banner. 
+**NativeCamp's** message board allows everyone to post a topic and start a conversation with other learners. Accessing the message board is easy. Users only have to visit the 'Native Camp Square' under the "Other" tab and they will be directed to the page. It is also found at the bottom of /mypage in which it takes the form of a banner. 
 
 
 <a name="nc-plaza">
 
-## NC Plaza
+## 1. NC Plaza
 
-In order to post topics, questions, concerns, etc., users will only have to click the **Create New Topic** button. Doing so opens a new page for adding a new topic.
+Users must click the **Create New Topic** button when creating a new topic. 
 
 ![nc plaza](https://gyazo.com/ac3907ee3aacff6bb635a8e58fdb39ff.png) 
 
@@ -32,12 +30,12 @@ In order to post topics, questions, concerns, etc., users will only have to clic
 
 **Page Links**
 
-- [contact us](https://github.com/kaira01/FORMAT/wiki/CS-(Inquiry)#inquiries) 
+- [contact us](https://github.com/kaira01/FORMAT/wiki/Student's_CS-(Inquiry)-Page#inquiries) 
 
 - [NativeCamp Plaza Usage Rules](https://gyazo.com/e4b6d3f0dd66eada3481bff9aa7eef05.png)
 
 
-**Adding a New Topic**
+### Adding a New Topic
 
 Clicking the **create** button with a blank entry returns an error message. `"Please enter the content" ("内容を入力してください")`. Once completed and the system found no errors, the create button will open a [dialog box](https://gyazo.com/41e5921c6721b9e6982f6d415f360b62.png) next. 
 
@@ -49,7 +47,7 @@ Clicking the **create** button with a blank entry returns an error message. `"Pl
 ***
 <a name="tcc">
 
-**Topic & Comment Conditions**
+### Topic & Comment Conditions
 
 For editing topics, simply selecting the **Edit Topic** link allows users to make or cancel changes made.
 
@@ -82,8 +80,6 @@ For editing topics, simply selecting the **Edit Topic** link allows users to mak
 
 - Liking :thumbsup: and unliking :thumbsdown: comments can only be done ONCE. While adding comments is possible, deleting them is also likely. But removing contents can only be possible if the user created them. 
 
-- Deleting other contents on the topic list not owned by a user is unlikely. 
-
 ![comment thread](https://gyazo.com/dcb0fbb713da36aff8e475b5ae7c4e95.png)
 
 > **Controller Name:** `MessageBoardController/detail` &nbsp; **Routes:** `/message-board/detail/*`
@@ -100,7 +96,7 @@ For editing topics, simply selecting the **Edit Topic** link allows users to mak
 
 <a name="topic-list">
 
-## Topic List
+## 2. Topic List
 
 Found at the bottom of the message-board, the topic list presents all the topics made with the topic name and the number of comments right next to it. By default, the sorting condition is update order. This means that the first topic on display receives the latest update. 
 

@@ -16,13 +16,11 @@
 
 # CORPORATE, SCHOOL AND MEDIA INQUIRY
 
-<br />
-
 <a name="corporate-inquiry">
 
 ## 1. Corporate Inquiry 
 
-For corporate-related concerns, users can choose the [Click here for companies](https://i.gyazo.com/577808d99a4db18552ada96fc4a9d2ba.png) button which is found at the right side of the cs/ inquiry page. 
+For corporate-related concerns, users can choose the [Click here for companies](https://i.gyazo.com/577808d99a4db18552ada96fc4a9d2ba.png) button found at the right side of the cs/ inquiry page. 
 
 ![Corporate](https://i.gyazo.com/a2b06f06753422dfcccf51486ad7c6ce.png)
 
@@ -53,9 +51,9 @@ Sending the inquiry completes the process, and they can choose **back to the top
 
 > **Controller Name:** `CorporateController/cs_complete` &nbsp; **Routes:** `/corporate/cs/complete`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users)  &nbsp; **Columns:** `email, native_language2`
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users)  &nbsp; **Columns:** `email, native_language2`
 
-> **Table Name:** [corporates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users)  &nbsp; **Columns:** `company_name, name, url, email, contact_number, memo`
+> **Table Name:** [corporates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28A-to-M%29/#corporates)  &nbsp; **Columns:** `company_name, name, url, email, contact_number, memo`
 
 </a>
 
@@ -66,7 +64,7 @@ Sending the inquiry completes the process, and they can choose **back to the top
 
 ## 2. School Inquiry
 
-With regard to school concerns and such, users can choose the [Click here for educational institutions](https://i.gyazo.com/7a16568a79777068208dc450c8f737b6.png) button, found below the corporate image. Same with the corporate/cs, users must fill up the required fields before they can proceed to the confirmation phase.
+With regard to school concerns and such, users can choose the [Click here for educational institutions](https://i.gyazo.com/7a16568a79777068208dc450c8f737b6.png) button, found below the corporate image. 
 
 ![School](https://i.gyazo.com/a2b06f06753422dfcccf51486ad7c6ce.png)
 
@@ -84,13 +82,11 @@ With regard to school concerns and such, users can choose the [Click here for ed
 | _phone number is empty_  | Phone number is a required item. Please enter. (電話番号は必須項目です。入力してください。)|
 | _content of inquiry is empty_  | Please enter your inquiry details. (お問い合わせ内容を入力してください。)|
 
-
 Users can review whether they've put exactly everything they want to inquire. If they are dissatisfied, they can either choose to **return** or to **send** the inquiry instead. 
 
 ![School confirm ](https://i.gyazo.com/96fb3f8eb01fec9293153d957c8b2de7.png)
 
 > **Controller Name:** `CorporateController/school_cs_confirm` &nbsp; **Routes:** `/school/cs/confirm`
-
 
 Sending the inquiry completes the process, and they can choose **back to the top** where they will head to the school page.  
 
@@ -98,9 +94,9 @@ Sending the inquiry completes the process, and they can choose **back to the top
 
 > **Controller Name:** `CorporateController/school_cs_complete` &nbsp; **Routes:** `/school/cs/complete`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users)  &nbsp; **Columns:** `email, native_language2`
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users)  &nbsp; **Columns:** `email, native_language2`
 
-> **Table Name:** [corporates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users)  &nbsp; **Columns:** `company_name, name, url, email, contact_number, memo`
+> **Table Name:** [corporates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28A-to-M%29/#corporates)  &nbsp; **Columns:** `company_name, name, url, email, contact_number, memo`
 
 </a>
 
@@ -110,7 +106,7 @@ Sending the inquiry completes the process, and they can choose **back to the top
 
 ## Media Inquiry 
 
-For media personnel and media-relevant concerns, users can choose the [Media and media related people are here](https://i.gyazo.com/67f894869de63b86c8d52717c2404e1c.png) button which is directly below the **Click here for educational institutions** button. 
+For media personnel and media-relevant concerns, users can choose the [Media and media related people are here](https://i.gyazo.com/67f894869de63b86c8d52717c2404e1c.png) button. 
 
 ![media](https://i.gyazo.com/7d7afdf986f1ce4ab75ed8dae13a4f28.png)
 
@@ -127,23 +123,21 @@ For media personnel and media-relevant concerns, users can choose the [Media and
 | _phone number is empty_  | Phone number is a required item. Please enter. (電話番号は必須項目です。入力してください。)|
 | Please tell us your questions and content (ご質問やご相談内容をお聞かせ下さい) | _empty_  | Please enter your inquiry details. (お問い合わせ内容を入力してください。)|
 
-
 Users can review whether they've put exactly everything they want to inquire. If they are dissatisfied, they can either choose to **return** or to **send** the inquiry instead. 
 
 ![media confirm ](https://i.gyazo.com/96fb3f8eb01fec9293153d957c8b2de7.png )
 
 > **Controller Name:** `CsController/media_confirm` &nbsp; **Routes:** `/cs/media_confirm`
 
-
-Sending the inquiry completes the process, and they can choose **back to the top** where they will head to the [main page](https://github.com/kaira01/FORMAT/wiki/Student's-Main-Page).  
+Sending the inquiry completes the process, and they can choose **back to the top** where they will head to the [main page](https://github.com/kaira01/FORMAT/wiki/Student's_Dashboard-(mypage)).  
 
 ![media complete](https://i.gyazo.com/bb426361010a13ac8d6bb7af4ae11afa.png)
 
 > **Controller Name:** `CsController/media_complete` &nbsp; **Routes:** `/cs/media_complete`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users)  &nbsp; **Columns:** `email, native_language2`
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users)  &nbsp; **Columns:** `email, native_language2`
 
-> **Table Name:** [corporates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users)  &nbsp; **Columns:** `company_name, name, url, email, contact_number, memo`
+> **Table Name:** [corporates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28A-to-M%29/#corporates)  &nbsp; **Columns:** `company_name, name, url, email, contact_number, memo`
 
 </a>
 

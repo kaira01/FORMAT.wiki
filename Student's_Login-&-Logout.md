@@ -3,13 +3,15 @@
 
 ## LINKS 
 
-[1. Main Login Page](#main-login)
+1. [Main Login Page](#main-login)
 
-- [Forgot Password](#forgotten-passwords)
+   - [Forgot Password](#forgotten-passwords)
 
-- [Forgot Mail Address](#forgot-mail)
+   - [Forgot Mail Address](#forgot-mail)
 
-[2. Logout](#logout)
+2. [Set Timezone](#set-timezone)
+
+3. [Logout](#logout)
 
 </a>
 
@@ -127,14 +129,25 @@ When users forgot their mail address, clicking the **※ If you have forgotten y
 </a>
 
 ***
+<a name="set-timezone">
 
-<br />
+## 2. Set Timezone
+
+Before users can access their dashboard, they will be required to setup their timezone first. 
+
+![set timezone](https://gyazo.com/e6cdac43ca071e02a82e8e199c83e6f0.png)
+
+Once the setting is changed, they will receive this message next. 
+
+![timezone has been set correctly](https://gyazo.com/14902dfc94fd479c681684b8643a5594.png)
+
+***
 
 <a name="logout">
 
-## 2. Logout 
+## 3. Logout 
 
-By clicking the **'Other'** tab and choosing logout, users can log out of their account and will head back to the [main login page](https://github.com/kaira01/FORMAT/wiki/Student's-Login-&-Logout#main-login). 
+By clicking the **'Other'** tab and choosing logout, users can log out of their account and will head back to the [main login page](https://github.com/kaira01/FORMAT/wiki/Student%27s_Login-%26-Logout/#main-login). 
 
 [![Image from Gyazo](https://i.gyazo.com/c140bc74a50d693587bbb252645493bf.gif)](https://gyazo.com/c140bc74a50d693587bbb252645493bf)
 

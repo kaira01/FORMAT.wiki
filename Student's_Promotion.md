@@ -2,18 +2,25 @@
 ***
 ## LINKS
 
+1. [Biz](#biz)
+
+1. [c009](#c009)
 
 ***
 
 # PROMOTIONS 
 
-BIZ 
+This page is where Online English conversation, native, comparison, recommendation, ranking and reputation are found. 
 
-[Full Page View](https://gyazo.com/5029decc7a11f6da0839e702cc569f60.png) 
+<a name="biz">
+
+## 1. Biz 
+ 
+![Full Page View](https://gyazo.com/5029decc7a11f6da0839e702cc569f60.png) 
+
+> **Controller Name:** `PromotionController/biz` &nbsp; **Routes:** `/promotion/biz`
 
 ### TOP PAGE 
-
-In this section, badges are on display which tells a lot of good things about **`NativeCamp`** 
 
 ![top section](https://gyazo.com/e662262f627a9d8f9b7e802599b3c8ab.png) 
 
@@ -29,18 +36,21 @@ In this section, badges are on display which tells a lot of good things about **
 
 Selecting the register/ 7-day free trial button will send users to the [Register Page](https://github.com/kaira01/FORMAT/wiki/Student's_Registration) 
 
+</a>
+
+
 ***
 
-### WHY NATIVECAMP IS CHOSEN 
+<a name="c009">
 
-![why nc is chosen](https://gyazo.com/3dcae5e0c3f01b8af302d5f9d87298d9.png)
+## 2. c009
 
-- check out the reasons 
+This page presents some reasons why **NC** attracts attention 
 
-REGISTER
+![Full Page View](https://gyazo.com/a69c042079d84b56fb1d93307bcba238.png)
 
-- free trial button  alt = At first it is free experience 
+> **Controller Name:** `PromotionController/c009` &nbsp; **Routes:** `/pr/c009` 
 
-- sidebar + YT videos 
+</a>
 
 ***

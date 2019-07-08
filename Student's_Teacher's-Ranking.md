@@ -1,12 +1,15 @@
 
 # TEACHER'S RANKING 
 
-This page displays the top 20 teachers who excel within a specific period of aggregation. [Full Page View](https://gyazo.com/078979fd582186fb5d24401aa946880d.png)
+This page displays the top 20 teachers who excel within a specific period of aggregation. A **TOP of this page** button is also found at the page bottom. 
+
+![teacher's ranking](https://gyazo.com/078979fd582186fb5d24401aa946880d.png)
 
 > **Controller Name:** `RankingController` 
 
-> **Table Name:**
+> **Table 1:** [teacher_rankings](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#teacher-rankings) &nbsp; **Column:** `start_date`
 
+> **Table 2:** [teachers](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#teachers) &nbsp; **Column:** `id, name, jp_name, birthday, image_url`
 
 ### Tabs
 
@@ -14,9 +17,9 @@ Each tab presents an information which will be displayed below the rank number.
 
 - **`User Rating`** - this displays the overall rating of a teacher. [Example](https://gyazo.com/350eb59333ddac87bb4731a3540c81d0.png)
 
-- **`Number of Lessons`** -  this displays the count of lessons performed. [Example](https://gyazo.com/23532c0f787eef297108a065818061a3.png)
+- **`Number of Lessons`** -  this displays the count of lessons performed. [Example](https://gyazo.com/8b0cb9a0a5c212415c396144541cd834.png)
 
-- **`Number of Reservations`** - this displays the count of lesson reservation [Example](https://gyazo.com/73b3ad9d380bbb080d17927b9bca7e98.png)
+- **`Number of Reservations`** - this displays the count of lesson reservation [Example](https://gyazo.com/26f7d2951a22815a25048ecec3a3e028.png)
 
 ### Top Section
 

@@ -51,7 +51,11 @@ Since these questions are important, users need to provide answers. The system w
 
 ### Lesson Environment Check 
 
-The lesson environment check is performed to determine whether the devices (browser, camera and microphone) are working or not. After the [registration's notice](https://github.com/kaira01/FORMAT/wiki/Student's_Registration#notice), this display dialog pops on the screen. Students can re-access it by selecting the 'lesson environment check' under the "Configuration" tab. 
+The lesson environment check is performed to determine whether the devices (browser, camera and microphone) are working or not. 
+
+- After the [registration's notice](https://github.com/kaira01/FORMAT/wiki/Student's_Registration#notice), this display dialog pops on the screen. 
+
+- Students can re-access it by selecting the 'lesson environment check' under the "Configuration" tab. 
 
 <img src="https://gyazo.com/de85753dd8b4acdcf3a1592abb62a2f2.png" alt="lesson check" width=650 height=400 />
 
@@ -69,7 +73,9 @@ Users only have to follow the steps and a new tab will open which will direct th
 
 ### Request for SMS Authentication 
 
-Users will be ask to input the correct values on both the `country` and the `phone number` fields. Once they've enrolled a valid phone number (which follows their country code), they will be ask to enter the authentication number next. If phone number is already registered, an error message is displayed: `"The phone number is already registered. If you would like to rejoin as a member before, please contact us from the inquiry"`
+Users will be ask to input the correct values on both the `country` and the `phone number` fields. Once they've enrolled a valid phone number (which follows their country code), they will be ask to enter the authentication number next. 
+
+- If phone number is already registered, an error message is displayed: `"The phone number is already registered. If you would like to rejoin as a member before, please contact us from the inquiry"`
 
 <img src="https://i.gyazo.com/1a2cb69e12a27c838ca24f5b182d6e1a.png" alt="sms request" width=650 height=400>
 
@@ -93,7 +99,11 @@ Users will be ask to input the correct values on both the `country` and the `pho
 
 ### Enter Authentication Number
 
-If the provided phone number is correct, they will receive a confirmation number which can be use for authentication purpose. Naturally, inputting the right 4-digit code completes the process and proceeds the user to the search page for teachers. If the authentication code turns out incorrect, the display message is:`"※ Please enter the authentication code." ("※認証コードを入力してください。")`
+If the provided phone number is correct, they will receive a confirmation number which can be use for authentication purpose. 
+
+- Naturally, inputting the right 4-digit code completes the process and proceeds the user to the search page for teachers. 
+
+- If the authentication code turns out incorrect, the display message is:`"※ Please enter the authentication code." ("※認証コードを入力してください。")`
 
 <img src="https://i.gyazo.com/560d9c9881a3f9b297ba7b8f422a4dc3.png" alt="auth number" width=650 height=400>
 

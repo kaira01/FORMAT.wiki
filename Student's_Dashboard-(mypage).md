@@ -7,13 +7,11 @@
 ```
 //still working 
 
-1. links on teaching materials selection 
+1. links on teaching materials selection >> need a wiki for the textbooks 
 
 2. reserve search >> find corresponding descriptions of search categories 
 
-3. recommendations 
-
-4. nc square and orientation banners >> need a wiki for the orientation 
+3. nc square and orientation banners >> need a wiki for the orientation 
 
 ```
 

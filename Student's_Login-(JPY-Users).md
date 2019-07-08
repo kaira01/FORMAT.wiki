@@ -4,51 +4,49 @@
 
 ## LINKS
 
-[1. Premium Paid and Free Users](#Premium-paid-free-users)
+```
+//still working 
 
-[2. Temporary Users](#temporary-users)
+- need to work on other membership types (corporate, family, free & temporary users) before resuming here 
 
-[3. Withdrawn Users](#withdrawn-users)
+```
+1. [Premium Paid and Free Users](#Premium-paid-free-users)
 
-[4. Free Users](#free-users)
+1. [Temporary Users](#temporary-users)
 
-[5. Corporate Users](#corporate-users)
+1. [Withdrawn Users](#withdrawn-users)
 
-[6. Family Users](#family-users)
+1. [Free Users](#free-users)
+
+1. [Corporate Users](#corporate-users)
+
+1. [Family Users](#family-users)
 
 </a>
 
 ***
-
-
-
 
 ## Japan Users
 
-On the other hand, there are **_six (6)_** types of Japanese Users, each lands on their respective pages: 
-
-<br>
+There are six (6) types of Japanese Users. 
 
 <a name="Premium-paid-free-users">
 
-&nbsp; &nbsp; **`i. Premium Paid and Free Users`** goes directly to /mypage which will allow them to search for teacher. Go to [User's Page](https://github.com/kaira01/FORMAT/wiki/User's-Page) for more details. 
+## 1. Premium Paid and Free Users
 
-![Premium Paid and Free Users](https://i.gyazo.com/ba7bfed2c2e03e3d8a5b062a351f1b3f.png)
+These users can access their dashboard after they are logged in. 
 
-> **Controller Name:** `MyPageController`
+![Premium Paid and Free Users](https://gyazo.com/f77ee6a4664b49b8b3ccfa45964e3a9e.png)
 
-> **Routes:** `/mypage`
+> **Controller Name:** `MyPageController` &nbsp; **Routes:** `/mypage`
 
 </a>
 
 ***
 
-<br>
-
 <a name="temporary-users">
 
- &nbsp; &nbsp; **`ii. Temporary Users`** go to Temporary Registration Page. By clicking the **Continue to Register** button and following the steps, users can complete the registration. 
-
+## 2. Temporary Users
 
 ![Temporary Users](https://i.gyazo.com/520062d9d139d1d7b4ef7177f8b015b1.png)
 
@@ -61,30 +59,33 @@ On the other hand, there are **_six (6)_** types of Japanese Users, each lands o
 
 <a name="withdrawn-users">
 
-&nbsp; &nbsp; **`iii. Withdrawn Users`** won't be able to login. They've unsubscribe with the program, but they can still rejoin and continue using **NC**. Know more about account deactivation [here](https://github.com/kaira01/FORMAT/wiki/Account-Deactivation). 
+## 3. Withdrawn Users
+
+Withdrawn/ unsubscribed users won't be able to login unless they re-enroll and completed the process. 
+
+For Re-enrollment > [Re-registration](https://github.com/kaira01/FORMAT/wiki/Student's_ReRegistration)
+
+For Account Deactivation > [Account Deactivation](https://github.com/kaira01/FORMAT/wiki/Student's_Account-Deactivation)
 
 ![Withdrawn Users](https://i.gyazo.com/fe82388fbfbc9573992aaff42f89acd9.png)
 
-<br>
-
+```
 Here are some factors that users have to be mindful of: 
 
-<li>Even if you are withdrawn once, it is possible to inherit your previous account information and rejoin. (一度退会された方でも、以前のアカウント情報を引き継いで再入会することが可能です)</li>
+- Even if you are withdrawn once, it is possible to inherit your previous account information and rejoin. 
 
-<li>When rejoining, data such as user information at the time of withdrawal, coins, lesson history, chat history, word book, favorites etc. will be inherited. (再入会の際は、退会時点のユーザー情報、コイン、レッスン履歴、チャット履歴、単語帳、お気に入り等のデータが引き継がれます)</li>
+- When rejoining, data such as user information at the time of withdrawal, coins, lesson history, chat history, word book, favorites etc. will be inherited. 
 
-<li>After the re-enrollment procedure, it will be the monthly settlement date starting from the re-enrollment date. (再入会手続き以降は、再入会日を起点とした月額決済日となります)</li>
-
+- After the re-enrollment procedure, it will be the monthly settlement date starting from the re-enrollment date.
+```
 </a>
 
 ***
 
-<br>
-
 
 <a name="free-users">
 
-&nbsp; &nbsp; **`iv. Free Users`** can enjoy a free lesson, but with a limited amount of coins. 
+## 4. Free Users
 
 ![Free Users](https://i.gyazo.com/4fa4352a9f737ebcb3116163502bcff1.png)
 
@@ -97,11 +98,9 @@ Here are some factors that users have to be mindful of:
 
 ***
 
-<br>
-
 <a name="corporate-users">
 
-&nbsp; &nbsp; **`v. Corporate Users`** are enrolled by their company/school and can take lessons recommended to them. The representative often have the authority in most things. Additionally, he/she will pay on the user's behalf. 
+## 5. Corporate Users
 
 ![Corporate Users](https://i.gyazo.com/99026c10aa2411c6aed9bb57b30caeac.png)
 
@@ -109,7 +108,17 @@ Here are some factors that users have to be mindful of:
 
 > **Routes:** `/mypage`
 
+
 </a>
+
+
+```
+- which to document? the representative, member or both 
+
+- possible conditions 
+
+- steps and process 
+```
 
 ***
 
@@ -117,7 +126,7 @@ Here are some factors that users have to be mindful of:
 
 <a name="family-users">
 
-&nbsp; &nbsp; **`vi. Family Users`** are usually included on a family plan and has one representative who will pay on their behalf. 
+## 6. Family Users
 
 ![Family Users](https://i.gyazo.com/31c9d043ac34f54160ec33d2db1efd24.png)
 
@@ -127,7 +136,19 @@ Here are some factors that users have to be mindful of:
 
 </a>
 
+```
+- which to document? the representative, member or both 
+
+- possible conditions 
+
+- steps and process 
+```
+
+<br />
 
 [Back to TOP](#jpyusers-top)
+
+
+***
 
 

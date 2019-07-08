@@ -41,7 +41,7 @@ This form requires users to fill in a valid `'mail address'` and `'password'` be
 
 > **Controller Name:** `RegisterController/create_account` &nbsp; **Routes:**`/register`
 
-**Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) &nbsp; **Columns:** `email, password, monthly_payment, api_token`
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) &nbsp; **Columns:** `email, password, monthly_payment, api_token`
 
 **Page Links**
 
@@ -82,9 +82,9 @@ If all fields are correct and there are no error warnings, the second step requi
 
 <img src="https://i.gyazo.com/9daa17eb2ef4c475d7a8fefb5aeb1b9e.png" alt="user information" width=700 height=500 />
 
-**Controller Name:** `RegisterController/profile_input` &nbsp;  **Routes:** `/register/user_info`
+> **Controller Name:** `RegisterController/profile_input` &nbsp;  **Routes:** `/register/user_info`
 
-**Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) &nbsp; **Columns:** `id, nickname, birthday, gender`
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) &nbsp; **Columns:** `id, nickname, birthday, gender`
 
 **Page Links:** 
 
@@ -144,7 +144,6 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
 </a>
 
 **Field Conditions**
-
 
 |  Conditions  |   Display Messages |
 |---	|---	|

@@ -25,11 +25,11 @@ The re-registration or re-enrollment page allows deactivated/ withdrawn **Native
 
 > **Controller Name:** `ReregisterController` &nbsp; **Routes:** `/reregister`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp; **Columns:** `email, password, status, fail_flg`
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#users) &nbsp; **Columns:** `id, email, password, status, settlement_currency_id, fail_flg`
 
 **Page Links** 
 
-- [for those who have forgotten their password](https://github.com/kaira01/FORMAT/wiki/Student's-Login-(Main-Login)#forgotten-passwords) 
+- [for those who have forgotten their password](https://github.com/kaira01/FORMAT/wiki/Student's_Login-&-Logout#forgotten-passwords) 
 
 - [Native Camp Members Support Center](https://gyazo.com/a2475f49dd7b1d8bbe3d33e87e9e1f79.png)
 
@@ -42,7 +42,6 @@ The re-registration or re-enrollment page allows deactivated/ withdrawn **Native
 |_contains special character/s_ |"A part followed by “@” should not contain the symbol **_`<special character>`_** " |
 |_contains wrong/extra letters_ |"The membership registration could not be confirmed at this email address. Please confirm your email address or register as a new member here." ("このメールアドレスでは会員登録が確認できませんでした。メールアドレスをご確認いただくか、こちらから新規会員登録を行ってください。")|
 |_existing mail address_ |" There is no need to rejoin. Please login from here" ("再入会の必要がありません。こちらからログインしてください。") |
-
 
 |  Password Conditions  |   Display Messages |
 |---	|---	|
@@ -58,7 +57,7 @@ For the re-registration process, the users have to complete the reinstatement pr
 
 > **Controller Name:** `PaymentController/payment_credit_charge`
 
-> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) &nbsp; **Columns:** `telno, money`
+> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) &nbsp; **Columns:** `ip, telno, money`
 
 </a>
 
@@ -81,12 +80,53 @@ There are two (2) kinds of credit card for the re-enrolled users: **(Registered 
 
 <br />
 
-A Welcome Back message to the re-enrolled users will be on display next. 
+### Success 
+
+If the card is not a fail one, a Welcome Back message to the re-enrolled users will be on display next. 
 
 <img src="https://i.gyazo.com/cdd0168d8ecb8a49ff48f1ea649dfa47.png" alt="welcome back" width=600 />
 
 > **Controller Name:** `PaymentController/payment_credit_charge_complete`
 
+
+***
+### Fail
+
+However, when it's a fail card, this would be the expected display: 
+
+<img src ="https://gyazo.com/7630ee8fdada5d0d40580bcc4e6a6133.png" alt="fail card" width=600 />
+
+> **Controller Name:** `PlanController/plan_list`
+
+Proceeding will open a new page that will let the users choose between registration or stopping the billing. 
+
+<img src="https://gyazo.com/c70c7cd6bfd30eb83c5854b8b69c9547.png" alt ="fail steps" width=600 />
+
+> **Controller Name:** `PlanController/change`
+
+**Page Links**
+
+- [Click here for details on how to stop billing](https://gyazo.com/4064582db969959138a78a25c36f3c21.png) 
+
+> **Controller Name:** `PlanController/deactivate`
+
+- [Registration of premium plan is this](https://gyazo.com/df1fc4e196622ce1c344c4ec7b60513f.png)
+
+> **Controller Name:** `PlanController/premium`
+
+- [Free Trial View Details>](https://gyazo.com/cae4aa2aaab4a2bf04a768e868c0e743.png)
+
+> **Controller Name:** `PlanController/trial`
+
+- [Premium Plan View Details>](https://gyazo.com/0e76c31ee2e458f561cdccb5618f3bd2.png)
+
+> **Controller Name:** `PlanController/premium`
+
+- [Family Plan View Details>](https://gyazo.com/b1e18683868c7430fd390b76a4fd9dea.png)
+
+> **Controller Name:** `PlanController/family`
+
+***
 
 **<u>New Credit Card</u>**
 
@@ -116,6 +156,16 @@ Changing the current credit card into a new one requires a new entry of card num
 |_no selected YEAR for expiration date_ | "Please enter "expiration date (year)." ("「有効期限(年)」を入力してください。")|
 |_no selected EXPIRATION date MONTH and YEAR_ | "Please enter "expiration date (year)." ("「有効期限(年)」を入力してください。")|
 |_credit card name is incorrect / empty/ has special chars_ | "Card name incorrect Please enter the name written on the credit card in single-byte alphabets."("カード名義が正しくありません　クレジットカードに記載されている名前を半角英字で入力してください。") |
+
+| Other Conditions|  Display Messages |
+|:---:	|---  |
+|Failure Order| "Error:Payment Failure" ("Error:決済失敗")|
+|Under Maintenance|"Error:Under Maintenance" ("Error:メンテナンス中")|
+|Connection Error |"Error : Connect Error"|
+|CardNumber Error|"Error:Card number incorrect Please enter in single-byte numbers. The hyphen (-) is not necessary." ("Error : カード番号が正しくありません　半角数字で入力してください。ハイフン(-)は必要ありません。")|
+|TelNo Error|"Error:The phone number is incorrect Please enter in single-byte numbers. The hyphen (-) is not necessary." ("Error : 電話番号が正しくありません　半角数字で入力してください。ハイフン(-)は必要ありません。")|
+|Username Error|"Error:Please enter your name as it appears on your credit card." ("Error:クレジットカードに記載されている名前を半角英字で入力してください。")|
+|Invalid IP client| "Error:Payment failure" ("Error : 決済失敗")|
 
 Enrolling for a new credit card follows the same procedures as the registered credit card. Users can confirm the details before they will receive a welcome back message. 
 

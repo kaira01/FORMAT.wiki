@@ -84,9 +84,9 @@ The contact history is a page where users can review their previous inquiries. A
 
 > **Controller Name:** `CsController/history_detail` &nbsp; **Routes:** `/cs/history_detail`
 
-> **Table Name:** [inquiries](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#inquiries) &nbsp; **Columns:** `id, user_id, category, created, message, id, admin_id`
+> **Table Name:** [inquiries](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28A-to-M%29/#inquiries) &nbsp; **Columns:** `id, user_id, category, created, message, id, admin_id`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; **Column:** `nickname`
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) &nbsp; **Column:** `nickname`
 
 </a>
 

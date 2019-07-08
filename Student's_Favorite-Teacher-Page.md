@@ -5,7 +5,7 @@
 
 1. [No Favorite Teacher/s](#no-fave)
 
-1. [Favorite Teacher/s](#with-fave)
+1. [With Favorite Teacher/s](#with-fave)
 
 </a>
 
@@ -14,10 +14,12 @@
 
 # FAVORITE LIST 
 
-This page displays the users favorite teacher/s. Teachers who are like by their students usually have [this](https://gyazo.com/c41de69a8c0c66d6a7e9bb5c087f2251.png) which have a word Favorite (お気に入り) plus the count of favorites on their profile. In order for students to access this page, one easy way is by selecting 'favorite' under the "Find a lecturer and make a reservation" tab. 
+This page displays the users favorite teacher/s. Teachers who are like by their students usually have [this](https://gyazo.com/c41de69a8c0c66d6a7e9bb5c087f2251.png) which have a word Favorite (お気に入り) plus the count of favorites on their profile.
 
 
 ***
+
+<a name="no-fave">
 
 ## 1. No Favorite Teacher/s
 
@@ -43,9 +45,13 @@ Students who don't have any favorite teacher has this page with a label `"There 
 
 > **Table Name:** [teacher_features](https://github.com/kaira01/FORMAT/wiki/#teacher-features) &nbsp; **Column:** `suitable_for_children`
 
+</a>
+
 ***
 
-## 2. Favorite Teacher/s
+<a name="with-fave">
+
+## 2. With Favorite Teacher/s
 
 Should the student has any favorite lecturer/s, their profiles will be on display on the favorite section. Teacher's lesson status come in [types](https://gyazo.com/c255e53e6a4bc04019468a6b2c194481.png). Notice that every teacher has a colored circle below their photo. This suggests their current lesson status. 
   
@@ -68,6 +74,8 @@ _For middle display:_
 _For large display:_ 
 
 <img src="https://gyazo.com/50ef5f665500e3b1e24948cdf207fc6a.png" alt="switch_large" width=730 height=550 />
+
+</a>
 
 <br />
 

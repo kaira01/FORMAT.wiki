@@ -14,7 +14,7 @@ This page allows students to find Questions and Answers. Unlike with the CS Page
 
 - Frequently searched keywords contain links that will direct to a specific page. _(For Example: recommended environment)_ Choosing the link displays all related results in a single page. 
 
-- For keywords that don't have related data, the search query returns a message. 
+- For keywords that don't have related data, the search query returns this message. 
 
 ![sample only](https://gyazo.com/365c89c8bd313308dfc89e4c563a7fb3.png)
 
@@ -31,12 +31,17 @@ This page allows students to find Questions and Answers. Unlike with the CS Page
 
 - Each Q & A can be clicked and will open a new page that'll provide a detailed explanation of the question. Photos and instructions are found. [Example](https://gyazo.com/bfb16f982360e29286490b2fc92ee654.png). A button for printing can also be used for having a physical copy of a page portion. 
 
-- At the bottom part, a questionnaire and feedback button are found. 
-
 - To display the list of queries according to specific order, the dropdown function is very helpful. Values include the `'Access number order'` | `'Newest Order'` | `'In order of importance'` 
 
 - Beside the dropdown are two arrows (descending and ascending order). These will arrange the queries according to the number and their update date. 
 
+**Features**
+
 - :arrow_up_small: **To top** button jumps to the page top. 
 
-- :email: **Contact Us** button will send users to **NativeCamp's** customer service page in which specific questions can be raise. 
+- :email: **Contact Us** button will send users to **NativeCamp's** [CS Page](https://github.com/kaira01/FORMAT/wiki/Student's_CS-(Inquiry)-Page#inquiries).  
+
+
+### Questionnaire and Feedback 
+
+![q and f](https://gyazo.com/dba7fabdbf9cd863a7e79ddc73fb246e.png) 

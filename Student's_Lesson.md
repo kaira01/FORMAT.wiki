@@ -4,6 +4,12 @@
 
 1. [Starting a Lesson](#lesson-start)
 
+   - [Lesson Fail](#lesson-fail)
+
+   - [Lesson Finish](#lesson-finish) 
+
+1. [Lesson Reservation](#lesson-reservation)
+
 1. [Lesson History](#lesson-history)
 
 1. [Lesson Cancellation](#lesson-cancellation)

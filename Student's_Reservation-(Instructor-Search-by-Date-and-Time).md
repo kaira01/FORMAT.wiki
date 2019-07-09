@@ -25,7 +25,7 @@ This page allows students to reserve/ search teachers by schedule. Unlike with t
 
 ![appointment search page](https://gyazo.com/21c30421b6639e793c3ca19d2dc82c74.png)
 
-> **Controller Name:** `AppointmentController`  &nbsp; **Routes:** `/appointment`
+> **Controller Name:** `ReserveSearchController`  &nbsp; **Routes:** `/appointment`
 
 > **Table Name:** [teachers](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#teachers) &nbsp; **Columns:** `id, name, jp_name, status, image_url, message` 
 

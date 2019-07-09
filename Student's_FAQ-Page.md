@@ -1,6 +1,6 @@
 # FAQ PAGE 
 
-This page allows students to find Questions and Answers. Unlike with the CS Page, FAQ's have built-in questions with their corresponding answers, making it easier for students to find out what they're looking for. 
+This page allows students to find Questions and Answers. Unlike with the CS/ Inquiry Page, FAQ's have built-in questions with their corresponding answers, making it easier for students to find out what they're looking for. 
 
 ![faq page](https://gyazo.com/077fcb2a7647605ec080667afa0fd938.png)
 
@@ -10,20 +10,25 @@ This page allows students to find Questions and Answers. Unlike with the CS Page
 
 - allow the users to change the font size of the page (small, medium and big respectively)
 
-### Keywords  
+***
 
-- Frequently searched keywords contain links that will direct to a specific page. _(For Example: recommended environment)_ Choosing the link displays all related results in a single page. 
+### Keyword Search 
+
+- Frequently searched keywords contain links that will direct to a specific page. _(For Example: recommended environment)_ Choosing the link displays all related results in a single page. [Example](https://gyazo.com/247827c23b38149f01db1453a4a56966.png)
 
 - For keywords that don't have related data, the search query returns this message. 
 
-![sample only](https://gyazo.com/365c89c8bd313308dfc89e4c563a7fb3.png)
+![sample only](https://gyazo.com/d8ad8ff9666fb687473046416bab6df2.png)
 
+***
 
-### FAQ 
+### FAQ Categories 
 
 - There are 9 FAQ categories which make it easier to browse a specific question. 
 
-- Each category has it's own link and include the count of relevant queries next to it. 
+- Each category has it's own link and include the count of relevant queries next to it. [Example](https://gyazo.com/dfc0984e5b3e9cc9293d498e6aaa21f8.png)
+
+***
 
 ### FAQ Details  
 
@@ -35,13 +40,18 @@ This page allows students to find Questions and Answers. Unlike with the CS Page
 
 - Beside the dropdown are two arrows (descending and ascending order). These will arrange the queries according to the number and their update date. 
 
-**Features**
+***
+
+### Features
 
 - :arrow_up_small: **To top** button jumps to the page top. 
 
 - :email: **Contact Us** button will send users to **NativeCamp's** [CS Page](https://github.com/kaira01/FORMAT/wiki/Student's_CS-(Inquiry)-Page#inquiries).  
 
+***
 
 ### Questionnaire and Feedback 
+
+- the word 'send' will only turn green if the user clicks any of the radio buttons 
 
 ![q and f](https://gyazo.com/dba7fabdbf9cd863a7e79ddc73fb246e.png) 

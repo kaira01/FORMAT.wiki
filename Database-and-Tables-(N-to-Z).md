@@ -252,7 +252,7 @@ Database Name: **`english`**
 
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
-| expectation|  text| | contains value on expectation field | 
+| expectation|  text| contains value on expectation field | 
 | reason|  varchar(50)| contains value on reason field    |
 | reason_other |  text | contains value on others field for reason |
 | source |  char(1) | values (1=SearchEngine, 2=YouTube, 3=WebAds, 4=Facebook, 5=NC Blog, 6=Twitter, 7=Acquaintance, 8=Other) |

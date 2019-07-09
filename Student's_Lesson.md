@@ -22,7 +22,10 @@
 ***
 ```
 //not completed yet
-- combine
+
+- try to create a memo while performing a lesson 
+
+- screenshots // don't forget them 
 
 1. starting a lesson 
 

@@ -38,7 +38,7 @@ This page allows students to find Questions and Answers. Unlike with the CS/ Inq
 
 - To display the list of queries according to specific order, the dropdown function is very helpful. Values include the `'Access number order'` | `'Newest Order'` | `'In order of importance'` 
 
-- Beside the dropdown are two arrows (descending and ascending order). These will arrange the queries according to the number and their update date. 
+- Beside the dropdown are two arrows (descending and ascending order). These will arrange the queries according to the number and their update date and time. 
 
 ***
 

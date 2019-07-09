@@ -1,11 +1,13 @@
 ***
 ## LINKS 
 
-1. [About](#about)
-
-1. [About App](#about-app)
+1. [About English Conversation App](#about)
 
 1. [About Unlimited Number of Lessons](#about-unlimited)
+
+1. [About Charges](#about-charges)
+
+1. [About Family Plan](#about-plan)
 
 ***
 

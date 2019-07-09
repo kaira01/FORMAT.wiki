@@ -16,7 +16,7 @@
 
    - [Counseling Overview](#counseling-overview)
 
-   - [Starting a Counseling](#starting-counseling)
+   - [Starting a Counseling Session](#starting-counseling)
 
 2. [Counselor's Detail](#counselors-detail)
 

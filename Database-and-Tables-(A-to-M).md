@@ -17,6 +17,8 @@ Database Name: **`english`**
 
 - [inquiries](#inquiries)
 
+- [lesson_words](#lesson-words)
+
 - [message_boards](#message-board)
 
 - [message_board_votes](#board-votes)
@@ -136,6 +138,22 @@ Database Name: **`english`**
 |Country_name|varchar(50)| name of a country (ex. Anguilla)|
 
 </a>
+
+***
+
+<a name="lesson-words">
+
+> **Table_Name:** `lesson_words`
+
+| Columns|      Data Type |  Description |
+|----------|:-------------:|------:|
+|meaning|varchar(255)|meaning of the words|
+|user_id|int(11)|contains user's identification number (ex. 123)|
+|words|varchar(255)|words that are added, updated or deleted by a user|
+
+</a>
+
+<br />
 
 [Back to TOP](#table-top)
 

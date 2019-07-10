@@ -15,27 +15,11 @@
 
 ***
 
-##  STUDENT'S REGISTRATION
-
-This page is about registering new students to make them official NC users. Requirements and conditions are set to make sure that the user can enroll and log in the NativeCamp anytime. 
-
-
-### 3 Steps in Registration 
-
-- Create an Account 
-
-- User Information 
-
-- Free Trial Registration 
-
-
-***
-
 <a name="create-an-account">
 
-### 1. Create an Account 
+## 1. Create an Account 
 
-This form requires users to fill in a valid `'mail address'` and `'password'` before proceeding to the next step. 
+This form requires users to fill in a valid **`mail address`** and **`password`** before proceeding to the next step. 
  
 <img src="https://i.gyazo.com/cca24a9d162aaa40fd0cccb0f3776245.png" alt="create account" width=700 height=500 />
 
@@ -74,11 +58,9 @@ This form requires users to fill in a valid `'mail address'` and `'password'` be
 
 <a name="user-information">
 
-### 2. User Information 
+## 2. User Information 
 
-If all fields are correct and there are no error warnings, the second step requires the users to input their desired `nickname`, `birthdate` and `gender` _(all are strongly required and still follows some formats)_. 
-
-- Default value of gender radio button is **male**. 
+If all fields are correct and there are no error warnings, the second step requires the users to input their desired **`nickname`**, **`birthdate`** and **`gender`** _(all are strongly required and still follows some formats)_. 
 
 <img src="https://i.gyazo.com/9daa17eb2ef4c475d7a8fefb5aeb1b9e.png" alt="user information" width=700 height=500 />
 

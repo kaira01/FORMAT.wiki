@@ -16,15 +16,10 @@
 
 <a name="account-deactivation">
 
-# ACCOUNT DEACTIVATION/ WITHDRAWAL 
-
-<br />
-
 ## 1. Steps on Withdrawing Account 
 
 Deactivating an account follows some steps. Here are the important things that users have to follow:
  
-
 a. There are two ways for users to access the account deactivation page: 
 
 - First, users can visit the User Setting under the **"Configuration"** tab or;

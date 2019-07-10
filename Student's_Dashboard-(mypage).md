@@ -11,8 +11,6 @@
 
 2. reserve search >> find corresponding descriptions of search categories 
 
-3. nc square and orientation banners >> need a wiki for the orientation 
-
 ```
 
 1. [Student's Page](#students-page)
@@ -192,20 +190,11 @@ This section covers some recommendations that will help students choose the righ
 
 ## NC Square and Orientation Banners
 
-- There are two static banners found at the bottom of the page. 
-
-- These two banners are the **NC Square** and the **Orientation**. Each banner can be click and access and will direct users to the respective pages. 
-
-```
-
-- NC Square banner directs to the [message board](https://github.com/kaira01/FORMAT/wiki/Student's-Message-Board)
-
-- Orientation banner 
-
-```
-
 ![bottom banners](https://gyazo.com/910b913128c86d5eee1d3a6817c3d9d5.png)
 
+- NativeCamp Square goes [here](https://github.com/kaira01/FORMAT/wiki/Student's_NativeCamp-Square-(Other-tab))
+
+- Orientation banner goes [here](https://github.com/kaira01/FORMAT/wiki/Student's_Guidepost-to-Advanced-Campers-(Other-Tab))
 
 <br />
 

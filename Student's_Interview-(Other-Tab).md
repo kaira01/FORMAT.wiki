@@ -1,4 +1,4 @@
-## INTERVIEW 
+## Interview
 
 This page presents an interview about Toshiya Fujita and his views about the importance of English conversation. 
 

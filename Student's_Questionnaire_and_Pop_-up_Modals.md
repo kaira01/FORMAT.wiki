@@ -17,8 +17,6 @@
 
 ***
 
-# QUESTIONNAIRE AND POP-UP MODALS 
-
 <a name="questionnaire">
 
 ## 1. Questionnaire

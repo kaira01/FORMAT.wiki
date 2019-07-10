@@ -1,13 +1,15 @@
 
-# TEACHER'S RANKING 
+## Ranking 
 
-This page displays the top 20 teachers who excel within a specific period of aggregation. A **TOP of this page** button is also found at the page bottom. 
-
-![teacher's ranking](https://gyazo.com/078979fd582186fb5d24401aa946880d.png)
+This page displays the top 20 teachers who excel within a specific period of aggregation.
 
 > **Controller Name:** `RankingController` 
 
 > **Table Names:** [teacher_rankings](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#teacher-rankings) | [teachers](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#teachers)  &nbsp; **Columns:** `teacher_rankings.start_date, teachers.id, teachers.name, teachers. jp_name, teachers.birthday, teachers.image_url`
+
+![teacher's ranking](https://gyazo.com/078979fd582186fb5d24401aa946880d.png)
+
+***
 
 ### Tabs
 
@@ -19,18 +21,23 @@ Each tab presents an information which will be displayed below the rank number.
 
 - **`Number of Reservations`** - this displays the count of lesson reservation [Example](https://gyazo.com/26f7d2951a22815a25048ecec3a3e028.png)
 
+***
+
 ### Top Section
 
 At this section, teacher's status and a period of aggregation dropdown can be seen. These allow users to determine the current status of teacher and their ranking. 
 
 ![top section](https://gyazo.com/3015cbca272cb80cd39ad302da8e98fd.png)
 
+***
 
 ### Top 3 Teachers
 
 The highest ranked teachers are distinguishable by the bg-color and the crowns they get. 
 
 ![Top Three Teachers](https://gyazo.com/a20adbd662fe6e85414bf3156c9f8b55.png) 
+
+***
 
 ### Arrows
 
@@ -42,15 +49,4 @@ There are three arrows used to indicate the rank movement of the teachers. _(All
 
 - **`arrow-right`** - signifies that the teacher's rank stays the same. 
 
-
 ***
-
-
-
-
-
-
-
-
-
-

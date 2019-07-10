@@ -8,19 +8,17 @@
 
 ***
 
-# PROMOTIONS 
-
-This page is where Online English conversation, native, comparison, recommendation, ranking and reputation are found. 
-
 <a name="biz">
 
 ## 1. Biz 
- 
-![Full Page View](https://gyazo.com/5029decc7a11f6da0839e702cc569f60.png) 
 
 > **Controller Name:** `PromotionController/biz` &nbsp; **Routes:** `/promotion/biz`
 
-### TOP PAGE 
+![Full Page View](https://gyazo.com/5029decc7a11f6da0839e702cc569f60.png) 
+
+***
+
+### Top Page  
 
 ![top section](https://gyazo.com/e662262f627a9d8f9b7e802599b3c8ab.png) 
 
@@ -45,11 +43,11 @@ Selecting the register/ 7-day free trial button will send users to the [Register
 
 ## 2. c009
 
-This page presents some reasons why **NC** attracts attention 
+This page banner texts is **`Unlimited number of lessons for free for 7 days after registration`** 
+
+> **Controller Name:** `PromotionController/c009` &nbsp; **Routes:** `/pr/c009`
 
 ![Full Page View](https://gyazo.com/a69c042079d84b56fb1d93307bcba238.png)
-
-> **Controller Name:** `PromotionController/c009` &nbsp; **Routes:** `/pr/c009` 
 
 </a>
 

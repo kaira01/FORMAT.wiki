@@ -14,9 +14,6 @@
 
 <a name="re-registration">
 
-# STUDENT'S RE-REGISTRATION 
-
-
 ## 1. Re-registration/Re-enrollment Page
 
 The re-registration or re-enrollment page allows deactivated/ withdrawn **NativeCamp** members to once again enroll and use their account given they've entered their previously used mail address and password. Accessing it requires users to click the **Re-enrollment** button located at the login page. 

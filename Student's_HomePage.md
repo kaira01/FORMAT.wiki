@@ -44,7 +44,7 @@
 
 ## HOME 
 
-This is the homepage of **NativeCamp** site where a lot of relevant information is presented via various multimedia forms. Prior to logging in or signing up, this is the first thing that users will see. [Full Page View](https://gyazo.com/16b6cbe3c790665b0b72ca606f7f4f69.png)
+This is the homepage of **NativeCamp** site where a lot of relevant information is presented via various multimedia forms. Prior to logging in or signing up, this is the first thing that users will see. [Home Full Page View](https://gyazo.com/16b6cbe3c790665b0b72ca606f7f4f69.png)
 
 > **Controller Name:** `HomeController` &nbsp; **Routes:** `/`
 
@@ -301,11 +301,3 @@ Here are some updates of NC which mostly center on message boards and everyone's
 [Back to TOP](#top)
 
 ***
-
-
-
-
-
-
-
-

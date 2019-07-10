@@ -1,4 +1,4 @@
-# INSTRUCTOR'S REVIEW 
+# Instructor's Review 
 
 This page displays the reviews and ratings from students. Student's information is not disclosed, however. Only their reviews and ratings can be seen. 
 
@@ -14,6 +14,7 @@ This page displays the reviews and ratings from students. Student's information 
 
 > **Controller Name:** `InstructorReviewController`  &nbsp; **Routes:** `/waiting/reviews/:tId/page::page`
 
+***
 
 ### Top Section  
 
@@ -21,7 +22,9 @@ This page displays the reviews and ratings from students. Student's information 
 
 - The line graph found at the right side represent the number of stars with 5 as the highest and 1 as the lowest. It also shows the count of students who rate a particular star. _(See screenshot above for example)_
 
-- Based on average user rating, the decimal percentage is calculated and displayed at the left side beside the line graph. 
+- Based on average user rating, the decimal percentage is calculated and displayed at the left side beside the line graph.
+
+***
 
 ### Added Feature 
 

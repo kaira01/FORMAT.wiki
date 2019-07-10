@@ -1,30 +1,23 @@
-
 ***
+```
+//still lack some screenshots 
+
+```
+
 ## LINKS 
 
 <a name="announcements-top">
 
-[1. Announcements](#announcements)
+1.  [Normal Announcements](#normal-announcements)
 
-- [Normal Announcements](#normal-announcements)
-
-- [Important Announcements](#important-announcements)
+1.  [Important Announcements](#important-announcements)
 
 </a>
 
 ***
-
-<a name="announcemnts">
-
-# NOTICE/ ANNOUNCEMENTS 
-
-All the announcements posted by admins can be viewed and read by users. Usually, students are alerted every time there is a new announcement just like when they receive a reply from a submitted question.
-
-</a>
-
 <a name="normal-announcements">
 
-## Normal Announcements 
+## 1. Normal Announcements 
 
 - Either there's a new announcement available or the students haven't read one, the info circle found next to the number of coins will give an indication. [Example](https://gyazo.com/7d21db076b459e4c5dac404399a2cb70.png)
 
@@ -70,7 +63,7 @@ All the announcements posted by admins can be viewed and read by users. Usually,
 
 <a name="important-announcements">
 
-## Important Announcements 
+## 2. Important Announcements 
 
 - Important announcements are flash at the student's mypage in which those who are currently login can immediately view them.  
 

@@ -3,27 +3,31 @@
 
 ## LINKS 
 
-1. [No Favorite Teacher/s](#no-fave)
+1. [Favorite List](#fave)
 
-1. [With Favorite Teacher/s](#with-fave)
+   - [No Favorite Teacher/s](#no-fave)
+
+   - [With Favorite Teacher/s](#with-fave)
 
 </a>
 
 ***
 
+<a name="fave">
 
-# FAVORITE LIST 
+## Favorite List
 
 This page displays the users favorite teacher/s. Teachers who are like by their students usually have [this](https://gyazo.com/c41de69a8c0c66d6a7e9bb5c087f2251.png) which have a word Favorite (お気に入り) plus the count of favorites on their profile.
 
+</a>
 
 ***
 
 <a name="no-fave">
 
-## 1. No Favorite Teacher/s
+### No Favorite Teacher/s
 
-Students who don't have any favorite teacher has this page with a label `"There is no lecturer registered as a favorite."("お気に入りに登録された講師がいません。")` It displays nothing except the default fields. Still, a user can refresh the page. 
+Students who don't have any favorite teacher has this page with a label **`"There is no lecturer registered as a favorite."("お気に入りに登録された講師がいません。")`** It displays nothing except the default fields. Still, a user can refresh the page. 
 
 ![no fave teacher](https://gyazo.com/789cf061d5758145f44b802028223734.png)
 
@@ -51,15 +55,15 @@ Students who don't have any favorite teacher has this page with a label `"There 
 
 <a name="with-fave">
 
-## 2. With Favorite Teacher/s
+### With Favorite Teacher/s
 
 Should the student has any favorite lecturer/s, their profiles will be on display on the favorite section. Teacher's lesson status come in [types](https://gyazo.com/c255e53e6a4bc04019468a6b2c194481.png). Notice that every teacher has a colored circle below their photo. This suggests their current lesson status. 
   
-- blue circle contains the value `"Lessons available now"("今すぐレッスン可能")` 
+- blue circle contains the value **`"Lessons available now"("今すぐレッスン可能")`** 
 
-- yellow circle contains the value `"In preparation (will return in about 10 minutes)" ("準備中 (10分程度で復帰予定)")`
+- yellow circle contains the value **`"In preparation (will return in about 10 minutes)" ("準備中 (10分程度で復帰予定)")`**
 
-- red circle contains the value `"Currently importing" ("現在取り込み中")`
+- red circle contains the value **`"Currently importing" ("現在取り込み中")`**
 
 Depending on the Instructor display format, teacher's profile can be arranged into three (3) different ways. 
 

@@ -26,10 +26,6 @@
 
 ***
 
-## Japan Users
-
-There are six (6) types of Japanese Users. 
-
 <a name="Premium-paid-free-users">
 
 ## 1. Premium Paid and Free Users

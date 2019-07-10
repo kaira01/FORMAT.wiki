@@ -26,13 +26,13 @@ a. There are two ways for users to access the account deactivation page:
 
 - click their image found at the upper right side of the page, sitting next to the word top
 
-b. Either way, they will be directed to the account settings where at the bottom page, they will found this. 
-
 ![procedure of withdrawal](https://i.gyazo.com/727c97e9cd41910da8612a3d88606807.png)
 
 <a name="procedure-of-withdrawal">
 
-c. Clicking the **Procedure of withdrawal is this >** link  will direct them to the next page. Following that, users will have to choose between leaving **NC** or an "**Advance Withdrawal Procedure**" instead. 
+### Success 
+
+b. Clicking the **Procedure of withdrawal is this >** link  will direct them to the next page. Following that, users will have to choose between leaving **NC** or an "**Advance Withdrawal Procedure**" instead. 
 
 </a>
 
@@ -46,9 +46,7 @@ c. Clicking the **Procedure of withdrawal is this >** link  will direct them to 
 
 ( :email: <u><a href="https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png" target="_blank">Contact Us Here</a></u> )
 
-<br />
-
-d. Choosing the **"Consider a little more"** button returns the user to_ [/mypage](https://i.gyazo.com/e33d7c4d260df09e5d1c56eae72d3c2d.png). Selecting the "**Advance Withdrawal Procedure**" button pops up this message instead.
+c. Choosing the **"Consider a little more"** button returns the user to_ [/mypage](https://i.gyazo.com/e33d7c4d260df09e5d1c56eae72d3c2d.png). Selecting the "**Advance Withdrawal Procedure**" button pops up this message instead.
 
 ![advance withdrawal](https://i.gyazo.com/9598a9e88fc2d2934c14fa9181d13b6f.png)
 
@@ -58,7 +56,7 @@ d. Choosing the **"Consider a little more"** button returns the user to_ [/mypag
 
 > **Table Name:** [users_deactivation_enquates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users-deactivation-enquates) &nbsp; **Column:** `etc_text`
 
-e. Lastly, choosing to withdraw will display this message: 
+d. Lastly, choosing to withdraw will display this message: 
 
 ![complete withdrawal](https://i.gyazo.com/a61be130124fafa96a3503ace74739dd.png)
 
@@ -68,6 +66,16 @@ e. Lastly, choosing to withdraw will display this message:
 
 > **Table Name:** [users_deactivation_enquates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users-deactivation-enquates) &nbsp; **Columns:** `user_id, deactivation_time, deactivation_type, membership_type, 
 etc_text, user_agent`
+
+***
+
+### Fail
+
+Should there are errors/ issues, this would be the display message: 
+
+![account deactivation error](https://gyazo.com/356ed9a84ea0d31220125be83ddf6a8c.png)
+
+> **Controller Name:** `AccountDeactivationController` &nbsp; **Routes:** `/account/deactivation/error`
 
 </a>
 

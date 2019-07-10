@@ -1,10 +1,14 @@
-# FAQ PAGE 
+## FAQ Page 
 
 This page allows students to find Questions and Answers. Unlike with the CS/ Inquiry Page, FAQ's have built-in questions with their corresponding answers, making it easier for students to find out what they're looking for. 
 
 ![faq page](https://gyazo.com/077fcb2a7647605ec080667afa0fd938.png)
 
 > **Controller Name:** `FaqController` 
+
+
+***
+
 
 ### Font Size Change 
 

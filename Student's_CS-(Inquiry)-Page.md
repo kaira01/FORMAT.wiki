@@ -12,9 +12,6 @@
 
 ***
 
-# CS/ Inquiry
-
-
 <a name="inquiries">
 
 ## 1. Inquiries
@@ -33,6 +30,7 @@ This is the contact service/ inquiry page that allows users to raise questions r
 
 - [Retransmission of password is here>](https://github.com/kaira01/FORMAT/wiki/Student's_Login-&-Logout#forgotten-passwords) 
 
+***
 
 ![about registration](https://gyazo.com/32813c1b75bf4573df04fd01a68b8ea1.png)
 

@@ -17,10 +17,6 @@
 
 Students get to view the reviews of teachers, including their individual reviews in everyone's review page. By default, it displays the latest reviews of the current month and year and are arranged in descending order by submission date. 
 
-</a>
-
-![everyone's review](https://gyazo.com/c7831e6141bfc1cb57e404dd5a1195da.png)
-
 > **Controller Name:** `ReviewsController`
 
 > **Table Name:** [users_class_evaluations](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#userclass-evaluation) &nbsp; **Columns:** `id, user_comment, created`
@@ -29,6 +25,9 @@ Students get to view the reviews of teachers, including their individual reviews
 
 > **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; **Columns:** `gender, birthday, birthday_show_flg, gender_show_flg`
 
+![everyone's review](https://gyazo.com/c7831e6141bfc1cb57e404dd5a1195da.png)
+
+</a>
 
 ***
 

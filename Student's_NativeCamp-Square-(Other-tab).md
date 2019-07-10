@@ -13,10 +13,6 @@
 </a>
 
 ***
-# MESSAGE BOARD
-
-**NativeCamp's** message board allows everyone to post a topic and start a conversation with other learners. Accessing the message board is easy. Users only have to visit the 'Native Camp Square' under the "Other" tab and they will be directed to the page. It is also found at the bottom of /mypage in which it takes the form of a banner. 
-
 
 <a name="nc-plaza">
 
@@ -34,8 +30,9 @@ Users must click the **Create New Topic** button when creating a new topic.
 
 - [NativeCamp Plaza Usage Rules](https://gyazo.com/e4b6d3f0dd66eada3481bff9aa7eef05.png)
 
+***
 
-### Adding a New Topic
+**Adding a New Topic**
 
 Clicking the **create** button with a blank entry returns an error message. `"Please enter the content" ("内容を入力してください")`. Once completed and the system found no errors, the create button will open a [dialog box](https://gyazo.com/41e5921c6721b9e6982f6d415f360b62.png) next. 
 
@@ -45,6 +42,7 @@ Clicking the **create** button with a blank entry returns an error message. `"Pl
 
 
 ***
+
 <a name="tcc">
 
 ### Topic & Comment Conditions
@@ -60,8 +58,6 @@ For editing topics, simply selecting the **Edit Topic** link allows users to mak
 <img src ="https://gyazo.com/9db76cdf08aa3eaf8e903eca1b9e3342.png" alt="to comments" width=650 />
 
 > **Controller Name:** `MessageBoardController/detail` &nbsp; **Routes:** `/message-board/detail/*`
-
-***
 
 > **Table Name:** [message_board_votes](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28A-to-M%29/#board-votes) &nbsp; 
 **Columns:** `messageboard_id, vote, user_id, created` 
@@ -102,7 +98,11 @@ Found at the bottom of the message-board, the topic list presents all the topics
 
 **Search Options**
 
-- In order for users to easily navigate through the lengthy topics and find a particular content, both [search bar and sort](https://gyazo.com/537954ea27a932c6c949232fdce80514.png) can be used. Using the right keywords on the search bar display relevant topics. [Example: aaaaa](https://gyazo.com/ef4c2f735a047fcbb827a08258eeafdd.png). The sort option, on the other hand, arranges the list based on condition. [Example: In order of access](https://gyazo.com/6f7a83a5480aa6c562fb45bd48ac9b71.png). 
+- In order for users to easily navigate through the lengthy topics and find a particular content, both [search bar and sort](https://gyazo.com/537954ea27a932c6c949232fdce80514.png) can be used. 
+
+- Using the right keywords on the search bar display relevant topics. [Example: aaaaa](https://gyazo.com/ef4c2f735a047fcbb827a08258eeafdd.png). 
+
+- The sort option, on the other hand, arranges the list based on condition. [Example: In order of access](https://gyazo.com/6f7a83a5480aa6c562fb45bd48ac9b71.png). 
 
 
 <img src="https://gyazo.com/c066634d8d3bd1ce98253e67287081c6.png" alt="topic list" width=650 />

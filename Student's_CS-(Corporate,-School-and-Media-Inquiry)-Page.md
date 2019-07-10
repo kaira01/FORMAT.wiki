@@ -14,8 +14,6 @@
 
 ***
 
-# CORPORATE, SCHOOL AND MEDIA INQUIRY
-
 <a name="corporate-inquiry">
 
 ## 1. Corporate Inquiry 

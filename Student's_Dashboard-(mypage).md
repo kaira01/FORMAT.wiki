@@ -192,9 +192,9 @@ This section covers some recommendations that will help students choose the righ
 
 ![bottom banners](https://gyazo.com/910b913128c86d5eee1d3a6817c3d9d5.png)
 
-- NativeCamp Square goes [here](https://github.com/kaira01/FORMAT/wiki/Student's_NativeCamp-Square-(Other-tab))
+- NativeCamp Square goes [here](https://github.com/kaira01/FORMAT/wiki/Student's_NativeCamp-Square-(Other-tab)#nc-plaza)
 
-- Orientation banner goes [here](https://github.com/kaira01/FORMAT/wiki/Student's_Guidepost-to-Advanced-Campers-(Other-Tab))
+- Orientation banner goes [here](https://github.com/kaira01/FORMAT/wiki/Student's_Guidepost-to-Advanced-Campers-(Other-Tab)#orientation)
 
 <br />
 

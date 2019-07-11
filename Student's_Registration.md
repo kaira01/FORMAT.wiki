@@ -1,3 +1,9 @@
+```
+
+//re-checking this to ensure correct format/ result
+
+```
+
 ***
 <a name="back-to-top">
 
@@ -5,9 +11,21 @@
 
 1. [Create an Account](#create-an-account)
 
+   - [Field Conditions](#field)
+
+   - [Form Validation](#form)
+
 1. [User Information](#user-information)
 
+   - [Field Conditions](#field-user)
+
+   - [Form Validation](#form-user)
+
 1. [Free Trial Registration](#free-trial-registration)
+
+   - [Field Conditions](#field-free)
+
+   - [Form Validation](#form-free)
 
 1. [Notices](#notice)
 
@@ -33,17 +51,19 @@ This form requires users to fill in a valid **`mail address`** and **`password`*
 
 - [About Personal Information Handling](https://gyazo.com/6bce0290700cc4cfb745673221525370.png)
 
+<a name="field">
+
 **Field Conditions**
 
-| Mail Address Conditions  |   Display Messages |
+| Mail Address Conditions  |   Error Messages |
 |---	 |---	|
-|_empty_ | "The format of email address is incorrect or contains invalid characters (double-byte characters cannot be set." ("メールアドレスの形式が正しくないか、使用できない文字が含まれています(全角文字などは設定できません)")|
+|_empty/ incorrect format_ | "The format of email address is incorrect or contains invalid characters (double-byte characters cannot be set." ("メールアドレスの形式が正しくないか、使用できない文字が含まれています(全角文字などは設定できません)")|
 |_invalid format_ | "Incorrect email address format or invalid character is entered." (Full-width characters cannot be entered). ("メールアドレスの形式が正しくないか、使用できない文字が含まれています(全角文字などは設定できません")|
 |_existing account_| "The specified email address is already in use." ("指定されたメールアドレスは既に使用されています。") |
 |_mail add and email add(confirm) does not match_| "Email address (for confirmation) does not match." ("メールアドレス（確認用）が一致しません。") |
 
 
-| Password Conditions  |   Display Messages |
+| Password Conditions  |   Error Messages |
 |---	 |---	|
 |_empty_ | "Please enter your password." ("パスワードを入力してください。")|
 |_password is < 8_ |"Please enter a password between 8 and 16 characters." ( "パスワードは8文字以上16文字以下で入力してください")|
@@ -51,6 +71,97 @@ This form requires users to fill in a valid **`mail address`** and **`password`*
 |_contains special characters_ |"Please enter your password in half-width alphanumeric characters." ("パスワードは半角英数字で入力してください。") |
 |_password(confirm) is empty_ |"Password (for confirmation) is a required item. Please enter. ("パスワード（確認用）は必須項目です。入力してください。")|
 |_password and password(confirm) does not match_| "Passwords do not match." ("パスワードが一致しません。") |
+
+</a>
+
+
+***
+
+<a name="form">
+
+**Form Validations**
+
+1. **`email textbox`** 
+
+    1.1 Required: `YES` 
+
+    1.2 State: `Editable` 
+
+    1.3 Maxlength: `100` 
+
+    1.4 Valid Format: `email@example.com` 
+
+    1.5 Case Sensitive: `NO`
+
+    1.6 Allow copy-paste of data: `YES`
+
+    1.7 should match with email confirm textbox
+
+    1.8 should check for existing account 
+
+1. **`e-mail address (for confirmation) textbox`**
+
+    2.1 Required: `YES` 
+
+    2.2 State: `Editable` 
+
+    2.3 Maxlength: `100`
+
+    2.4 Case Sensitive: `NO`
+
+    2.5 Allow copy-paste of data: `YES`
+
+    2.6 should match with email textbox
+
+1. **`password textbox`** 
+
+    3.1 Required: `YES`
+
+    3.2 State: `Editable`
+
+    3.3 Maxlength: `16` | Minlength: `8`
+
+    3.4 Case-sensitive: `NO`
+
+    3.5 should match with password_confirm textbox
+
+    3.6 Allow copy-paste of data: `YES`
+
+    3.7 input mask: &bull;
+
+1. **`password (for confirmation) textbox`** 
+
+    4.1 Required: `YES`
+
+    4.2 State: `Editable`
+
+    4.3 Maxlength: `16` | Minlength: `8`
+
+    4.4 Case-sensitive: `NO`
+
+    4.5 should match with password textbox
+
+    4.6 Allow copy-paste of data: `YES`
+
+    4.7 input mask: &bull;
+
+1. **`next button`** 
+
+   5.1 Default State: `Enable`
+
+   5.2 Shortcut Key: `None`
+
+   5.3 Allow Duplicate Entries: `No`
+
+   5.4 should contain correct label
+
+   5.5 should contain correct size and color
+
+   5.6 should have correct alignment
+
+   5.7 should redirect to the right page
+
+</a>
 
 </a>
 
@@ -74,13 +185,63 @@ If all fields are correct and there are no error warnings, the second step requi
 
 - [Handling of Personal Information](https://gyazo.com/6bce0290700cc4cfb745673221525370.png) 
 
+<a name= "field-user">
+
 **Field Conditions**
 
-|  Conditions  |   Display Messages |
+|  Conditions  |   Error Messages |
 |---	|---	|
 |_nickname is empty_ | "Nickname is a required item."("ニックネームは必須項目です。") |
 |_nickname contains special character/s_ |"Please enter half-width alphanumeric characters." ("半角英数字でご入力ください。") |
 |_birthdate is empty_ | "Date of birth is a required item."("生年月日は必須項目です。") |
+
+</a>
+
+
+***
+
+<a name="form-user">
+
+**Form Validations**
+
+1. **`nickname textbox`** 
+
+   1.1 Required: `YES`
+
+   1.2 State: `Editable`
+
+   1.3 Maxlength: `50`
+
+   1.4 Allow Numbers and Letters: `YES`
+
+   1.5 Allow Symbols: `NO`
+
+   1.6 Allow copy-paste of data: `YES`
+
+1. **`birthday dropdowns (byear, bmonth and bday)`** 
+
+   2.1 Required: `YES`
+
+   2.2 State: `Editable`
+
+   2.3 Allow Single Selection Only: `YES`
+
+   2.4 should contain correct list of options 
+
+   2.5 should have proper scrollbar implementation 
+
+1. **`gender radiobuttons (male, woman and unspecified)`**
+
+   3.1 Required: `YES` 
+   
+   3.2 State: `Editable`
+
+   3.3 Allow un-select: `YES`
+
+   3.4 Allow Single Selection Only: `YES`
+
+</a>
+
 
 </a>
 
@@ -125,9 +286,11 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
 
 </a>
 
+<a name="field-free">
+
 **Field Conditions**
 
-|  Conditions  |   Display Messages |
+|  Conditions  |   Error Messages |
 |---	|---	|
 |_empty credit card number_ | "Please enter "card number." ("「カード番号」を入力してください。") |
 |_invalid credit card number_ |" Please input "Card number" correctly." ("「カード番号」を正しく入力してください。") |
@@ -135,6 +298,57 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
 |_no selected YEAR_ | "Please enter "expiration date (year)." ("「有効期限(年)」を入力してください。")|
 |_no selected EXPIRATION date MONTH and Year_ | "Please enter "expiration date (year)." ("「有効期限(年)」を入力してください。")|
 |_credit card name is incorrect / empty/ has special chars_ | "Card name incorrect Please enter the name written on the credit card in single-byte alphabets."("カード名義が正しくありません　クレジットカードに記載されている名前を半角英字で入力してください。") |
+
+
+</a>
+
+
+***
+
+<a name="form-free">
+
+
+**Form Validations**
+
+1. **`credit card number textbox`** 
+
+   1.1 Required: `YES`
+
+   1.2 State: `Editable`
+
+   1.3 should display error message for text input 
+   
+   1.4 should check for negative/ zero values
+
+   1.5 should check for decimal place value`
+   
+1. **`dropdowns (expiration date and month)`**
+
+   2.1 Required: `YES`
+
+   2.2 State: `Editable`
+
+   2.3 Allow single selection Only: `YES`
+
+1. **`credit card name textbox`**
+
+   3.1 Required: `YES`
+
+   3.2 State: `Editable`
+
+   3.3 should display error message for invalid characters 
+
+   3.4 Accepts copy-paste of data: `YES`
+
+1. **`checkbox`** 
+
+   4.1 Required: `YES`
+
+   4.2 State: `Editable`
+
+   4.3 allow unselect 
+
+</a>
 
 
 Once all the stages are successfully completed, these welcome messages will soon follow.  

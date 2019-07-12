@@ -192,7 +192,7 @@ If all fields are correct and there are no error warnings, the second step requi
 
    2.6 should display an error message for empty fields 
 
-1. **`gender radiobuttons (male, woman and unspecified)`**
+1. **`gender radio buttons (male, woman and unspecified)`**
 
    3.1 Required: `YES` 
    

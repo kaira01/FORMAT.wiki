@@ -95,7 +95,7 @@ This form requires users to fill in a valid **`mail address`** and **`password`*
 
     3.3 Allow Duplicate Entries: `No`
 
-    3.4 should direct to the next page if all fields are correct  
+    3.4 should redirect to the next page if all fields are correct  
 
 1. **`links`**
 
@@ -103,7 +103,7 @@ This form requires users to fill in a valid **`mail address`** and **`password`*
 
     4.2 should follow consistency on mouseover
 
-    4.3 should direct to the right URL/ screen
+    4.3 should redirect to the right URL/ screen
 
 </a>
 
@@ -206,7 +206,7 @@ If all fields are correct and there are no error warnings, the second step requi
 
    4.2 Clickable: `YES`
 
-   4.3 should direct to the next page if all fields are correct 
+   4.3 should redirect to the next page if all fields are correct 
 
 1. **`links`**
 
@@ -214,7 +214,7 @@ If all fields are correct and there are no error warnings, the second step requi
 
     5.2 should follow consistency on mouseover
 
-    5.3 should direct to the right URL/ screen
+    5.3 should redirect to the right URL/ screen
 
 
 </a>
@@ -346,7 +346,7 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
 
    5.2 Clickable: `YES`
 
-   5.3 should direct to the next page if all fields are correct 
+   5.3 should redirect to the next page if all fields are correct 
 
 1. **`links`**
 
@@ -354,7 +354,7 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
 
     6.2 should follow consistency on mouseover
 
-    6.3 should direct to the right URL/ screen
+    6.3 should redirect to the right URL/ screen
 
 </a>
 

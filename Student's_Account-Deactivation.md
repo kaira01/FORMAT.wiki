@@ -6,6 +6,8 @@
 
 1. [Steps on Withdrawing Account](#account-deactivation)
 
+   - [Form Validation](#form)
+
 1. [Account Deactivation-Campaign](#deactivation-campaign)
 
 1. [Membership Type after Deactivation](#deactivation-type)
@@ -24,7 +26,7 @@ a. There are two ways for users to access the account deactivation page:
 
 - First, users can visit the User Setting under the **"Configuration"** tab or;
 
-- click their image found at the upper right side of the page, sitting next to the word top
+- click their image found at the upper right side of the page, next to the word top
 
 ![procedure of withdrawal](https://i.gyazo.com/727c97e9cd41910da8612a3d88606807.png)
 
@@ -69,7 +71,7 @@ etc_text, user_agent`
 
 ***
 
-### Fail
+**Fail**
 
 Should there are errors/ issues, this would be the display message: 
 

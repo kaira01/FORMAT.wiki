@@ -37,7 +37,7 @@ This form requires users to fill in a valid **`mail address`** and **`password`*
 
 > **Controller Name:** `RegisterController/create_account` &nbsp; **Routes:**`/register`
 
-> **Table:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) &nbsp; **Columns:** `email, password, monthly_payment, api_token`
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) &nbsp; **Columns:** `email, password, monthly_payment, api_token`
 
 **Page Links**
 

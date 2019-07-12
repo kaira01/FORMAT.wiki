@@ -6,7 +6,15 @@
 
 1. [Re-registration](#re-registration)
 
+   - [Form Validation](#form)
+
+   - [Error Messages](#error)
+
 1. [Re-registration Credit Cards](#re-registration-cards)
+
+   - [Form Validation](#form-cards)
+
+   - [Error Messages](#error-cards)
 
 </a>
 
@@ -30,9 +38,87 @@ The re-registration or re-enrollment page allows deactivated/ withdrawn **Native
 
 - [Native Camp Members Support Center](https://gyazo.com/a2475f49dd7b1d8bbe3d33e87e9e1f79.png)
 
-**Field Conditions**
+***
 
-|  Mail Address Conditions  |   Display Messages |
+For the re-registration process, the users have to complete the reinstatement procedure to complete their account settings: 
+
+<img src="https://i.gyazo.com/91503912fe4c2aac2450256d9424d302.png" alt="reinstatement" width=600 height=450 />
+
+> **Controller Name:** `PaymentController/payment_credit_charge`
+
+> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#z-paymentfull-logs) &nbsp; **Columns:** `ip, telno, money`
+
+***
+
+<a name="form">
+
+**Form Validation**
+
+1. **`mail address textbox`** 
+
+   1.1 Required: `YES`
+
+   1.2 State: `Editable`
+
+   1.3 Maxlength: `100`
+
+   1.4 Valid format: `email@example.com`
+
+   1.5 Allow copy-paste of data: YES
+
+   1.6 Case sensitive: NO
+
+   1.7 should display error messages for invalid, incorrect and empty input
+
+1. **`password textbox`** 
+
+   2.1 Required: `YES`
+
+   2.2 State: `Editable`
+
+   2.3 Input Mask: •
+
+   2.4 should display error messages for invalid, incorrect and empty input
+
+1. **`button`** 
+   
+   3.1 Default State: Enabled
+
+   3.2 Clickable: YES
+
+   3.3 Allow shortcut key: NO
+
+   3.4 should direct to the right pages
+  
+1. **`links`** 
+
+   4.1 Allow opening to new tab: NO
+
+   4.2 should follow consistency on mouseover
+
+   4.3 should direct to the right URL/ screen
+
+1. **`radio buttons`**
+
+   5.1 Required: `YES`
+
+   5.2 State: Editable
+
+   5.3 Allow un-select: YES
+
+   5.4 Allow Single Selection ONLY: YES
+
+   5.5 Default value: `Registered credit card`
+
+</a>
+
+***
+
+<a name="error">
+
+**Error Messages**
+
+|  Mail Address Conditions  |   Error Messages |
 |---	|---	|
 |_empty field_ | "Please fill out this field." |
 |_incomplete_ |" Please enter a part following “@”. **_`<value>`_** is incomplete." |
@@ -45,16 +131,7 @@ The re-registration or re-enrollment page allows deactivated/ withdrawn **Native
 |_empty field_ | "Please fill out this field." |
 |_contains wrong/ special character(s)_ |" Password is incorrect." ("パスワードが正しくありません。")|
 
-
-***
-
-For the re-registration process, the users have to complete the reinstatement procedure to complete their account settings: 
-
-<img src="https://i.gyazo.com/91503912fe4c2aac2450256d9424d302.png" alt="reinstatement" width=600 height=450 />
-
-> **Controller Name:** `PaymentController/payment_credit_charge`
-
-> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#z-paymentfull-logs) &nbsp; **Columns:** `ip, telno, money`
+</a>
 
 </a>
 
@@ -75,9 +152,9 @@ There are two (2) kinds of credit card for the re-enrolled users: **(Registered 
 
 > **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#z-paymentfull-logs) &nbsp; **Columns:** `cardnumber`
 
-<br />
+***
 
-### Success 
+**Success**
 
 If the card is not a fail one, a Welcome Back message to the re-enrolled users will be on display next. 
 
@@ -87,13 +164,15 @@ If the card is not a fail one, a Welcome Back message to the re-enrolled users w
 
 
 ***
-### Fail
+**Fail**
 
 However, when it's a fail card, this would be the expected display: 
 
 <img src ="https://gyazo.com/7630ee8fdada5d0d40580bcc4e6a6133.png" alt="fail card" width=600 />
 
 > **Controller Name:** `PlanController/plan_list`
+
+***
 
 Proceeding will open a new page that will let the users choose between registration or stopping the billing. 
 
@@ -137,32 +216,13 @@ Changing the current credit card into a new one requires a new entry of card num
 
 **Tooltip info**
 
-<a name="tooltip2">
+<a name="">
 
 - :closed_lock_with_key: [Information is protected](#tooltip2/ "We are protecting personal information with SSL encryption technology. Your entry will be sent securely through the encryption process. ※ There is no concern that a third party can steal the information.") (hovering on this link opens the value of the tooltip.) 
 
 </a>
 
-**Field Conditions**
-
-|  Conditions|  Display Messages |
-|:---:	|---  |
-|_empty credit card number_ | "Please enter "card number." ("「カード番号」を入力してください。") |
-|_invalid credit card number_ |" Please input "Card number" correctly." ("「カード番号」を正しく入力してください。") |
-|_no selected EXPIRATION date MONTH_ | "Please enter "expiration date (month)." ("「有効期限(月)」を入力してください。")|
-|_no selected YEAR for expiration date_ | "Please enter "expiration date (year)." ("「有効期限(年)」を入力してください。")|
-|_no selected EXPIRATION date MONTH and YEAR_ | "Please enter "expiration date (year)." ("「有効期限(年)」を入力してください。")|
-|_credit card name is incorrect / empty/ has special chars_ | "Card name incorrect Please enter the name written on the credit card in single-byte alphabets."("カード名義が正しくありません　クレジットカードに記載されている名前を半角英字で入力してください。") |
-
-| Other Conditions|  Display Messages |
-|:---:	|---  |
-|Failure Order| "Error:Payment Failure" ("Error:決済失敗")|
-|Under Maintenance|"Error:Under Maintenance" ("Error:メンテナンス中")|
-|Connection Error |"Error : Connect Error"|
-|CardNumber Error|"Error:Card number incorrect Please enter in single-byte numbers. The hyphen (-) is not necessary." ("Error : カード番号が正しくありません　半角数字で入力してください。ハイフン(-)は必要ありません。")|
-|TelNo Error|"Error:The phone number is incorrect Please enter in single-byte numbers. The hyphen (-) is not necessary." ("Error : 電話番号が正しくありません　半角数字で入力してください。ハイフン(-)は必要ありません。")|
-|Username Error|"Error:Please enter your name as it appears on your credit card." ("Error:クレジットカードに記載されている名前を半角英字で入力してください。")|
-|Invalid IP client| "Error:Payment failure" ("Error : 決済失敗")|
+***
 
 Enrolling for a new credit card follows the same procedures as the registered credit card. Users can confirm the details before they will receive a welcome back message. 
 
@@ -176,6 +236,74 @@ Enrolling for a new credit card follows the same procedures as the registered cr
 
 > **Controller Name:** `PaymentController/payment_credit_change_complete`
 
+
+***
+
+<a name="form-cards">
+
+**Form Validation**
+
+1. **`credit card number textbox`**
+
+    1.1 Required: YES
+
+    1.2 State: Editable
+
+    1.3 Allow copy-paste of data: YES
+
+    1.4 should display error messages for invalid, incorrect and empty input
+
+1. **`dropdowns (expiration date and month)`**
+
+    2.1 Required: YES
+
+    2.2 State: Editable
+ 
+    2.3 Allow single selection ONLY: YES
+
+    2.4 should display an error message for empty fields
+
+1. **`credit card name textbox`**
+
+    3.1 Required: YES
+
+    3.2 State: Editable
+
+    3.3 Accepts copy-paste of data: YES
+
+    3.4 should display error message for invalid, incorrect and empty input
+
+1. **`buttons`**
+   
+    5.1 Default State: Enabled
+
+    5.2 Clickable: YES
+  
+    5.3 should direct to the next page if all fields are correct, else error messages are returned 
+
+</a>
+
+*** 
+<a name="error-cards">
+
+**Error Messages**
+
+|  Conditions|  Error Messages |
+|:---:	|---  |
+|_empty credit card number_ | "Please enter "card number." ("「カード番号」を入力してください。") |
+|_invalid credit card number_ |" Please input "Card number" correctly." ("「カード番号」を正しく入力してください。") |
+|_no selected EXPIRATION date MONTH_ | "Please enter "expiration date (month)." ("「有効期限(月)」を入力してください。")|
+|_no selected YEAR for expiration date_ | "Please enter "expiration date (year)." ("「有効期限(年)」を入力してください。")|
+|_no selected EXPIRATION date MONTH and YEAR_ | "Please enter "expiration date (year)." ("「有効期限(年)」を入力してください。")|
+|_credit card name is incorrect / empty/ has special chars_ | "Card name incorrect Please enter the name written on the credit card in single-byte alphabets."("カード名義が正しくありません　クレジットカードに記載されている名前を半角英字で入力してください。") |
+|Failure Order| "Error:Payment Failure" ("Error:決済失敗")|
+|Under Maintenance|"Error:Under Maintenance" ("Error:メンテナンス中")|
+|Connection Error |"Error : Connect Error"|
+|TelNo Error|"Error:The phone number is incorrect Please enter in single-byte numbers. The hyphen (-) is not necessary." ("Error : 電話番号が正しくありません　半角数字で入力してください。ハイフン(-)は必要ありません。")|
+|Invalid IP client| "Error:Payment failure" ("Error : 決済失敗")|
+
+</a>
+
 </a>
 
 <br />
@@ -183,3 +311,4 @@ Enrolling for a new credit card follows the same procedures as the registered cr
 [Back to TOP](#reregister-top)
 
 ***
+

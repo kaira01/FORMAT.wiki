@@ -88,7 +88,7 @@ For the re-registration process, the users have to complete the reinstatement pr
 
    3.3 Allow shortcut key: NO
 
-   3.4 should direct to the right pages
+   3.4 should redirect to the right pages
   
 1. **`links`** 
 
@@ -96,7 +96,7 @@ For the re-registration process, the users have to complete the reinstatement pr
 
    4.2 should follow consistency on mouseover
 
-   4.3 should direct to the right URL/ screen
+   4.3 should redirect to the right URL/ screen
 
 1. **`radio buttons`**
 
@@ -279,7 +279,7 @@ Enrolling for a new credit card follows the same procedures as the registered cr
 
     5.2 Clickable: YES
   
-    5.3 should direct to the next page if all fields are correct, else error messages are returned 
+    5.3 should redirect to the next page if all fields are correct, else error messages are returned 
 
 </a>
 

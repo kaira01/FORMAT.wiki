@@ -1,9 +1,3 @@
-```
-
-//re-checking this to ensure correct format/ result
-
-```
-
 ***
 <a name="back-to-top">
 
@@ -11,21 +5,21 @@
 
 1. [Create an Account](#create-an-account)
 
-   - [Field Conditions](#field)
-
    - [Form Validation](#form)
+
+   - [Error Messages](#error)
 
 1. [User Information](#user-information)
 
-   - [Field Conditions](#field-user)
-
    - [Form Validation](#form-user)
+
+   - [Error Messages](#error-user)
 
 1. [Free Trial Registration](#free-trial-registration)
 
-   - [Field Conditions](#field-free)
-
    - [Form Validation](#form-free)
+
+   - [Error Messages](#error-free)
 
 1. [Notices](#notice)
 
@@ -43,7 +37,7 @@ This form requires users to fill in a valid **`mail address`** and **`password`*
 
 > **Controller Name:** `RegisterController/create_account` &nbsp; **Routes:**`/register`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) &nbsp; **Columns:** `email, password, monthly_payment, api_token`
+> **Table:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) &nbsp; **Columns:** `email, password, monthly_payment, api_token`
 
 **Page Links**
 
@@ -51,9 +45,67 @@ This form requires users to fill in a valid **`mail address`** and **`password`*
 
 - [About Personal Information Handling](https://gyazo.com/6bce0290700cc4cfb745673221525370.png)
 
-<a name="field">
+***
 
-**Field Conditions**
+<a name="form">
+
+**Form Validation**
+
+1. **`email & e-mail address (for confirmation)textbox`** 
+
+    1.1 Required: `YES` 
+
+    1.2 State: `Editable` 
+
+    1.3 Maxlength: `100` 
+
+    1.4 Valid Format: `email@example.com` 
+
+    1.5 Case Sensitive: `NO`
+
+    1.6 Allow copy-paste of data: `YES`
+
+    1.7 email and email confirm textbox must match 
+
+    1.8 should check for existing account (email textbox ONLY)
+
+    1.9 should display error messages for invalid, empty and incorrect input 
+
+1. **`password & password (for confirmation) textbox`** 
+
+    2.1 Required: `YES`
+
+    2.2 State: `Editable`
+
+    2.3 Maxlength: `16` | Minlength: `8`
+
+    2.4 Case-sensitive: `NO`
+
+    2.5 password and password_confirm textbox must match 
+
+    2.6 Allow copy-paste of data: `YES`
+
+    2.7 input mask: &bull;
+
+    2.8 should display error messages for invalid, empty and incorrect input 
+
+1. **`next button`** 
+
+    3.1 Default State: `Enable`
+
+    3.2 Shortcut Key: `None`
+
+    3.3 Allow Duplicate Entries: `No`
+
+    3.4 should direct to the next page if all fields are correct  
+
+</a>
+
+***
+
+<a name="error">
+
+**Error Messages**
 
 | Mail Address Conditions  |   Error Messages |
 |---	 |---	|
@@ -71,95 +123,6 @@ This form requires users to fill in a valid **`mail address`** and **`password`*
 |_contains special characters_ |"Please enter your password in half-width alphanumeric characters." ("パスワードは半角英数字で入力してください。") |
 |_password(confirm) is empty_ |"Password (for confirmation) is a required item. Please enter. ("パスワード（確認用）は必須項目です。入力してください。")|
 |_password and password(confirm) does not match_| "Passwords do not match." ("パスワードが一致しません。") |
-
-</a>
-
-
-***
-
-<a name="form">
-
-**Form Validations**
-
-1. **`email textbox`** 
-
-    1.1 Required: `YES` 
-
-    1.2 State: `Editable` 
-
-    1.3 Maxlength: `100` 
-
-    1.4 Valid Format: `email@example.com` 
-
-    1.5 Case Sensitive: `NO`
-
-    1.6 Allow copy-paste of data: `YES`
-
-    1.7 should match with email confirm textbox
-
-    1.8 should check for existing account 
-
-1. **`e-mail address (for confirmation) textbox`**
-
-    2.1 Required: `YES` 
-
-    2.2 State: `Editable` 
-
-    2.3 Maxlength: `100`
-
-    2.4 Case Sensitive: `NO`
-
-    2.5 Allow copy-paste of data: `YES`
-
-    2.6 should match with email textbox
-
-1. **`password textbox`** 
-
-    3.1 Required: `YES`
-
-    3.2 State: `Editable`
-
-    3.3 Maxlength: `16` | Minlength: `8`
-
-    3.4 Case-sensitive: `NO`
-
-    3.5 should match with password_confirm textbox
-
-    3.6 Allow copy-paste of data: `YES`
-
-    3.7 input mask: &bull;
-
-1. **`password (for confirmation) textbox`** 
-
-    4.1 Required: `YES`
-
-    4.2 State: `Editable`
-
-    4.3 Maxlength: `16` | Minlength: `8`
-
-    4.4 Case-sensitive: `NO`
-
-    4.5 should match with password textbox
-
-    4.6 Allow copy-paste of data: `YES`
-
-    4.7 input mask: &bull;
-
-1. **`next button`** 
-
-   5.1 Default State: `Enable`
-
-   5.2 Shortcut Key: `None`
-
-   5.3 Allow Duplicate Entries: `No`
-
-   5.4 should contain correct label
-
-   5.5 should contain correct size and color
-
-   5.6 should have correct alignment
-
-   5.7 should redirect to the right page
 
 </a>
 
@@ -185,24 +148,11 @@ If all fields are correct and there are no error warnings, the second step requi
 
 - [Handling of Personal Information](https://gyazo.com/6bce0290700cc4cfb745673221525370.png) 
 
-<a name= "field-user">
-
-**Field Conditions**
-
-|  Conditions  |   Error Messages |
-|---	|---	|
-|_nickname is empty_ | "Nickname is a required item."("ニックネームは必須項目です。") |
-|_nickname contains special character/s_ |"Please enter half-width alphanumeric characters." ("半角英数字でご入力ください。") |
-|_birthdate is empty_ | "Date of birth is a required item."("生年月日は必須項目です。") |
-
-</a>
-
-
 ***
 
 <a name="form-user">
 
-**Form Validations**
+**Form Validation**
 
 1. **`nickname textbox`** 
 
@@ -218,17 +168,21 @@ If all fields are correct and there are no error warnings, the second step requi
 
    1.6 Allow copy-paste of data: `YES`
 
+   1.7 should display error messages for invalid, empty and incorrect input 
+
 1. **`birthday dropdowns (byear, bmonth and bday)`** 
 
    2.1 Required: `YES`
 
    2.2 State: `Editable`
 
-   2.3 Allow Single Selection Only: `YES`
+   2.3 Allow Single Selection ONLY: `YES`
 
    2.4 should contain correct list of options 
 
    2.5 should have proper scrollbar implementation 
+
+   2.6 should display an error message for empty fields 
 
 1. **`gender radiobuttons (male, woman and unspecified)`**
 
@@ -238,13 +192,34 @@ If all fields are correct and there are no error warnings, the second step requi
 
    3.3 Allow un-select: `YES`
 
-   3.4 Allow Single Selection Only: `YES`
+   3.4 Allow Single Selection ONLY: `YES`
+
+1. **`next button`**
+
+   4.1 Default State: `Enabled`
+
+   4.2 Clickable: `YES`
+
+   4.3 should direct to the next page if all fields are correct 
 
 </a>
 
 
+*** 
+
+<a name= "error-user">
+
+**Error Messages**
+
+|  Conditions  |   Error Messages |
+|---	|---	|
+|_nickname is empty_ | "Nickname is a required item."("ニックネームは必須項目です。") |
+|_nickname contains special character/s_ |"Please enter half-width alphanumeric characters." ("半角英数字でご入力ください。") |
+|_birthdate is empty_ | "Date of birth is a required item."("生年月日は必須項目です。") |
+
 </a>
 
+</a>
 
 ***
 
@@ -278,7 +253,7 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
 
 **Tooltip and Checkbox:**
 
-- - [x] **I agree** ( by ticking this, the user can continue on the next page and can avail of 7 days free trial. 
+- - [x] **I agree** ( by clicking this, the user can continue on the next page and can avail of 7 days free trial. 
 
 <a name="tooltip1">
 
@@ -286,9 +261,85 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
 
 </a>
 
-<a name="field-free">
+*** 
 
-**Field Conditions**
+<a name="form-free">
+
+**Form Validation**
+
+1. **`next button`**
+
+   1.1 Default State: `Enabled`
+
+   1.2 Clickable: `YES`
+
+   1.3 should open a form for entering credit card information 
+
+1. **`return button`** 
+
+   2.1 Default State: `Enabled`
+
+   2.2 Clickable: `YES`
+
+   2.3 should return the page to its initial view 
+
+**
+
+1. **`credit card number textbox`** 
+
+   1.1 Required: `YES`
+
+   1.2 State: `Editable`
+
+   1.3 Allow copy-paste of data: `YES`
+
+   1.4 should display error messages for invalid, incorrect and empty input 
+    
+1. **`dropdowns (expiration date and month)`**
+
+   2.1 Required: `YES`
+
+   2.2 State: `Editable`
+
+   2.3 Allow single selection ONLY: `YES`
+
+   2.4 should display an error message for empty fields 
+
+1. **`credit card name textbox`**
+
+   3.1 Required: `YES`
+
+   3.2 State: `Editable`
+
+   3.3 Accepts copy-paste of data: `YES`
+
+   3.4 should display error message for invalid, incorrect and empty input 
+
+1. **`checkbox`** 
+
+   4.1 Required: `YES`
+
+   4.2 State: `Editable`
+
+   4.3 Allow un-select: `YES`
+
+   4.4 should display an error message if not clicked 
+
+1. **`Register for a free 7 day trial button`**
+
+   5.1 Default State: `Enabled`
+
+   5.2 Clickable: `YES`
+
+   5.3 should direct to the next page if all fields are correct 
+
+</a>
+
+***
+
+<a name="error-free">
+
+**Error Messages**
 
 |  Conditions  |   Error Messages |
 |---	|---	|
@@ -304,52 +355,6 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
 
 
 ***
-
-<a name="form-free">
-
-
-**Form Validations**
-
-1. **`credit card number textbox`** 
-
-   1.1 Required: `YES`
-
-   1.2 State: `Editable`
-
-   1.3 should display error message for text input 
-   
-   1.4 should check for negative/ zero values
-
-   1.5 should check for decimal place value`
-   
-1. **`dropdowns (expiration date and month)`**
-
-   2.1 Required: `YES`
-
-   2.2 State: `Editable`
-
-   2.3 Allow single selection Only: `YES`
-
-1. **`credit card name textbox`**
-
-   3.1 Required: `YES`
-
-   3.2 State: `Editable`
-
-   3.3 should display error message for invalid characters 
-
-   3.4 Accepts copy-paste of data: `YES`
-
-1. **`checkbox`** 
-
-   4.1 Required: `YES`
-
-   4.2 State: `Editable`
-
-   4.3 allow unselect 
-
-</a>
-
 
 Once all the stages are successfully completed, these welcome messages will soon follow.  
 

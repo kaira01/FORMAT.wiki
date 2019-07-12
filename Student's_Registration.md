@@ -77,17 +77,15 @@ This form requires users to fill in a valid **`mail address`** and **`password`*
 
     2.2 State: `Editable`
 
-    2.3 Maxlength: `16` | Minlength: `8`
+    2.3 Case-sensitive: `NO`
 
-    2.4 Case-sensitive: `NO`
+    2.4 password and password_confirm textbox must match 
 
-    2.5 password and password_confirm textbox must match 
+    2.5 Allow copy-paste of data: `YES`
 
-    2.6 Allow copy-paste of data: `YES`
+    2.6 input mask: &bull;
 
-    2.7 input mask: &bull;
-
-    2.8 should display error messages for invalid, empty and incorrect input 
+    2.7 should display error messages for invalid, empty and incorrect input 
 
 1. **`next button`** 
 

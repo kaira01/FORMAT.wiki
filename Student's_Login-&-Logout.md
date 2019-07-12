@@ -44,7 +44,7 @@ This is the main login page form which will ask a user for a registered mail add
 
 **Buttons and Features**
 
-- **7 days free trial is here** button will direct a user to the [Registration Page.](https://github.com/kaira01/FORMAT/wiki/Student's_Registration)
+- **7 days free trial is here** button will redirect a user to the [Registration Page.](https://github.com/kaira01/FORMAT/wiki/Student's_Registration)
 
 - - [x] **login automatically from now** on allows the system to remember the user's credentials whereas it won't do anything when it's not ticked. 
 
@@ -91,7 +91,7 @@ This is the main login page form which will ask a user for a registered mail add
 
    3.3 Allow 'Enter' shortcut key: `YES` (for login button ONLY)
 
-   3.4 should direct to the right pages 
+   3.4 should redirect to the right pages 
 
    3.5 Allow opening to new tab: `YES` (for app store and google play buttons ONLY)
 
@@ -111,7 +111,7 @@ This is the main login page form which will ask a user for a registered mail add
 
    5.2 should follow consistency on mouseover 
 
-   5.3 should direct to the right URL/ screen
+   5.3 should redirect to the right URL/ screen
 
 </a>
 
@@ -210,7 +210,7 @@ An activation link is sent on the enrolled email address of users which needs to
 
     3.3 Allow shortcut key: `NO`
 
-    3.4 should direct to the right pages 
+    3.4 should redirect to the right pages 
 
     3.5 should display error messages for invalid, incorrect and empty input (for save button ONLY)
 
@@ -220,7 +220,7 @@ An activation link is sent on the enrolled email address of users which needs to
 
     4.2 should follow consistency on mouseover 
 
-    4.3 should direct to the right URL/ screen
+    4.3 should redirect to the right URL/ screen
 
 </a>
 
@@ -250,7 +250,7 @@ An activation link is sent on the enrolled email address of users which needs to
 
 ## 3. Forgot Mail Address
 
-Clicking the **※ If you have forgotten your e-mail address, please contact us from here.** link will open the cs page. Choosing any of the links will direct the users to a new page which will prompt them to write their concerns. [Example: About registration](https://i.gyazo.com/f3d0b7e62fb319a4eed531b504dc3b6c.png).  
+Clicking the **※ If you have forgotten your e-mail address, please contact us from here.** link will open the cs page. Choosing any of the links will redirect the users to a new page which will prompt them to write their concerns. [Example: About registration](https://i.gyazo.com/f3d0b7e62fb319a4eed531b504dc3b6c.png).  
 
 ![cs](https://i.gyazo.com/1de369ecbec68bfc66a2d3a0bdae824d.png)
 
@@ -267,7 +267,7 @@ Clicking the **※ If you have forgotten your e-mail address, please contact us 
 
    1.2 should follow consistency on mouseover 
 
-   1.3 should direct to the right URL/ screen
+   1.3 should redirect to the right URL/ screen
 
 1. **`button`** 
 
@@ -277,7 +277,7 @@ Clicking the **※ If you have forgotten your e-mail address, please contact us 
 
    2.3 Allow shortcut key: `NO`
 
-   2.4 should direct to the right pages
+   2.4 should redirect to the right pages
 
    2.5 Allow opening to new tab: `YES`
 

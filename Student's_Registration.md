@@ -99,6 +99,14 @@ This form requires users to fill in a valid **`mail address`** and **`password`*
 
     3.4 should direct to the next page if all fields are correct  
 
+1. **`links`**
+
+    4.1  Allow opening to new tab: `YES`
+
+    4.2 should follow consistency on mouseover
+
+    4.3 should direct to the right URL/ screen
+
 </a>
 
 ***
@@ -201,6 +209,15 @@ If all fields are correct and there are no error warnings, the second step requi
    4.2 Clickable: `YES`
 
    4.3 should direct to the next page if all fields are correct 
+
+1. **`links`**
+
+    5.1  Allow opening to new tab: `YES`
+
+    5.2 should follow consistency on mouseover
+
+    5.3 should direct to the right URL/ screen
+
 
 </a>
 
@@ -332,6 +349,14 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
    5.2 Clickable: `YES`
 
    5.3 should direct to the next page if all fields are correct 
+
+1. **`links`**
+
+    6.1  Allow opening to new tab: `YES`
+
+    6.2 should follow consistency on mouseover
+
+    6.3 should direct to the right URL/ screen
 
 </a>
 

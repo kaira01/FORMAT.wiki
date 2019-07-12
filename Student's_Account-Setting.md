@@ -5,7 +5,6 @@
 
 ```
 
-
 ***
 
 <a name="back-to-top">
@@ -16,8 +15,8 @@
  
  - [Change Image](#change-image) 
  - [Nickname Change](#nickname-change)
- - [E-mail Address Change](#email-change)
- - [Change Password](#change-pass)
+ - [E-mail Address Change](https://github.com/kaira01/FORMAT/wiki/Student's_Email-Address-Change)
+ - [Change Password](https://github.com/kaira01/FORMAT/wiki/Student's_Change-Password)
  - [Credit Information Change](#credit-info-change)
  - [Add a Coin](#add-coin)
  - [Usage Details (Web Receipt Issued)](#usage-details)
@@ -96,78 +95,9 @@ Users are allowed to update/ change/ add information on the respective fields an
 - With that said, a link is available which will direct the user to the [Member Information Page Inquiry](https://gyazo.com/f73f31777be5ba12bb5a9c611e3f5422.png). Click [here](https://github.com/kaira01/FORMAT/wiki/Student's-CS-(Inquiry)-Page) for more information about CS/ INQUIRY.
 
 </a>
-<br />
 
 ***
-<a name="email-change">
 
-**E-mail Address Change**
-
-- For **email address change**, it is important to understand and follow the steps correctly. Not to mention the fields have certain conditions which will display error messages for any invalid inputs. 
-
-- LINKS: [Native Camp Members Support Center](https://gyazo.com/e648a9156525e03650853f050796dbb1.png) , [Questions](https://gyazo.com/e648a9156525e03650853f050796dbb1.png)
-
-![Email address change](https://gyazo.com/b282c5324bcc3babc8dd2cf7ddcd04f2.png) 
-
-> **Controller Name:** `AccountController/changeEmail &nbsp; **Routes:** `/account/change-email`
-
-> **Table Name:** [users_email_confirms](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#email-confirm) **Columns:** `user_id, hash`  
-
-|Conditions| Display Messages |
-|:---:|--- |
-|_empty fields_| "Please fill out this field"|
-|_existing new mail address(新しいメールアドレス) and re-enter new email add(新しいメールアドレスを再入力)_|"The entered email address can not be used. If you have any questions please contact us. Your new email address is incorrect. The specified email address is already in use." ("入力されたメールアドレスは使用できません。ご不明点はお問い合わせよりご連絡ください。新しいメールアドレスが違います。The specified email address is already in use")|
-|_current email address is used_| "The specified email address is already in use. Contact us via e-mail if you have any questions. ("ご不明点はお問い合わせよりご連絡ください。)"|
-|_lack an '@' operator_|"Please include an '@' in the email address. `<value>` is missing an '@'"|
-|_contains special characters_| "Please enter a part followed by 'a'. `<value>` is incomplete"|
-|_mismatch fields_|"Your new email address is incorrect." ("新しいメールアドレスが違います。")|
-
-<br />
-
-- If the user completes the process (and there are no error warnings at all), a display message is printed. `"An email has been sent to the new address.The change is complete when you access from the URL described in the email." ("新しいアドレス宛にメールを送信しました。メール内に記載されたURLからアクセスしていただくと変更が完了となります。")`
-
-- And clicking the e-mail address authentication URL on their email address will direct them here. Unless the link is clicked and the process is completed, the registered email will remain. 
-
-- **Additional Note:** For added security protection, the authentication email expires within an hour. Performing changes onward will do nothing, so repetition of the whole process is very likely.
-
-![change add complete](https://gyazo.com/13477d421583c89cae34bb083c8f6736.png)
-
-> **Controller Name:** `AccountController/changeEmailComplete `&nbsp; **Routes:** `/account/change-email/complete`
-
-</a>
-
-<br />
-
-***
-<a name="change-pass">
-
-**Change Password**
-
-- In order to completely **change password**, conditions are set and must be strictly followed. For users who've forgot their password, they can click the [link](http://faq.nativecamp.net/print/faq/3791) that will direct them to a new page. 
-
-![change password](https://gyazo.com/08bbfbe7b87aa4edcabb08db3c871a1c.png)
-
-> **Controller Name:** `AccountController/changePass ` &nbsp; **Routes:** `/account/change-pass`
-
-|Conditions| Display Messages |
-|:---:|--- |
-|_empty fields_| "Please fill out this field"|
-|_different current password_|"The current password is different." ("現在のパスワードがちがいます。")|
-|_mismatch fields_| "Passwords do not match."|
-|_invalid inputs_| "A new password is required with 8-16 characters. A new password (confirmation) is required with 8-16 characters."|
-
-<br />
-
-If successful, a password complete dialog box will open. But if not, users can expect for one or more of the display messages above. 
-
-![change password complete](https://gyazo.com/73bf083e2ad34c83f403c128bb33976e.png)
-
-> **Controller Name:** `AccountController/changePassComplete `&nbsp; **Routes:** `/account/change-pass/complete`
-
-</a>
-<br />
-
-***
 <a name="credit-info-change">
 
 **Credit Information Change**

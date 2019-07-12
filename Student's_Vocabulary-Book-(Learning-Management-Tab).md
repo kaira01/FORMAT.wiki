@@ -1,3 +1,7 @@
+```
+//allow numbers but no display
+
+```
 ## Vocabulary Book 
 
 Allows users to **`register`**, **`update`** and **`delete`** words and their corresponding meanings  
@@ -8,43 +12,44 @@ Allows users to **`register`**, **`update`** and **`delete`** words and their co
 
 > **Table Name:** [lesson_words](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28A-to-M%29/#lesson-words) &nbsp; **Columns:** `user_id, words, meaning`
 
-**Field Conditions** 
 
-|Conditions|Display Messages|
-|:---:|:---:|
-|_empty fields_|"english.fdc-inc.com says Please enter a word" ("english.fdc-inc.com says 単語を入力してください。")|
-|_empty meaning field_|"english.fdc-inc.com says Please enter the meaning of the word." ("english.fdc-inc.com says 単語の意味を入力してください。")|
-|_duplicate data_|"english.fdc-inc.com says The word is already registered." ("english.fdc-inc.com says その単語は既に登録されています。)|
-|_deleting a word and its meaning_|"english.fdc-inc.com says Are you sure you want to delete it?" ("english.fdc-inc.com says 本当に削除してよろしいですか？" |
+***
 
+**Form Validation**
 
-**Functionalities** 
+1. **`textboxes`** 
+  
+   1.1 Required: `YES`
+
+   1.2 State: Editable
+
+   1.3 Allow copy-paste of data: `YES`
+  
+   1.4 Allow numbers and letters: `YES`
+
+   1.5 Allow symbols: `YES`
+
+1. **`labels`** 
+
+   2.1 
+
+1. **`buttons`** 
+
+1. **`Page`**
 
 - page limit is 5 
 
-- words are arranged and displayed in ascending order  
- 
-***
-
-### Adding a Word 
-
-**`Registration`** button is used for registering a word. Should there are no errors, the words + meanings will be displayed in the vocabulary list 
-
-![add word](https://gyazo.com/bfa680f3ec6a336c7a64f1a142a3f48a.png)
+- Words are arranged in Ascending Order 
 
 ***
 
-### Updating a Word 
+**Error Messages** 
 
-Updates the meaning of a word 
-
-[![update word](https://i.gyazo.com/7df8f07a851ea4544d687247905e9255.gif)](https://gyazo.com/7df8f07a851ea4544d687247905e9255)
-
-***
-
-### Deleting a Word 
-
-Choosing **`delete`** removes the word on the vocabulary list 
-
-
+|Conditions|Error Messages|
+|:---:|:---:|
+|_empty fields_|"english.fdc-inc.com says Please enter a word" ("english.fdc-inc.com says 単語を入力してください。")|
+|_empty meaning field_|"english.fdc-inc.com says Please enter the meaning of the word." ("english.fdc-inc.com says 単語の意味を入力してください。")|
+|_duplicate data_|"english.fdc-inc.com says The word is already registered." ("english.fdc-inc.com says その単語は既に登録されています。")|
+|_deleting a word and its meaning_|"english.fdc-inc.com says Are you sure you want to delete it?" ("english.fdc-inc.com says 本当に削除してよろしいですか？") |
+|_field has a combination of special characters_|"english.fdc-inc.com says Please enter in the alphabet." ("english.fdc-inc.com says アルファベットで入力して下さい。")|
 

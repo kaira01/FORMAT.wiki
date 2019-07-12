@@ -68,7 +68,7 @@ This page allows a user to change his/her old email address to a new non-existin
 
     2.3 Allow shortcut key: `YES`
 
-    2.4 should direct to the right pages 
+    2.4 should redirect to the right pages 
 
     2.5 should display messages appropriate for the condition/s 
 
@@ -78,13 +78,13 @@ This page allows a user to change his/her old email address to a new non-existin
 
     3.2 should follow consistency on mouseover
 
-    3.3 should direct to the right URL/ screen
+    3.3 should redirect to the right URL/ screen
 
 ***
 
 - If the user completes the process (and there are no error warnings at all), a display message is printed. `"An email has been sent to the new address.The change is complete when you access from the URL described in the email." ("新しいアドレス宛にメールを送信しました。メール内に記載されたURLからアクセスしていただくと変更が完了となります。")`
 
-- Clicking the e-mail address authentication URL on their email address will direct them here. Unless the link is clicked and the process is completed, the registered email will remain. 
+- Clicking the e-mail address authentication URL on their email address will redirect them here. Unless the link is clicked and the process is completed, the registered email will remain. 
 
 - **Additional Note:** For added security protection, the authentication email expires within an hour. Performing changes onward will do nothing, so repetition of the whole process is very likely.
 

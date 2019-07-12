@@ -196,13 +196,11 @@ An activation link is sent on the enrolled email address of users which needs to
 
     2.2 State: `Editable`
 
-    2.3 Maxlength: `16` | Minlength: `8`
+    2.3 Case Sensitive: `NO`
 
-    2.4 Case Sensitive: `NO`
+    2.4 password and password_confirm textbox must match 
 
-    2.5 password and password_confirm textbox must match 
-
-    2.6  input mask: &bull; 
+    2.5  input mask: &bull; 
 
 1. **`buttons`** 
 

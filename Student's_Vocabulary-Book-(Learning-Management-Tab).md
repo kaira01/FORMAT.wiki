@@ -1,6 +1,7 @@
 ```
 //allow numbers but no display
 //still in progress
+//include form validation 
 
 ```
 ## Vocabulary Book 

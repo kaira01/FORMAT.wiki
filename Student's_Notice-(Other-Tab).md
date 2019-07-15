@@ -2,6 +2,11 @@
 ```
 //still lack some screenshots 
 
+// changes in tables have been made > refer to this https://github.com/VJSOL/NativeCamp/blob/master/user/Controller/AnnounceController.php#L25
+
+// include form validation 
+
+
 ```
 
 ## LINKS 
@@ -29,7 +34,7 @@
 
 - The display limit per page is 10 and individual announcement can be access by clicking the info circle. Doing so will direct the student to the detail of the announcement. 
 
-![news list](https://gyazo.com/64dbb900880c4084b4edcf7b9c7097e1.png)
+![news list](https://gyazo.com/3acac05f75013bd6ea02acc770be3d83.png)
 
 > **Controller Name:** `AnnounceController/allRead`
 
@@ -65,9 +70,9 @@
 
 ## 2. Important Announcements 
 
-- Important announcements are flash at the student's mypage in which those who are currently login can immediately view them.  
+- Important announcements are flash at the student's dashboard in which those who are currently login can immediately view them.  
 
-<img src="https://i.gyazo.com/c716e3f683c7fbea32527721849ce0f6.png" alt="important announcements" width=650, height=150 />
+<img src="https://gyazo.com/cae043f9c27a8ddcf924a4f5a75640c0.png " alt="important announcements" width=650, height=150 />
 
 </a>
 

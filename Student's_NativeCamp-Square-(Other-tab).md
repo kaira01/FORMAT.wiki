@@ -13,10 +13,6 @@
 
     - [Error Messages](#error)
 
-1. [Topic List](#topic-list)
-
-    - [Form Validation](#form-topic)
-
 </a>
 
 ***
@@ -43,6 +39,20 @@ For trial members, this display dialog pops up which will require them to regist
 
 ***
 
+**Topic List**
+
+This section arranges the topics based on the sorting order with update order as the default value. 
+
+- Pagination is 20 display per page. 
+
+- Using the search textbox filters the result based on relevant keywords [Example: aaaaa](https://gyazo.com/ef4c2f735a047fcbb827a08258eeafdd.png). Count of relevant keywords are also displayed beside the search button. 
+
+- The sort option, on the other hand, arranges the list based on condition. [Example: In order of many comments](https://gyazo.com/002df5a1111bffd6ebfdb0dd767f27ad.png)
+
+> **Controller Name:** `MessageBoardController` &nbsp; **Routes:** `/message-board`
+
+<img src="https://gyazo.com/c066634d8d3bd1ce98253e67287081c6.png" alt="topic list" width=650 />
+
 **Page Links**
 
 - [contact us](https://github.com/kaira01/FORMAT/wiki/Student's_CS-(Inquiry)-Page#inquiries) 
@@ -66,6 +76,21 @@ For trial members, this display dialog pops up which will require them to regist
     2.2 Clickable: `YES`
 
     2.3 should redirect to the right page 
+
+1. **`dropdown`**
+
+   3.1 Required: `YES`
+
+   3.2 Allow single selection ONLY: `YES`
+
+1. **`textbox`**
+
+   4.1 Required: `YES`
+
+   4.2 State: `Editable`
+
+   4.3 Allow copy-paste of data: `YES`
+
 
 </a>
 
@@ -174,61 +199,6 @@ Deleting comments is only possible when the user created them. Otherwise, deleti
 |_words exceed more than 1000 characters_|"Only up to 1000 characters" ("最大1000文字のみ。")|
 |_empty textarea_|"Please enter the content" ("内容を入力してください")|
 |_invalid topic_|"Invalid topic" ("無効なトピック")|
-
-</a>
-
-</a>
-
-***
-
-<a name="topic-list">
-
-## 3. Topic List
-
-This section arranges the topics based on the sorting order with update order as the default value. 
-
-- Pagination is 20 display per page. 
-
-- Using the search textbox filters the result based on relevant keywords [Example: aaaaa](https://gyazo.com/ef4c2f735a047fcbb827a08258eeafdd.png). Count of relevant keywords are also displayed beside the search button. 
-
-- The sort option, on the other hand, arranges the list based on condition. [Example: In order of many comments](https://gyazo.com/002df5a1111bffd6ebfdb0dd767f27ad.png)
-
-> **Controller Name:** `MessageBoardController` &nbsp; **Routes:** `/message-board`
-
-<img src="https://gyazo.com/c066634d8d3bd1ce98253e67287081c6.png" alt="topic list" width=650 />
-
-***
-<a name="form-topic">
-
-**Form Validation**
-
-1. **`dropdown`** 
-
-   1.1 Required: `NO`
-
-   1.2 Allow single selection ONLY: `YES`
-
-1. **`button`**
-
-   2.1 Default State: `Enabled`
-
-   2.2 Clickable: `YES`
-
-   2.3 should display a list of relevant results based on inputted keywords
-
-1. **`textbox`**
-
-   3.1 Required: `YES`
-
-   3.2 State: `Editable`
-
-   3.3 Allow copy-paste of data: `YES`
-
-1. **`links`** 
-
-   4.1 Allow opening to new page: `YES`
-
-   4.2 should redirect to the right screen/ URL
 
 </a>
 

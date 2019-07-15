@@ -1,4 +1,13 @@
 ***
+```
+//still working on form validation 
+
+// re-check conditions 
+
+// re-arrange formats 
+
+```
+
 <a name="top">
 
 ## LINKS 
@@ -27,7 +36,11 @@ This page displays the users favorite teacher/s. Teachers who are like by their 
 
 ### No Favorite Teacher/s
 
-Students who don't have any favorite teacher has this page with a label **`"There is no lecturer registered as a favorite."("お気に入りに登録された講師がいません。")`** It displays nothing except the default fields. Still, a user can refresh the page. 
+Students who don't have any favorite teacher has this page with a label **`"There is no lecturer registered as a favorite."("お気に入りに登録された講師がいません。")`** 
+
+- page limit is 30 
+
+- Order by OnAirs.status is null, OnAirs.status asc , teachers.last_login_time desc
 
 ![no fave teacher](https://gyazo.com/789cf061d5758145f44b802028223734.png)
 
@@ -35,21 +48,17 @@ Students who don't have any favorite teacher has this page with a label **`"Ther
 
 > **Controller Name:** `FavoriteController` &nbsp; **Routes:** `/favorite`
 
-> **Table Name:** [teachers](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#teachers) &nbsp; **Columns:** `name, image_url, jp_name, lesson_count, id, native_speaker_flg, beginner_teacher_flg, callan_halfprice_flg, message_short`
-
-> **Table Name:** [users_favorites](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users-favorites) &nbsp; **Columns:** `user_id, teacher_id`
-
-> **Table Name:** [onair_status_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#onair-status-logs) &nbsp; **Column:** `status`
-
-> **Table Name:** [teacher_status](https://github.com/kaira01/FORMAT/wiki/#teacher-status) &nbsp; **Columns:** `status, remarks1, remarks2`
-
-> **Table Name:** [country_codes](https://github.com/kaira01/FORMAT/wiki/#country-codes) &nbsp; **Column:** `country_name`
-
-> **Table Name:** [teacher_ratings_lessons](https://github.com/kaira01/FORMAT/wiki/#teacher-rating-lessons) &nbsp; **Column:** `ratings`
-
-> **Table Name:** [teacher_features](https://github.com/kaira01/FORMAT/wiki/#teacher-features) &nbsp; **Column:** `suitable_for_children`
+> **Table Name:** [teachers](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#teachers) | [users_favorites](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users-favorites) | [onair_status_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#onair-status-logs) | [teacher_status](https://github.com/kaira01/FORMAT/wiki/#teacher-status) | [country_codes](https://github.com/kaira01/FORMAT/wiki/#country-codes) | [teacher_ratings_lessons](https://github.com/kaira01/FORMAT/wiki/#teacher-rating-lessons) | [teacher_features](https://github.com/kaira01/FORMAT/wiki/#teacher-features) &nbsp; **Columns:** `teachers.name, teachers.image_url, teachers.jp_name, teachers.lesson_count, teachers.id, teachers.native_speaker_flg, teachers.beginner_teacher_flg, teachers.callan_halfprice_flg, teachers.message_short, users_favorites.user_id, users_favorites.teacher_id, onair_status_logs.status, teacher_status.status, teacher_status.remarks1, teacher_status.remarks2, country_codes.country_name, teacher_ratings_lessons.ratings, teacher_features.suitable_for_children`
 
 </a>
+
+**Form Validation**
+
+1. **`buttons`**
+  
+   1.1 
+
+1. **`links`**
 
 ***
 

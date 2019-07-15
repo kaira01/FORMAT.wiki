@@ -5,6 +5,8 @@
 
 1. [Guidepost to Advanced Campers](#orientation)
 
+   - [Form Validation](#form)
+
    - [Imagine a Goal](#orientation-goal)
 
    - [Find a Partner](#orientation-partner)
@@ -24,6 +26,18 @@ A page for the campers created based on the voices of the campers who have trave
 ![orientation](https://i.gyazo.com/b4ad43827533da341815cc1a5e5be3dd.jpg)
 
 > **Controller Name:** `StaticController` &nbsp; **Routes:** `/orientation`
+
+<a name="form">
+
+**Form Validation** 
+
+1. **`buttons`**
+
+   1.1 Default State: `Enabled`
+
+   1.2 Clickable: `YES`
+
+   1.3 should redirect to the right page
 
 </a>
 

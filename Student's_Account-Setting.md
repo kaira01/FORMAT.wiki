@@ -229,6 +229,8 @@ If successful, the display result would be like this. Clicking the **return to t
 
 > **Controller Name:** `FamilyController` &nbsp; **Routes:** `/family`
 
+refer to this for more info [About Family Plan](https://github.com/kaira01/FORMAT/wiki/Student's_Account-Setting#family-management)
+
 </a>
 
 </a>

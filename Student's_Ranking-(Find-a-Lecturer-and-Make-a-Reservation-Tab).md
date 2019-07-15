@@ -1,5 +1,27 @@
+***
+<a name="back-top">
 
-## Ranking 
+## LINKS 
+
+1. [Ranking](#ranking)
+
+   - [Form Validation](#form)
+
+   - [tabs](#tabs)
+
+   - [top section](#top)
+
+   - [top 3 teachers](#teachers)
+
+   - [arrows](#arrows)
+
+</a>
+
+***
+
+<a name="ranking">
+
+## 1. Ranking 
 
 This page displays the top 20 teachers who excel within a specific period of aggregation.
 
@@ -9,9 +31,44 @@ This page displays the top 20 teachers who excel within a specific period of agg
 
 ![teacher's ranking](https://gyazo.com/078979fd582186fb5d24401aa946880d.png)
 
+</a>
+
 ***
 
-### Tabs
+<a name="form">
+
+**Form Validation**
+
+1. **`tabs`**
+ 
+    1.1 should display the right display based on the tab's title 
+
+1. **`dropdown`** 
+
+    2.1 should display right result based on selected option 
+
+    2.2 Allow single selection: `YES`
+
+    2.3 Allow Typing: `NO`
+
+    2.4 should have correct scrollbar implementation
+
+1. **`button`**
+ 
+    3.1 Default State: `Enabled`
+
+    3.2 Clickable: `YES`
+
+    3.3 should head to the top page when clicked 
+
+</a>
+
+
+***
+
+<a name="tabs">
+
+**Tabs**
 
 Each tab presents an information which will be displayed below the rank number. 
 
@@ -21,25 +78,36 @@ Each tab presents an information which will be displayed below the rank number.
 
 - **`Number of Reservations`** - this displays the count of lesson reservation [Example](https://gyazo.com/26f7d2951a22815a25048ecec3a3e028.png)
 
-***
+</a>
 
-### Top Section
+***
+<a name="top">
+
+**Top Section**
 
 At this section, teacher's status and a period of aggregation dropdown can be seen. These allow users to determine the current status of teacher and their ranking. 
 
 ![top section](https://gyazo.com/3015cbca272cb80cd39ad302da8e98fd.png)
 
+</a>
+
 ***
 
-### Top 3 Teachers
+<a name ="teachers">
+
+**Top 3 Teachers**
 
 The highest ranked teachers are distinguishable by the bg-color and the crowns they get. 
 
 ![Top Three Teachers](https://gyazo.com/a20adbd662fe6e85414bf3156c9f8b55.png) 
 
+</a>
+
 ***
 
-### Arrows
+<a name="arrows">
+
+**Arrows**
 
 There are three arrows used to indicate the rank movement of the teachers. _(All arrows for the first month are unconditionally UP)_. 
 
@@ -49,4 +117,9 @@ There are three arrows used to indicate the rank movement of the teachers. _(All
 
 - **`arrow-right`** - signifies that the teacher's rank stays the same. 
 
+</a>
+
+[Back to TOP](#back-top)
+
 ***
+

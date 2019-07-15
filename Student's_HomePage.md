@@ -48,6 +48,22 @@ This is the homepage of **NativeCamp** site where a lot of relevant information 
 
 > **Controller Name:** `HomeController` &nbsp; **Routes:** `/`
 
+**Form Validation**
+
+1. **`buttons`** 
+   
+   1.1 Default State: `Enabled`
+
+   1.2 Clickable: `YES`
+
+   1.3 should redirect to the right pages
+   
+1. **`links`**
+
+   2.1 Allow opening in new tab: `YES`
+
+   2.2 should redirect to the right screen/ URL
+
 </a>
 
 ***

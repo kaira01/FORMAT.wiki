@@ -5,7 +5,7 @@
 
 1. [Everyone's Review](#everyone-review)
 
-1. [System's Behavior](#systems-behavior)
+     - [Form Validation](#form)
 
 </a>
 
@@ -19,11 +19,7 @@ Students get to view the reviews of teachers, including their individual reviews
 
 > **Controller Name:** `ReviewsController`
 
-> **Table Name:** [users_class_evaluations](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#userclass-evaluation) &nbsp; **Columns:** `id, user_comment, created`
-
-> **Table Name:** [teachers](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#teachers) &nbsp; **Columns:** `id, name, image_url, counseling_flg`
-
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; **Columns:** `gender, birthday, birthday_show_flg, gender_show_flg`
+> **Table Name:** [users_class_evaluations](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-(N-to-Z)#userclass-evaluation) | [teachers](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-(N-to-Z)#teachers) | [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-(N-to-Z)#users) &nbsp; **Columns:** `users_class_evaluations.id, users_class_evaluations.user_comment, users_class_evaluations.created, teachers.id, teachers.name, teachers.image_url, teachers.counseling_flg,users.gender, users.birthday, users.birthday_show_flg, users.gender_show_flg`
 
 ![everyone's review](https://gyazo.com/c7831e6141bfc1cb57e404dd5a1195da.png)
 
@@ -31,23 +27,33 @@ Students get to view the reviews of teachers, including their individual reviews
 
 ***
 
-<a name="systems-behavior">
+<a name="form">
 
-## 2. System's Behavior
+**Form Validation**
 
-- Review information display consist of submission date and time, name of lecturer, counselor, content of review and a translate feature. While lecturers have their names written beside the word 'Lecturer', counselor names are not on display. 
+1. **`button`** 
 
-- The maximum number of reviews on display per page is 30. Lesser than that automatically displays everything. [Example](https://i.gyazo.com/943208f9fba7c734b4e32d318d118e49.png)
+   1.1 Default State: `Enabled`
 
-- If the number of reviews reaches above 30, a **see more** button will be on display just like the picture above. 
+   1.2 Clickable: `YES`
 
-- Clicking the button displays 10 more reviews.
+   1.3 should perform according to the label description 
 
-- Reviews are group according to dates.  
+1. **`link`** 
 
-- To navigate reviews from previous months or years, this feature will be useful. [Side Bar](https://i.gyazo.com/8d21a6dd8457b2f5c42690a125e24e4c.png) 
+   2.1 Allow opening in new tab/ window: `NO`
 
-- Teachers image is clickable and will direct users to teachers profile. A counselor image is non-clickable, however.
+   2.2 should redirect to the right screen/ URL
+
+1. **`pagination`** 
+
+   3.1 should contain 30 displays per page and additional 10 for 'see' more button 
+
+   3.2 reviews are group according to dates 
+
+1. **`timeline menu`**
+
+   4.1 should display relevant fields according to the chosen year and month 
 
 </a>
 

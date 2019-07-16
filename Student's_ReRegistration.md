@@ -30,7 +30,7 @@ The re-registration or re-enrollment page allows deactivated/ withdrawn **Native
 
 > **Controller Name:** `ReregisterController` &nbsp; **Routes:** `/reregister`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) &nbsp; **Columns:** `id, email, password, status, settlement_currency_id, fail_flg`
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-(N-to-Z)#users) &nbsp; **Columns:** `id, email, password, status, settlement_currency_id, fail_flg`
 
 **Page Links** 
 

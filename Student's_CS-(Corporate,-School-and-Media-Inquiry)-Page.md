@@ -36,6 +36,8 @@ For corporate-related concerns, users can choose the [Click here for companies](
 
 **Complete the Inquiry**
 
+Completing the inquiry allows a user to receive a `notice of acceptance of inquiry` email with the content and the company name included on the mail. 
+
 ![corporation complete](https://i.gyazo.com/bb426361010a13ac8d6bb7af4ae11afa.png)
 
 > **Controller Name:** `CorporateController/cs_complete` &nbsp; **Routes:** `/corporate/cs/complete`
@@ -63,6 +65,8 @@ With regard to school concerns and such, users can choose the [Click here for ed
 > **Controller Name:** `CorporateController/school_cs_confirm` &nbsp; **Routes:** `/school/cs/confirm`
 
 **Complete the Inquiry**
+
+Completing the inquiry allows a user to receive a `notice of acceptance of inquiry` email with the content and the company name included on the mail. 
 
 ![School complete](https://i.gyazo.com/bb426361010a13ac8d6bb7af4ae11afa.png)
 
@@ -92,6 +96,8 @@ For media personnel and media-relevant concerns, users can choose the [Media and
 
 **Complete the Inquiry**
 
+Completing the inquiry allows a user to receive a `notice of acceptance of inquiry` email with the content and the company name included on the mail. 
+
 ![media complete](https://i.gyazo.com/bb426361010a13ac8d6bb7af4ae11afa.png)
 
 > **Controller Name:** `CsController/media_complete` &nbsp; **Routes:** `/cs/media_complete`
@@ -99,7 +105,6 @@ For media personnel and media-relevant concerns, users can choose the [Media and
 > **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) | [corporates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28A-to-M%29/#corporates)  &nbsp; **Columns:** `users.email, users.native_language2, corporates.company_name, corporates.name, corporates.url, corporates.email, corporates.contact_number, corporates.memo`
 
 </a>
-
 
 ***
 

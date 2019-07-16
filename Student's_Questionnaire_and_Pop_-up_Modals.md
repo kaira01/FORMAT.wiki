@@ -38,8 +38,7 @@ Since these questions are important, users need to provide answers. The system w
 
 > **Controller Name:** `RegisterController/quiz`
 
-> **Table Name:** [users_registration_questions](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#registration-quest) &nbsp; **Columns:** `user_id, source, source_other, reason, reason_other, expectation`
-
+> **Table Name:** [users_registration_questions](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-(N-to-Z)#registration-quest) &nbsp; **Columns:** `user_id, source, source_other, reason, reason_other, expectation`
 
 <img src="https://gyazo.com/9f1d4c847f511747f47f322ad75b13f8.png" alt="quiz" width=660 />
 

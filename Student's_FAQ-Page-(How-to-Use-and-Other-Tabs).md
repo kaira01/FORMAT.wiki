@@ -1,14 +1,28 @@
-## FAQ Page 
+---
 
-This page allows students to find Questions and Answers. Unlike with the CS/ Inquiry Page, FAQ's have built-in questions with their corresponding answers, making it easier for students to find out what they're looking for. 
+<a name="top">
 
-![faq page](https://gyazo.com/077fcb2a7647605ec080667afa0fd938.png)
+## LINKS 
+
+1. [FAQ Page](#faq)
+
+    - [Form Validation](#form)
+
+</a>
+
+---
+
+<a name="faq">
+
+## 1. FAQ Page 
+
+This page allows students to find several Questions which have photos and videos in addition to the relevant answers.  
 
 > **Controller Name:** `FaqController` 
 
+![faq page](https://gyazo.com/077fcb2a7647605ec080667afa0fd938.png)
 
 ***
-
 
 ### Font Size Change 
 
@@ -59,3 +73,69 @@ This page allows students to find Questions and Answers. Unlike with the CS/ Inq
 - the word 'send' will only turn green if the user clicks any of the radio buttons 
 
 ![q and f](https://gyazo.com/dba7fabdbf9cd863a7e79ddc73fb246e.png) 
+
+</a>
+
+***
+
+<a name="form">
+
+**Form Validation**
+
+1. **`textbox/ textarea`**
+
+   1.1 Search txtbox maxlength: `200`
+
+   1.2 State: `Editable`
+
+   1.3 Required: `NO`
+
+   1.4 Allow text wrapping on questioner_txt textarea ONLY: `YES`
+
+   1.5 Allow copy-paste of data: `YES`
+
+1. **`button`** 
+   
+   2.1 Default State: `Enabled`
+
+   2.2 Clickable: `YES`
+
+   2.3 should have correct shortcut (Enter) key implementation 
+
+   2.4 should redirect to the right page/ URL 
+
+1. **`links`** 
+
+   3.1 Allow opening in new tab: `NO`
+
+   3.2 should redirect to the right screen/ URL 
+
+1. **`dropdown`** 
+
+   4.1 Allow single selection ONLY: `YES`
+
+   4.2 should have proper scrollbar implementation 
+
+1. **`radio buttons`** 
+
+   5.1 Required: `YES`
+
+   5.2 Allow un-select: `YES`
+
+   5.3 Allow single selection ONLY: `YES`
+
+</a>
+
+<br />
+
+[Back to TOP](#top)
+
+---
+
+
+
+
+
+
+
+

@@ -8,7 +8,7 @@ This page displays the reviews and ratings from students. Student's information 
 
 > **Controller Name:** `InstructorReviewController`  &nbsp; **Routes:** `/waiting/reviews/:tId`
 
-> **Table Name:** [users_class_evaluations](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#userclass-evaluation) &nbsp; **Columns:** `id, user_comment, created, rate`
+> **Table Name:** [users_class_evaluations](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-(N-to-Z)#userclass-evaluation) &nbsp; **Columns:** `id, user_comment, created, rate`
 
 **For second pages & up :** 
 
@@ -26,7 +26,7 @@ This page displays the reviews and ratings from students. Student's information 
 
 ***
 
-### Added Feature 
+### Page Functionalities  
 
 - 10 is the maximum number of reviews that will be on display per page. 
 

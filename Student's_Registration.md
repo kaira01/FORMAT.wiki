@@ -256,7 +256,7 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
 
 > **Controller Name:** `RegisterController/credit_form_process` &nbsp; **Routes:** `/register/credit`
 
-> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables#z-paymentfull-logs) &nbsp; **Columns:** `cardnumber, expyy, expmm` 
+> **Table Name:** [z_payment_full_logs](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-(N-to-Z)#z-paymentfull-logs) &nbsp; **Columns:** `cardnumber, expyy, expmm` 
  
 **Page Links:** 
 

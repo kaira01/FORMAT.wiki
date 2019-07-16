@@ -42,7 +42,7 @@ Deactivating an account follows some steps. Here are the important things that u
 
 > **Controller Name:** `AccountDeactivationController/pre_confirm` &nbsp; **Routes:** `/account/deactivation/pre_confirm`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; **Columns:** `id, email, notify_settlement_email, hash16, fail_flg, charge_flg, next_charge_date, created`
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; **Columns:** `id, status, parent_id, email, notify_settlement_email, hash16, fail_flg, charge_flg, next_charge_date, created`
 
 **Page Link**
 
@@ -62,8 +62,8 @@ Deactivating an account follows some steps. Here are the important things that u
 
 > **Controller Name:** `AccountDeactivationController/complete` &nbsp; **Routes:** `/account/deactivation/complete/*`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-(N-to-Z)#users) | [users_deactivation_enquates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-(N-to-Z)#users-deactivation-enquates) &nbsp; **Columns:** `users.id, users.card_company, users.fail_flg, users.charge_flg, users.hash16, users.email, users.memo, users.nickname, users.admin_flg, users.hash, users.next_charge_date, users.native_language2, users.deactivation_time, users.double_check_flg, users.card_company, users.monthly_payment, users_deactivation_enquates.user_id, users_deactivation_enquates.deactivation_time, users_deactivation_enquates.deactivation_type, users_deactivation_enquates.membership_type, users_deactivation_enquates.etc_text, users_deactivation_enquates.user_agent`
-
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-(N-to-Z)#users) &nbsp; **Columns:** `users.id, users.card_company, users.fail_flg, users.charge_flg, users.hash16, users.email, users.memo, users.nickname, users.admin_flg, users.hash, users.next_charge_date, users.native_language2,`
+ 
 ***
 
 <u>**B. Fail**</u>
@@ -141,7 +141,7 @@ Before a complete account withdrawal, users can still decide whether to enroll i
 
 > **Controller Name:** `AccountDeactivationController/trial_campaign` &nbsp; **Routes:** `/account/deactivation/trial_campaign`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-(N-to-Z)#users) | [continuation_campaign](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-(A-to-M)#continue-campaign) &nbsp; **Columns:** `users.id, users.status, users.parent_id, users.card_company, users.next_charge_date, users.charge_flg, users.fail_flg, users.hash16, users.created, continuation_campaign.user_id, continuation_campaign.status`
+> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-(N-to-Z)#users) &nbsp; **Columns:** `users.id, users.status, users.parent_id, users.card_company, users.next_charge_date, users.charge_flg, users.fail_flg, users.hash16, users.created`
 
 ***
 

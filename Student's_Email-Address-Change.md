@@ -26,6 +26,10 @@ This page allows a user to change his/her old email address to a new non-existin
 > **Table Name:** [users_email_confirms](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#email-confirm) **Columns:** `user_id, hash`  
 
 
+![change add complete](https://gyazo.com/13477d421583c89cae34bb083c8f6736.png)
+
+> **Controller Name:** `AccountController/changeEmailComplete `&nbsp; **Routes:** `/account/change-email/complete`
+
 ***
 
 **Page Links**
@@ -88,9 +92,6 @@ This page allows a user to change his/her old email address to a new non-existin
 
 - **Additional Note:** For added security protection, the authentication email expires within an hour. Performing changes onward will do nothing, so repetition of the whole process is very likely.
 
-![change add complete](https://gyazo.com/13477d421583c89cae34bb083c8f6736.png)
-
-> **Controller Name:** `AccountController/changeEmailComplete `&nbsp; **Routes:** `/account/change-email/complete`
 
 </a>
 

@@ -23,7 +23,7 @@
 * [Favorite](https://github.com/kaira01/FORMAT/wiki/Student's_Favorite-(Find-a-Lecturer-and-Make-a-Reservation-Tab))
 * [Reservation/ Instructor search by date and time](https://github.com/kaira01/FORMAT/wiki/Student's_Reservation-(Instructor-Search-by-Date-and-Time))
 * [Reservation List](https://github.com/kaira01/FORMAT/wiki/Student's_Lesson-Pages#lesson-reservation)
-* [Everyone's Review](https://github.com/kaira01/FORMAT/wiki/Student's_Everyone's-Review-(Find-a-Lecturer-and-Make-a-Reservation-Tab)
+* [Everyone's Review](https://github.com/kaira01/FORMAT/wiki/Student's_Everyone's-Review-(Find-a-Lecturer-and-Make-a-Reservation-Tab))
 * [About Native Speakers](https://github.com/kaira01/FORMAT/wiki/Student's_About-Native-Speakers-(Find-a-Lecturer-and-Make-a-Reservation-Tab))
 * [About Counseling](https://github.com/kaira01/FORMAT/wiki/Student's_About-Counseling-(Find-a-Lecturer-and-Make-a-Reservation-Tab))
 
@@ -72,7 +72,7 @@
 * [Interview](https://github.com/kaira01/FORMAT/wiki/Student's_Interview-(Other-Tab))
 * [Entertainer's English Lesson Lesson Video]()
 * [Online English conversation experiences]()
-* [FAQ (Contact Us)](https://github.com/kaira01/FORMAT/wiki/Student's_FAQ-Page-(How-to-Use-and-Other-Tabs)
+* [FAQ (Contact Us)](https://github.com/kaira01/FORMAT/wiki/Student's_FAQ-Page-(How-to-Use-and-Other-Tabs))
 * [blog]()
 * [sitemap]()
 * [logout](https://github.com/kaira01/FORMAT/wiki/Student's_Login-&-Logout#logout)

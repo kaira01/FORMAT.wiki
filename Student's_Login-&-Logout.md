@@ -314,8 +314,6 @@ Confirming with the timezone sets up this display message next:
 
    1.4 should have proper scrollbar implementation
 
-   1.5 should have proper implementation of auto-suggestion on type 
-
 1. **`buttons`**
    
    2.1 Default State: `Enabled`

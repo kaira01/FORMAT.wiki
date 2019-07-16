@@ -27,6 +27,18 @@ This page allows the user to change old passwords into a new one.
 
 ***
 
+**Completed the Process**
+
+If successful, the new password is save and can be use when the user login again to **NativeCamp**. 
+
+![change password complete](https://gyazo.com/73bf083e2ad34c83f403c128bb33976e.png)
+
+> **Controller Name:** `AccountController/changePassComplete `&nbsp; **Routes:** `/account/change-pass/complete`
+
+</a>
+
+*** 
+
 <a name="form">
 
 **Form Validation**
@@ -64,16 +76,6 @@ This page allows the user to change old passwords into a new one.
      3.3 should redirect to the right URL/ screen
 
 ***
-
-**Completed the Process**
-
-![change password complete](https://gyazo.com/73bf083e2ad34c83f403c128bb33976e.png)
-
-> **Controller Name:** `AccountController/changePassComplete `&nbsp; **Routes:** `/account/change-pass/complete`
-
-</a>
-
-*** 
 
 <a name="error">
 

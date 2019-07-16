@@ -30,7 +30,7 @@ This is the contact service/ inquiry page that allows users to raise questions r
 
 ![confirm and send](https://i.gyazo.com/4f7004f6fff93a8618b9630e136eccfc.png)
 
-> **Controller Name:** `CsController/confirm_inquiry` &nbsp; **Routes:** `/cs/confirm`
+> **Controller Name:** `CsController/confirm` &nbsp; **Routes:** `/cs/confirm/*`
 
 ![complete](https://i.gyazo.com/aa15220e9db7958c77b15642d0d7b19d.png)
 
@@ -52,7 +52,6 @@ This is the contact service/ inquiry page that allows users to raise questions r
 
 <a name="contact-history">
 
-
 ## 2. Contact History
 
 The contact history is a page where users can review their previous inquiries. All submitted inquiries are displayed and listed in descending order based on submission date. 
@@ -63,13 +62,15 @@ The contact history is a page where users can review their previous inquiries. A
 
 > **Controller Name:** `CsController/history` &nbsp; **Routes:** `/cs/history`
 
+> **Table Name:** [inquiries](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28A-to-M%29/#inquiries) &nbsp; **Columns:** `id, status, category, message, created, last_reply_time, student_read_flg`
+
 _Example:_
 
 ![no reply cs](https://i.gyazo.com/f749ecc6d0783c063e0d21b79f012e08.png)
 
 > **Controller Name:** `CsController/history_detail` &nbsp; **Routes:** `/cs/history_detail`
 
-> **Table Name:** [inquiries](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28A-to-M%29/#inquiries) | [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) &nbsp; **Columns:** `inquiries.id, inquiries.user_id, inquiries.category, inquiries.created, inquiries.message, inquiries.id, inquiries.admin_id, users.nickname`
+> **Table Name:** [inquiries](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28A-to-M%29/#inquiries) &nbsp; **Columns:** `inquiries.id, inquiries.user_id, inquiries.category`
 
 </a>
 
@@ -77,7 +78,7 @@ _Example:_
 
 <a name="form">
 
-**Form Validation***
+**Form Validation**
 
 1. **`links`** 
 
@@ -122,8 +123,6 @@ _Example:_
    5.4 should have correct scrollbar implementation 
 
 </a>
-
-
 
 
 <br />

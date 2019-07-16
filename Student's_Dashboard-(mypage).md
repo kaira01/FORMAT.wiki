@@ -11,6 +11,8 @@
 
 2. reserve search >> find corresponding descriptions of search categories 
 
+3. add form validation
+
 ```
 
 1. [Student's Page](#students-page)

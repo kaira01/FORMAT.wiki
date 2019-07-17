@@ -1,12 +1,21 @@
 ```
 //still working 
-
+//use the part of the url (for example: /textbook/series/51) 
+//use 51 as the #
 ```
-
 ---
 
 ## LINKS 
 
+[Textbook Series news](#12)
+
+[Textbook Series speaking](#13)
+
+[Textbook Series 5 minutes discussion](#51)
+
+[Textbook Series Grammar](#/5#class31)
+
+[Textbook Series Practice Pronunciation](#63)
 
 ---
 

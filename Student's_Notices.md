@@ -1,7 +1,21 @@
 ```
 //lack other pages
-//try to include the notation > /law
+//try to include the notation > /law (find the page/s where this might be connected)
+
+. notice of payment
+. notice coinrate
+. notice credit migration
+. notice postage
+. notice price change
+. notice reservation rules 
+
+//combine these 
+. privacy
+. tos
+. maintenance 
+
 ```
+
 
 ## Notice 
 

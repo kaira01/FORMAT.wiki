@@ -1,9 +1,4 @@
 
-```
-//review especially the controllers 
-
-```
-
 ***
 ## LINKS 
 
@@ -142,7 +137,7 @@ Should there are errors/ issues, this would be the display message:
 
 Before a complete account withdrawal, users can still decide whether to enroll in an ongoing campaign or proceed to the withdrawal procedure. Clicking the **"Join a campaign"** button will complete the campaign's operation. 
 
-![notice before withdrawal](https://i.gyazo.com/bb0f9ef2f19b4bb449e9f7818d7b54c9.png)
+<img src="https://gyazo.com/ca4058f9c09fc8a9f8448f2689990687.png" alt="notice before withdrawal" width=610 />
 
 > **Controller Name:** `AccountDeactivationController/trial_campaign` &nbsp; **Routes:** `/account/deactivation/trial_campaign`
 

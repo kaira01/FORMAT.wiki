@@ -1,3 +1,8 @@
+```
+//lack other pages
+//try to include the notation > /law
+```
+
 ## Notice 
 
 1. [Notice Coinrate](#coinrate)

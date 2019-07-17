@@ -34,7 +34,7 @@
 
 ## 1. Registration's Questionnaire
 
-Since these questions are important, users need to provide answers. The system will display messages that will prompt the user to answer the questions otherwise. 
+Users need to provide answers in order to continue with the next process. The system will display messages that will prompt the user to answer the questions otherwise. 
 
 > **Controller Name:** `RegisterController/quiz`
 
@@ -125,11 +125,11 @@ The lesson environment check is performed to determine whether the devices (brow
  
 ***
 
-Choosing 'ok' opens up a new page for checking the lesson environment 
-
-<img src="https://i.gyazo.com/b9edeea34dface4fc6d8a179d4c0d4c2.png" alt="lesson check" width=650 height=400 />
+Choosing 'ok' opens up a new page for checking the lesson environment. 
 
 > **Controller Name:** `TestConnectController/registerConnect` &nbsp; **Routes:** `/test_connect/register-connect`
+
+<img src="https://i.gyazo.com/b9edeea34dface4fc6d8a179d4c0d4c2.png" alt="lesson check" width=650 height=400 />
 
 <a name="form-lesson">
 

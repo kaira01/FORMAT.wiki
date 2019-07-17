@@ -23,7 +23,7 @@
 
 ## 1. Biz 
 
-This page explains what NativeCamp is about, including some of its benefits and its price comparison with other service providers.   
+This page explains what **NativeCamp** is about, including some of its benefits and its price comparison with other service providers.   
 
 > **Controller Name:** `PromotionController/biz` &nbsp; **Routes:** `/promotion/biz`
 

@@ -38,26 +38,19 @@ For trial members, this display dialog pops up which will require them to regist
 > **Controller Name:** `MessageBoardController/checkMembership` 
 
 ***
-
-**Topic List**
-
-This section arranges the topics based on the sorting order with update order as the default value. 
-
-- Pagination is 20 display per page. 
-
-- Using the search textbox filters the result based on relevant keywords [Example: aaaaa](https://gyazo.com/ef4c2f735a047fcbb827a08258eeafdd.png). Count of relevant keywords are also displayed beside the search button. 
-
-- The sort option, on the other hand, arranges the list based on condition. [Example: In order of many comments](https://gyazo.com/002df5a1111bffd6ebfdb0dd767f27ad.png)
-
-> **Controller Name:** `MessageBoardController` &nbsp; **Routes:** `/message-board`
+Found below **NC** Plaza, this area lists the topic and the number of comments on a table. For users that posted topic/s, they can directly access and edit them as well. 
 
 <img src="https://gyazo.com/c066634d8d3bd1ce98253e67287081c6.png" alt="topic list" width=650 />
+
+> **Controller Name:** `MessageBoardController` &nbsp; **Routes:** `/message-board`
 
 **Page Links**
 
 - [contact us](https://github.com/kaira01/FORMAT/wiki/Student's_CS-(Inquiry)-Page#inquiries) 
 
 - [NativeCamp Plaza Usage Rules](https://gyazo.com/e4b6d3f0dd66eada3481bff9aa7eef05.png)
+
+***
 
 <a name="form">
 
@@ -91,6 +84,17 @@ This section arranges the topics based on the sorting order with update order as
 
    4.3 Allow copy-paste of data: `YES`
 
+***
+
+**Topic List**
+
+This section arranges the topics based on the sorting order with update order as the default value. 
+
+- Pagination is 20 display per page. 
+
+- Using the search textbox filters the result based on relevant keywords [Example: aaaaa](https://gyazo.com/ef4c2f735a047fcbb827a08258eeafdd.png). Count of relevant keywords are also displayed beside the search button. 
+
+- The sort option, on the other hand, arranges the list based on condition. [Example: In order of many comments](https://gyazo.com/002df5a1111bffd6ebfdb0dd767f27ad.png)
 
 </a>
 
@@ -116,6 +120,8 @@ Submitted comments are posted and can be viewed on the topic list afterward.
 
 > **Controller Name:** `MessageBoardController/detail` &nbsp; **Routes:** `/message-board/detail/*`
 
+***
+
 **To comment button:**
 
 This opens a dialog box which allows the users to add new comments on top of the initial posts. As comments get longer, it creates a Comment Thread [Example](https://gyazo.com/dcb0fbb713da36aff8e475b5ae7c4e95.png). The page limit is 10 contents per page. 
@@ -124,7 +130,6 @@ This opens a dialog box which allows the users to add new comments on top of the
 
 > **Table Names:** [message_board_votes](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28A-to-M%29/#board-votes) | [message_boards](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28A-to-M%29/#message-board) | [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users)  &nbsp; 
 **Columns:** `message_board_votes.messageboard_id, message_board_votes.vote, message_board_votes.user_id, message_board_votes.created, message_boards.id, message_boards.parent_id, message_boards.user_id, message_boards.category, message_boards.views, message_boards.message, message_boards.status, message_boards.last_update, message_boards.crawl_flg, message_boards.created, message_boards.modified, message_boards.created_ip, message_boards.modified_ip, users.nickname, users.id` 
-
 
 ***
 
@@ -140,13 +145,11 @@ For editing topics, simply selecting the **Edit Topic** link allows users to mod
 
 **C. Deleting Comments**
 
-Deleting comments is only possible when the user created them. Otherwise, deletion would be unlikely. 
+Deleting comments is only possible when the user created them. Otherwise, deletion would be unlikely. Once deletion is possible, this [display dialog](https://gyazo.com/fbfcc69db5613c057074b7af2e6b5d6a.png) will show up next. 
 
 <img src="https://gyazo.com/5f3f6c9a110b70b772be875baa07f140.png" alt="delete" width=650 />
 
 > **Controller Name:** `MessageBoardController/delete` 
-
-<img src="https://gyazo.com/fbfcc69db5613c057074b7af2e6b5d6a.png" alt="delete comment" width=650 />
 
 </a>
 

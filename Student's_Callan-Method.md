@@ -30,7 +30,7 @@
 
 ## 1. What is CALLAN Method 
 
-This page explains what Callan Method is about, including its benefits, features and steps. Clicking the **go the the instructor list page** button sends the user to the [instructor list page](https://gyazo.com/56eff28132656f81a399fbb3313696d7.png) 
+This page explains what Callan Method is about, including its benefits, features and steps. Clicking the **go the the instructor list page** button sends the user to the [instructor list page](https://github.com/kaira01/FORMAT/wiki/Student's_Instructor-List) 
 
 > **Controller Name:** `CallanController` &nbsp; **Routes:** `/callan` 
 
@@ -209,7 +209,7 @@ This page explains the self-study platform for Callan students.
 
 - [Karan Self-Learning Platform registration application](https://gyazo.com/53abef06f1633310d0bc4e63441b406f.png)
 
-- [registration application for the self-study platform](https://gyazo.com/53abef06f1633310d0bc4e63441b406f.png)
+- [registration application for the self-study platform](https://github.com/kaira01/FORMAT/wiki/Student's_Callan-E-book-Registration)
 
 - [Callan method app](https://gyazo.com/00aac2f22723144732702360ec5227ca?token=faca3fe8199e605cbbb747f7628dc5b4.png)
 
@@ -275,5 +275,7 @@ link
 
 ```
 yes except for 2 img links
+on mouseover, the imgs are blurred 
+
 ```
 

@@ -175,7 +175,7 @@ This will ask user for a valid phone number that follows the chosen country code
 
 - [If you wish to join a family plan and do not have a mobile number](http://faq.nativecamp.net/print/faq/7945?category_id=187)
 
-- [Native Camp Members Support Center](https://i.gyazo.com/281d54218f0aee173406c256ba835792.png)
+- [Native Camp Members Support Center](https://github.com/kaira01/FORMAT/wiki/Student's_CS-(Inquiry)-Page)
 
 <a name="form-request">
 
@@ -242,7 +242,7 @@ If the provided phone number is correct, they will receive a confirmation number
 
 - [About SMS Authentication](http://faq.nativecamp.net/print/faq/5789?category_id=193)
 
-- [Native Camp Members Support Center](https://i.gyazo.com/281d54218f0aee173406c256ba835792.png)
+- [Native Camp Members Support Center](https://github.com/kaira01/FORMAT/wiki/Student's_CS-(Inquiry)-Page)
 
 </a>
 

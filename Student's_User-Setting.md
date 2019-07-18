@@ -68,19 +68,7 @@ Users are allowed to update/ change/ add information on the respective fields an
 
 <br />
 
-<a name="change-image">
 
-**Change Photo**
-
-- Prior to a successful upload, an image is reviewed first if it passes the checkers and if it contains error or not. In case users upload the wrong file type, the error response is `register PC cannot be uploaded. Acceptable file types: gif, jpg, png`. This will render a blank/ default photo afterwards. 
-
-![failed photo upload](https://gyazo.com/0f757e39f58526f59fd063e94c6af932.png)
-
-> **Controller Name:** `AccountController/changeImage`
-
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#users) &nbsp; **Column:** `image_url`
-
-</a>
 
 <br />
 

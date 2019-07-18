@@ -46,7 +46,7 @@ Deactivating an account follows some steps. Here are the important things that u
 
 **Page Link**
 
-- :email: <u><a href="https://i.gyazo.com/f448ef3cb6a0634b1d53a40baa37da05.png" target="_blank">Contact Us Here</a></u> 
+- [Contact Us Here](https://github.com/kaira01/FORMAT/wiki/Student's_CS-(Inquiry)-Page#inquiries)
 
 *** 
 

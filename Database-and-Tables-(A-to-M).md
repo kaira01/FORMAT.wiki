@@ -15,6 +15,8 @@ Database Name: **`english`**
 
 - [country_codes](#country-codes)
 
+- [entertainer_video_management](#entertainer)
+
 - [inquiries](#inquiries)
 
 - [lesson_words](#lesson-words)
@@ -136,6 +138,22 @@ Database Name: **`english`**
 | Columns|      Data Type |  Description |
 |----------|:-------------:|------:|
 |Country_name|varchar(50)| name of a country (ex. Anguilla)|
+
+</a>
+
+***
+
+<a name="entertainer">
+
+> **Table_Name:** `entertainer_video_management`
+
+| Columns| Data Type |  Description |
+|----------|:-------------:|------:|
+|image_url|text|contains the URL of an image|
+|video_entertainer|varchar(50)|contains name of the celebrity entertainer|
+|video_id|varchar(50)|contains the identification of a video|
+|video_playtime|varchar(20)|contains the length of a video (example: 02:50)|
+|video_url|varchar(100)|contains the URL of a video|
 
 </a>
 

@@ -1,13 +1,13 @@
 
 ## About Native Speakers 
 
-This page mainly focuses about the Native English teachers.  
+This page is aimed for helping users learn more about the Native English teachers.  
 
 > **Controller Name:** `NativeSpeakerController` &nbsp; **Routes:** `/native_speaker`
 
 **Page Link** 
 
-- [Native Camp Members Support Center](https://gyazo.com/af726f2c39c48ca3c96223b36fd74a9b.png) 
+- [Native Camp Members Support Center](https://github.com/kaira01/FORMAT/wiki/Student's_CS-(Inquiry)-Page#inquiries) 
 
 ***
 

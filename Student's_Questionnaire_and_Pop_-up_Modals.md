@@ -13,6 +13,8 @@
 
    - [Lesson Environment Check](#lesson-environment-check)
 
+      - [Test Connect](#test-connect) 
+
       - [Form Validation](#form-lesson)
  
    - [Request SMS authentication](#request-sms-auth)
@@ -124,12 +126,17 @@ The lesson environment check is performed to determine whether the devices (brow
 <img src="https://gyazo.com/ef933b9fc86fbc2db4306fe4fa742ca7.png" alt="lesson check" width=650 height=400 />
  
 ***
+<a name="test-connect">
 
-Choosing 'ok' opens up a new page for checking the lesson environment. 
+**Test Connect**
+
+This page opens when the student chooses 'ok'. Browser, camera, microphones, pictures and audio are checked to determine if lessons are possible or not. 
 
 > **Controller Name:** `TestConnectController/registerConnect` &nbsp; **Routes:** `/test_connect/register-connect`
 
 <img src="https://i.gyazo.com/b9edeea34dface4fc6d8a179d4c0d4c2.png" alt="lesson check" width=650 height=400 />
+
+</a>
 
 <a name="form-lesson">
 

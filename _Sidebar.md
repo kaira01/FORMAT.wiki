@@ -39,7 +39,7 @@
 * [About unlimited number of lessons](https://github.com/kaira01/FORMAT/wiki/Student's_About-Unlimited-Number-of-Lessons-(How-to-Use-Tab))
 * [About Charges](https://github.com/kaira01/FORMAT/wiki/Student's_About-Charges-(How-to-Use-Tab))
 * [About Family Plan](https://github.com/kaira01/FORMAT/wiki/Student's_About-Family-Plan-(How-to-Use-Tab))
-* [Supported browser download]()
+* [Supported browser download](https://github.com/kaira01/FORMAT/wiki/Student's_Supported-Browser-Download-(How-to-Use-Tab))
 * [FAQ (Contact Us)](https://github.com/kaira01/FORMAT/wiki/Student's_FAQ-Page-(How-to-Use-and-Other-Tabs))
 
 </p></details>

@@ -50,7 +50,7 @@ Links to different pages are compiled in this section, making it easier for user
 |[About family plan](https://github.com/kaira01/FORMAT/wiki/Student's_About-Family-Plan-(How-to-Use-Tab))|[Lesson environment check](https://github.com/kaira01/FORMAT/wiki/Student's_Questionnaire_and_Pop_-up_Modals#test-connect)|[Questionnaire results / Voice of members](https://github.com/kaira01/FORMAT/wiki/Student's_Questionnaire-Results---Voice-of-Members-(Other-Tab))|
 |[Supported browser download](https://github.com/kaira01/FORMAT/wiki/Student's_Supported-Browser-Download-(How-to-Use-Tab)#request)||[interview](https://github.com/kaira01/FORMAT/wiki/Student's_Interview-(Other-Tab))|
 |[FAQ (Contact Us)](https://github.com/kaira01/FORMAT/wiki/Student's_FAQ-Page-(How-to-Use-and-Other-Tabs)#faq)||[Online English conversation experiences](https://github.com/kaira01/FORMAT/wiki/Student's_Online-English-Conversation-Experiences-(Other-TAB)#online)|
-|||[Celebrity English Conversation Lesson Videos]()|
+|||[Celebrity English Conversation Lesson Videos](https://github.com/kaira01/FORMAT/wiki/Student's_Entertainer's-English-Lesson-Lesson-Video-(Other-tab)#video)|
 |||[Media publication list](https://github.com/kaira01/FORMAT/wiki/Student's_Media-Publication-List#media)|
 |||[FAQ (Contact Us)](https://github.com/kaira01/FORMAT/wiki/Student's_FAQ-Page-(How-to-Use-and-Other-Tabs)#faq)|
 |||[blog]()|

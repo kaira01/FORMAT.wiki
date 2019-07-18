@@ -100,6 +100,7 @@ Campaigns are in a banner form and can be navigated through a slider, allowing e
 This section basically explains a 7-day free trial for new users. Below the **7 Days Free Trial** button is an overview of what the trial is about and what to expect next. Clicking the button opens up the [Registration Page](https://github.com/kaira01/FORMAT/wiki/Student's_Registration)
 
 <img src="https://gyazo.com/5698a0b8460230546f4ba92ff306ac8d.png" alt="free trial" width=800 height=450/>
+
 </a>
 
 ***
@@ -126,14 +127,18 @@ It basically explains the convenience of using Native Camp.
 
 [![what is online eng conversation NC](https://i.gyazo.com/9089e10915cd3db0e30e71fe5a582a32.gif)](https://gyazo.com/9089e10915cd3db0e30e71fe5a582a32)
 
+```
+. need a page link for the campaign-invite friends 
+
+```
 
 **Section Banners**
 
-- [Callan](https://gyazo.com/bc740c3f06749659df21ced713682ff1.png)
+- [Callan](https://github.com/kaira01/FORMAT/wiki/Student's_Callan-Method-(Learning-Management-Tab)#callan-1)
 
 - [Campaign-Invite Friends](https://gyazo.com/386ccae7e122ce4d26b7049421e61b75.png)
 
-- [Native Speaker](https://gyazo.com/aea92ee0a74c49d4670446dd7f6e5b27.png)
+- [Native Speaker](https://github.com/kaira01/FORMAT/wiki/Student's_About-Native-Speakers-(Find-a-Lecturer-and-Make-a-Reservation-Tab))
 
 </a>
 
@@ -146,13 +151,18 @@ Every cell has a button link which will direct users to respective pages. Merits
 
 <img src="https://gyazo.com/c51da0f5ce157644a61c4139ffa0d34e.png" alt="reasons" width=800 height=450 />
 
+```
+. replace the about lesson now link with how to use/ about lesson now
+
+```
+
 **Section Links**
  
-- [To instructor list](https://gyazo.com/893899cb93cb4149b42c4d32ffb69f4a.png) 
+- [To instructor list](https://github.com/kaira01/FORMAT/wiki/Student's_Instructor-List) 
 
 - [About the lesson now](https://gyazo.com/bec2036611f6c6bb819cb88d51318ac4.png)
 
-- [About unlimited number of lessons](https://gyazo.com/40d1063a570317a49a69bcaeeec3d74f.png)  
+- [About unlimited number of lessons](https://github.com/kaira01/FORMAT/wiki/Student's_About-Unlimited-Number-of-Lessons-(How-to-Use-Tab))  
 
 </a>
 
@@ -168,7 +178,7 @@ This section represents a part of user testimonials. Choosing the **About member
 
 **Section Link**
 
-- [About member's voice](https://gyazo.com/d762e7a927c1a636871e3e4164555e50.png)
+- [About member's voice](https://github.com/kaira01/FORMAT/wiki/Student's_Questionnaire-Results---Voice-of-Members-(Other-Tab))
 
 </a>
 
@@ -180,6 +190,13 @@ This section represents a part of user testimonials. Choosing the **About member
 This area explains the different plans that students can subscribe and agree to anytime. 
 
 <img src="https://gyazo.com/8fe9df9eb5ba62ff4cf6a1e658e3929d.png" alt="rate plan" width=800 height=450 />
+
+```
+. replace the coin purchase link with the usage/coin
+
+. replace charges link with usage/ price
+
+```
 
 **Section Links**
 
@@ -207,13 +224,18 @@ Every cell contains feature + buttons or links that will further discuss what th
 
 - [Amazon AppStore](https://gyazo.com/94b13ecca4cd4bb2d581ad9dce384b9b.png)
 
+```
+.replace about teaching materials link with usage/lesson_course
+
+```
+
 **Section Links**
 
-- [About the Callan Method](https://gyazo.com/bc740c3f06749659df21ced713682ff1.png)
+- [About the Callan Method](https://github.com/kaira01/FORMAT/wiki/Student's_Callan-Method-(Learning-Management-Tab))
 
 - [About teaching materials](https://gyazo.com/92cb68232826681fbbc9f81c536ab34e.png)
 
-- [About counseling](https://gyazo.com/1d2fee0ef2fbb6d0dc92f7749010305c.png)
+- [About counseling](https://github.com/kaira01/FORMAT/wiki/Student's_About-Counseling-(Find-a-Lecturer-and-Make-a-Reservation-Tab)#counseling-overview)
 
 </a>
 
@@ -224,9 +246,11 @@ Every cell contains feature + buttons or links that will further discuss what th
 
 <img src="https://i.gyazo.com/165b822772d24ed547702fccc497ada4.png" alt="steps for lesson" width=800 height=450 />
 
+
+
 **Section Link**
 
-- [Lesson Environment Check](https://i.gyazo.com/b9edeea34dface4fc6d8a179d4c0d4c2.png)
+- [Lesson Environment Check](https://github.com/kaira01/FORMAT/wiki/Student's_Questionnaire_and_Pop_-up_Modals#test-connect)
 
 </a>
 
@@ -251,7 +275,7 @@ Native Camp is introduced in different media outlets. These are some of them.
 
 **Section Link**
 
-- [To Media publication list](https://gyazo.com/c21120fa70df3377b234e3d20f2eb877.png)
+- [To Media publication list](https://github.com/kaira01/FORMAT/wiki/Student's_Media-Publication-List#media)
 
 </a>
 
@@ -260,7 +284,7 @@ Native Camp is introduced in different media outlets. These are some of them.
 
 ### 13. Native Camp Update 
 
-Here are some updates of NC which mostly center on message boards and everyone's review. 
+Here are some updates of NC which mostly center on message boards and everyone's review. Clicking any of the links redirect user to their respective pages. 
 
 <img src="https://gyazo.com/632a72d2758180af026c1a66ae03c204.png" alt="update" width=800 height=450 />
 

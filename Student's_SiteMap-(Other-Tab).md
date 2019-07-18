@@ -1,4 +1,10 @@
 ***
+```
+//certain links are in progress
+//need to update from time to time
+
+```
+
 
 ## LINKS
 
@@ -53,9 +59,9 @@ Links to different pages are compiled in this section, making it easier for user
 |||[Terms of service](https://github.com/kaira01/FORMAT/wiki/Student's_ToS,-Privacy-and-Maintenance#tos)|
 |||[Specified Commercial Transaction Law](https://github.com/kaira01/FORMAT/wiki/Student's_Notices#notation)|
 |||[About personal information handling](https://github.com/kaira01/FORMAT/wiki/Student's_ToS,-Privacy-and-Maintenance#privacy)|
-||||
-||||
-||||
+|||[sitemap](https://github.com/kaira01/FORMAT/wiki/Student%27s_SiteMap-%28Other-Tab%29/)|
+|||[Logout](https://github.com/kaira01/FORMAT/wiki/Student's_Login-&-Logout#logout)|
+|||[If you would like to rejoin]()|
 
 </a>
 

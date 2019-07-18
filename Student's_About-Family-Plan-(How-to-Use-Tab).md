@@ -1,5 +1,7 @@
 ```
 //resume with if your family has an account 
+//watch out for the links 
+ // consider making a separate page to write down the routes and controller 
 
 ```
 

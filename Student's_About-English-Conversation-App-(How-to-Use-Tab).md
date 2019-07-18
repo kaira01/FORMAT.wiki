@@ -1,3 +1,8 @@
+```
+//replace coin link 
+
+```
+
 ---
 
 <a name="top">
@@ -63,7 +68,7 @@ This page shows why NC  is a service that allows you to learn English conversati
 
 > Japanese Counselor Support 
 
-- [Click here for details >](https://gyazo.com/1d2fee0ef2fbb6d0dc92f7749010305c.png)
+- [Click here for details >](https://github.com/kaira01/FORMAT/wiki/Student's_About-Counseling-(Find-a-Lecturer-and-Make-a-Reservation-Tab)#counseling-overview)
 
 - [coins](https://gyazo.com/abdfd48c08c6ac4d0babc251727390d3.png)
 

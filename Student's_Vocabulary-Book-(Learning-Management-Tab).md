@@ -3,9 +3,9 @@
 
 ## LINKS 
 
-[Form Validation](#form)
+1. [Form Validation](#form)
 
-[Error Messages](#error)
+1. [Error Messages](#error)
 
 ***
 

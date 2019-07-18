@@ -66,7 +66,7 @@ Here covers the privacy policy of **NativeCamp** which covers the legal and prop
 
 ## 3. Maintenance 
 
-During maintenance period, the system prompts this message informing the students of the said event. 
+During maintenance period, the system prompts this message informing the active/ online students of the said program event. 
 
 > **Controller Name:** `MaintenanceController` &nbsp; **Routes:** `/maintenance`
 

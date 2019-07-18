@@ -41,9 +41,9 @@ This form requires users to fill in a valid **`mail address`** and **`password`*
 
 **Page Links**
 
-- [Native Camp Terms of Use](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png)
+- [Native Camp Terms of Use](https://github.com/kaira01/FORMAT/wiki/Student's_ToS,-Privacy-and-Maintenance#tos)
 
-- [About Personal Information Handling](https://gyazo.com/6bce0290700cc4cfb745673221525370.png)
+- [About Personal Information Handling](https://github.com/kaira01/FORMAT/wiki/Student's_ToS,-Privacy-and-Maintenance#privacy)
 
 ***
 
@@ -150,9 +150,9 @@ If all fields are correct and there are no error warnings, the second step requi
 
 **Page Links:** 
 
-- [Terms of Service](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png)
+- [Terms of Service](https://github.com/kaira01/FORMAT/wiki/Student's_ToS,-Privacy-and-Maintenance#tos)
 
-- [Handling of Personal Information](https://gyazo.com/6bce0290700cc4cfb745673221525370.png) 
+- [Handling of Personal Information](https://github.com/kaira01/FORMAT/wiki/Student's_ToS,-Privacy-and-Maintenance#privacy) 
 
 ***
 
@@ -260,9 +260,9 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
  
 **Page Links:** 
 
--  [Terms and Conditions](https://gyazo.com/b7cb8fed5933fd3faacd90eadfac52c3.png)  
+-  [Terms and Conditions](https://github.com/kaira01/FORMAT/wiki/Student's_ToS,-Privacy-and-Maintenance#tos)  
 
--  [Personal Information Protection Policy](https://gyazo.com/6bce0290700cc4cfb745673221525370.png) 
+-  [Personal Information Protection Policy](https://github.com/kaira01/FORMAT/wiki/Student's_ToS,-Privacy-and-Maintenance#privacy) 
 
 -  [Why enter credit card information](https://i.gyazo.com/8f1b8184dbdaab3d4f0222f1c5ec6991.png)
 

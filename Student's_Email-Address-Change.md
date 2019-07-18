@@ -26,19 +26,22 @@ This page allows a user to change his/her old email address to a new non-existin
 > **Table Name:** [users_email_confirms](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#email-confirm) **Columns:** `user_id, hash`  
 
 
+***
+
+**Change Email Complete**
+
 ![change add complete](https://gyazo.com/13477d421583c89cae34bb083c8f6736.png)
 
 > **Controller Name:** `AccountController/changeEmailComplete `&nbsp; **Routes:** `/account/change-email/complete`
+
 
 ***
 
 **Page Links**
 
- - [Native Camp Members Support Center](https://gyazo.com/e648a9156525e03650853f050796dbb1.png)
+ - [Native Camp Members Support Center](https://github.com/kaira01/FORMAT/wiki/Student's_CS-(Inquiry)-Page#inquiries)
 
- - [Questions](https://gyazo.com/e648a9156525e03650853f050796dbb1.png)
-
-***
+ - [Questions](https://github.com/kaira01/FORMAT/wiki/Student's_CS-(Inquiry)-Page#inquiries)
 
 <a name="form">
 

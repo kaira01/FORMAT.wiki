@@ -39,7 +39,7 @@ This will allow users to change their current/ old picture into a new one. Accep
 
 1. **`Image Upload`**
      
-    1.1 should not accept unacceptable file extensions 
+    1.1 restrict upload to unacceptable file extensions 
 
     1.2 should upload a single file ONLY
 

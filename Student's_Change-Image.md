@@ -1,5 +1,17 @@
+## LINKS
 
-## Change Image
+1. [Change Image](#change)
+
+   - [Form Validation](#form)
+
+   - [Error Message](#error)
+
+
+***
+
+<a name="change">
+
+## 1. Change Image
 
 This will allow users to change their current/ old picture into a new one. Acceptable files will be automatically displayed whereas a fail scenario occurs for wrong file formats. 
 
@@ -17,8 +29,11 @@ This will allow users to change their current/ old picture into a new one. Accep
 
 ![failed photo upload](https://gyazo.com/0f757e39f58526f59fd063e94c6af932.png)
 
+</a>
 
 ***
+
+<a name="form">
 
 **Form Validation**
 
@@ -44,7 +59,11 @@ This will allow users to change their current/ old picture into a new one. Accep
 
     2.5 should open user's local disk drive  
 
+</a>
+
 ***
+
+<a name="error">
 
 **Error Message**
 
@@ -52,6 +71,6 @@ This will allow users to change their current/ old picture into a new one. Accep
 |:---:|:---:|
 |_unacceptable file_|**`<filename.extension>`** cannot be uploaded. Acceptable file types: gif, jpg, png|
 
-
+</a>
 
 </a>

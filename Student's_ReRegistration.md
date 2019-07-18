@@ -36,7 +36,7 @@ The re-registration or re-enrollment page allows deactivated/ withdrawn **Native
 
 - [for those who have forgotten their password](https://github.com/kaira01/FORMAT/wiki/Student's_Login-&-Logout#forgotten-passwords) 
 
-- [Native Camp Members Support Center](https://gyazo.com/a2475f49dd7b1d8bbe3d33e87e9e1f79.png)
+- [Native Camp Members Support Center](https://github.com/kaira01/FORMAT/wiki/Student's_CS-(Inquiry)-Page#inquiries)
 
 ***
 

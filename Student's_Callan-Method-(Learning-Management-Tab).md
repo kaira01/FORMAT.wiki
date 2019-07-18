@@ -30,7 +30,7 @@
 
 ## 1. What is CALLAN Method 
 
-This page explains what Callan Method is about, including its benefits, features and steps. Clicking the **go the the instructor list page** button sends the user to the [instructor list page](https://github.com/kaira01/FORMAT/wiki/Student's_Instructor-List) 
+This page explains what Callan Method is about, including its benefits, features and steps. Clicking the **go the the instructor list page** button sends the user to the [instructor list page](https://github.com/kaira01/FORMAT/wiki/Student's_List-of-Instructors-(Find-a-Lecturer-and-Make-a-Reservation-Tab)) 
 
 > **Controller Name:** `CallanController` &nbsp; **Routes:** `/callan` 
 
@@ -49,6 +49,13 @@ This page basically explains the rules and how to take the Callan Method. Clicki
 > [Full Page View](https://gyazo.com/bccc99e54b16f557284748611e01261e.png)
 
 > **Controller Name:** `CallanController/flow_usage` &nbsp; **Routes:** `/callan/flow_usage` 
+
+```
+.replace link 
+
+- Here is a sample of Curran Method teaching materials
+
+```
 
 **Page Links**
 
@@ -73,6 +80,13 @@ This section explains the steps on purchasing Callan teaching materials(paperbac
 > [Full Page View](https://gyazo.com/382329be38142fca2d8e598a984f30bf.png) 
 
 > **Controller Name:** `CallanController/flow_purchase` &nbsp **Routes:** `/callan/flow_purchase`
+
+```
+.replace link 
+
+- here is a sample of curran method teaching material
+
+```
 
 **Page Links**
 
@@ -109,7 +123,7 @@ In this page, the steps on Callan registration and E-book textbook purchase are 
 
 - [Here is a sample of Curran Method teaching materials]()
 
-- [native camp support center]()
+- [native camp support center](https://github.com/kaira01/FORMAT/wiki/Student's_CS-(Inquiry)-Page)
 
 
 </a>
@@ -142,7 +156,7 @@ Installation and browsing instructions are presented in this page which will gui
 
 ## 5. Business Callan
 
-One of the types of Callan teaching method, this page further explains about relevant things that users are expected to know. Clicking the **Go to the Instructor List Page** button redirects the user to the [Instructor List](https://gyazo.com/56eff28132656f81a399fbb3313696d7.png)
+One of the types of Callan teaching method, this page further explains about relevant things that users are expected to know. Clicking the **Go to the Instructor List Page** button redirects the user to the [Instructor List](https://github.com/kaira01/FORMAT/wiki/Student's_List-of-Instructors-(Find-a-Lecturer-and-Make-a-Reservation-Tab))
 
 > [Full Page View](https://gyazo.com/44ce3c490fdf19a70c9c93480f037512.png)
 
@@ -166,7 +180,7 @@ One of the types of Callan teaching method, this page further explains about rel
 
 ## 6. Curran Kids
 
-This page explains about a lot of Callan-related concerns that are focused on helping the kids. **Go to the instructor list page** button redirects user to the [Instructor List](https://gyazo.com/56eff28132656f81a399fbb3313696d7.png)
+This page explains about a lot of Callan-related concerns that are focused on helping the kids. **Go to the instructor list page** button redirects user to the [Instructor List](https://github.com/kaira01/FORMAT/wiki/Student's_List-of-Instructors-(Find-a-Lecturer-and-Make-a-Reservation-Tab))
 
 > [Full Page View](https://gyazo.com/05a675aff9caf58e6a843699d093e77b.png) 
 

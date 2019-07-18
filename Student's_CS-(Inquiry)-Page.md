@@ -26,11 +26,21 @@ This is the contact service/ inquiry page that allows users to raise questions r
 
 ***
 
+**Inquiry Example**
+
 ![cs-inquiry](https://gyazo.com/8698fe95798b2ea4809c04f801168969.png) 
+
+***
+
+**Confirm and Send Inquiry**
 
 ![confirm and send](https://i.gyazo.com/4f7004f6fff93a8618b9630e136eccfc.png)
 
 > **Controller Name:** `CsController/confirm` &nbsp; **Routes:** `/cs/confirm/*`
+
+***
+
+**Complete the Inquiry**
 
 ![complete](https://i.gyazo.com/aa15220e9db7958c77b15642d0d7b19d.png)
 

@@ -13,7 +13,7 @@
 
 [1. User Settings](#user-settings)
  
- - [Change Image](#change-image) 
+ - [Change Image](https://github.com/kaira01/FORMAT/wiki/Student's_Change-Image#change) 
  - [Nickname Change](#nickname-change)
  - [E-mail Address Change](https://github.com/kaira01/FORMAT/wiki/Student's_Email-Address-Change)
  - [Change Password](https://github.com/kaira01/FORMAT/wiki/Student's_Change-Password)
@@ -38,13 +38,13 @@
 
 In this page, users can view their account information and can even make some modifications. The page is divided into four (4) sections, each contains either some fields or information. 
 
-&nbsp;&nbsp; a.) User Settings 
+a.) User Settings 
 
-&nbsp;&nbsp; b.) Notification Setting
+b.) Notification Setting
  
-&nbsp;&nbsp; c.) Profile Details 
+c.) Profile Details 
 
-&nbsp;&nbsp; d.) Unsubscribed 
+ d.) Unsubscribed 
 
 Users are allowed to update/ change/ add information on the respective fields anytime, except for the **nickname** and the **Member ID**. The nickname change requires **NativeCamp** Management's permission and the Member ID is a static field. It means that the user's member ID is for a lifetime to the extent of the program. 
 

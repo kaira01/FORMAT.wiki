@@ -1,17 +1,23 @@
 ***
 ## LINK 
 
-1. [Form Validation](#form)
+1. [Beginner's Guide](#about)
+
+    - [Form Validation](#form)
 
 ***
 
+<a name="about">
+
 ## Beginner's Guide 
 
-This page defines What is Online English Conversation "Native Camp"? 
+This page defines What is Online English Conversation "Native Camp"
+
+> **Controller Name:** `StaticController` &nbsp; **Routes:** `/about`
 
 ![Beginner's Guide Full Page View](https://gyazo.com/f064d0f69c4f0fad65ef4d8345402cfa.png)
 
-> **Controller Name:** `StaticController` &nbsp; **Routes:** `/about`
+</a>
 
 ***
 

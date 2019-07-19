@@ -7,22 +7,8 @@
 ```
 1. definition 
 2. error messages/ field conditions
-3. form validation
-4. meaning of the features
-5. pagination 
-6. links/ btns 
-
-
-on form validation 
-
-radio buttons
-checkbox
-dropdown
-links
-general buttons 
-pagination
-
-views order by 
-
+3. meaning of the features
+4. pagination 
+5. links/ btns 
 
 ```

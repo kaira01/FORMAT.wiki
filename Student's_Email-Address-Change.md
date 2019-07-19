@@ -1,19 +1,3 @@
-***
-<a name="TOP">
-
-## LINKS 
-
-1. [E-mail Address Change](#email-change)
-
-   - [Form Validation](#form)
-
-   - [Error Messages](#error)
-
-</a>
-
-***
-
-<a name="email-change">
 
 ## 1. E-mail Address Change
 
@@ -43,52 +27,6 @@ This page allows a user to change his/her old email address to a new non-existin
 
  - [Questions](https://github.com/kaira01/FORMAT/wiki/Student's_CS-(Inquiry)-Page#inquiries)
 
-<a name="form">
-
-**Form Validation**
-
-1. **`textboxes`** 
-
-   1.1 Required: `YES`
-
-   1.2 State: `Editable`
-
-   1.3 Maxlength: `100`
-
-   1.4 Valid Format: `email@example.com`
-
-   1.5 Case Sensitive: `NO`
-
-   1.6 Allow copy-paste of data: `YES`
-
-   1.7 email and email confirm textbox must match
-
-   1.8 should check for existing account (email textbox ONLY)
-  
-   1.9 should display error messages for invalid, empty and incorrect input
-   
-1. **`buttons`** 
-
-    2.1 Default State: `Enabled`
-
-    2.2 Clickable: `YES`
-
-    2.3 Allow shortcut key: `YES`
-
-    2.4 should redirect to the right pages 
-
-    2.5 should display messages appropriate for the condition/s 
-
-1. **`links`** 
-
-    3.1 Allow opening to new tab: `NO`
-
-    3.2 should follow consistency on mouseover
-
-    3.3 should redirect to the right URL/ screen
-
-***
-
 - If the user completes the process (and there are no error warnings at all), a display message is printed. `"An email has been sent to the new address.The change is complete when you access from the URL described in the email." ("新しいアドレス宛にメールを送信しました。メール内に記載されたURLからアクセスしていただくと変更が完了となります。")`
 
 - Clicking the e-mail address authentication URL on their email address will redirect them here. Unless the link is clicked and the process is completed, the registered email will remain. 
@@ -96,13 +34,8 @@ This page allows a user to change his/her old email address to a new non-existin
 - **Additional Note:** For added security protection, the authentication email expires within an hour. Performing changes onward will do nothing, so repetition of the whole process is very likely.
 
 
-</a>
 
 ***
-
-<a name="error">
-
-**Error Messages** 
 
 |Conditions| Error Messages |
 |:---:|--- |
@@ -112,10 +45,6 @@ This page allows a user to change his/her old email address to a new non-existin
 |_lack an '@' operator_|"Please include an '@' in the email address. `<value>` is missing an '@'"|
 |_contains special characters_| "Please enter a part followed by 'a'. `<value>` is incomplete"|
 |_mismatch fields_|"Your new email address is incorrect." ("新しいメールアドレスが違います。")|
-
-</a>
-
-</a>
 
 <br />
 

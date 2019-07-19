@@ -1,11 +1,3 @@
-***
-
-## LINK
-
-[Form Validation](#form)
-
-***
-
 ## Instructor's Review 
 
 This page displays the reviews and ratings from students. Student's information is not disclosed, however. Only the reviews, ratings and date can be seen. 
@@ -21,28 +13,6 @@ This page displays the reviews and ratings from students. Student's information 
 **For second pages & up :** 
 
 > **Controller Name:** `InstructorReviewController`  &nbsp; **Routes:** `/waiting/reviews/:tId/page::page`
-
-***
-
-<a name="form">
-
-**Form Validation**
-
-1. **`link`** 
-   
-    1.1 Allow opening to new tab/ window: `NO`
-
-    1.2 should perform according to the label description (ex. translate and revert to original text)
-
-1. **`pagination`**
-
-    2.1 10 per page is the maximum number of display
-
-    2.2 should have correct implementation of next and forward page 
-
-    2.3 forward button is disabled if currently on forward page
-
-    2.4 next button is disabled if currently on next page 
 
 ***
 

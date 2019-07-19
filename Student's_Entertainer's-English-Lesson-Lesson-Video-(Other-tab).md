@@ -6,8 +6,6 @@
 
 1. [Video List](#video)
 
-   - [Form Validation](#form)
-
    - [Video List Tachibana Sari](#tachibanasari)
 
    - [Video List Motoki Daisuke](#motokidaisuke)
@@ -64,36 +62,6 @@ Videos of celebrities and entertainers that experience **NativeCamp** are posted
 
 </a>
 
-***
-
-<a name="form">
-
-
-**Form validation**
-
-1. **`image links`**
-
-   1.1 on mouseover, links are blurred 
-
-   1.2 opens a new dialog box to play video
-
-   1.3 should redirect to the right page
- 
-1. **`text links`**
-
-   2.1 Allow opening to new tab: `NO`
-
-   2.2 should redirect to the right page
-   
-1. **`button`** 
-
-   3.1 Default State: `Enabled`
-
-   3.2 Clickable: `YES`
-
-   3.3 should redirect to the right page
-
-</a>
 
 ***
 

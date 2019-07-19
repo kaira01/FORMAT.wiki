@@ -10,10 +10,6 @@
 
 1. [Media Inquiry](#media-inquiry)
 
-1. [Form Validation](#form)
-
-1. [Error Messages](#error)
-
 </a>
 
 ***
@@ -108,56 +104,7 @@ Completing the inquiry allows a user to receive a `notice of acceptance of inqui
 
 ***
 
-<a name="form">
-
-**4. Form Validation**
-
-1. **`radiobuttons`**
-
-   1.1 Required: `YES`
-
-   1.2 State: `Editable`
-
-   1.3 Allow un-selection: `YES`
-
-   1.4 Allow single selection ONLY: `YES`
- 
-
-1. **`textbox/ textarea`**
-
-   2.1 Required: `YES` (except for fields that have no *)
-
-   2.2 State: `Editable`
-
-   2.3 Maxlength: `100` (for name, URL, Reply to email address, and Reply to e-mail address (for confirmation) textbox ONLY)
-
-   2.4 Maxlength: `20` (for phone number textbox ONLY)
-
-   2.5 Valid Format: `email@example.com` (for email address textbox ONLY) 
-
-   2.6 Allow letters and symbols: `NO` (for phone number textbox ONLY)
-
-   2.7 Case Sensitive: `NO`
-
-   2.8 Allow copy-paste of data: `YES`
-
-1. **`button`**
-
-   3.1 Default State: `Enabled`
-
-   3.2 Clickable: `YES`
-
-   3.3 should redirect to the right page/ screen
-
-</a>
-
-***
-
-<a name="error">
-
-</a>
-
-**5. Error Messages**
+**Error Messages**
 
 | Conditions | Error Messages | 
 | ---- | :----: |

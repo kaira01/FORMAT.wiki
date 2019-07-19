@@ -8,8 +8,6 @@
 
 1. [Contact History](#contact-history)
 
-   - [Form Validation](#form)
-
 </a>
 
 ***
@@ -83,59 +81,6 @@ _Example:_
 > **Table Name:** [inquiries](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28A-to-M%29/#inquiries) &nbsp; **Columns:** `inquiries.id, inquiries.user_id, inquiries.category`
 
 </a>
-
-***
-
-<a name="form">
-
-**Form Validation**
-
-1. **`links`** 
-
-   1.1 Allow opening to new screen/ URL: `NO`
-
-   1.2 should redirect to the right page 
-
-1. **`image links`**
-
-   2.1 Allow opening to new screen/ URL: `YES`
-
-   2.2 should have quality resolution 
-
-1. **`textarea/ textbox`** 
-
-   3.1 Required: `YES`
-
-   3.2 State: `Editable`
-
-   3.3 inquiry Message textarea maxlength: `1000`
-
-   3.4 Allow text-wrapping: `YES` (for inquiry Message textarea ONLY)
-
-   3.5 Allow copy-paste of data: `YES`
-
-1. **`button`** 
-
-   4.1 Default State: `Enabled`
-
-   4.2 Clickable: `YES`
-
-   4.3 should redirect to the right page 
-
-   4.4 an email must be received by the user after completing an inquiry
-
-1. **`dropdown`**
-
-   5.1 Required: `YES`
- 
-   5.2 Allow single selection ONLY: `YES`
-
-   5.3 Default Value: `Nothing in particular / unknown`
-
-   5.4 should have correct scrollbar implementation 
-
-</a>
-
 
 <br />
 

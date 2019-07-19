@@ -122,6 +122,8 @@ _Example:_
 
    4.3 should redirect to the right page 
 
+   4.4 an email must be received by the user after completing an inquiry
+
 1. **`dropdown`**
 
    5.1 Required: `YES`

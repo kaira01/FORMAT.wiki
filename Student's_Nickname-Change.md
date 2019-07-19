@@ -6,11 +6,7 @@
 
 1. [Nickname Change](#nickname)
 
-    - [Form Validation](#form)
-  
 1. [Member Information Change Inquiry](#cs)
-
-    - [Form Validation](#form-cs)
 
 </a>
 
@@ -26,39 +22,6 @@ For users wanting to change their current nickname with a new one, they will hav
 
 </a>
 
-***
-
-<a name="form">
-
-**Form validation**
-
-1. **`link`** 
-
-   1.1 Allow opening to new page : `YES`
-
-   1.2 on mouseOver, link is blurred 
-
-   1.3 should redirect to the right page
-
-1. **`button`** 
-
-   2.1 Default State: `Enabled`
-
-   2.2 Clickable: `YES`
-
-   2.3 exits the dialog box when clicked
-
-   2.4 no assigned shortcut key
-
-1. **`dialog box`**
-   
-   3.1 should contain the correct format 
-
-   3.2 exits when close button is clicked 
-
-   3.3 exits when user clicks anywhere outside the box 
-
-</a>
 
 *** 
 
@@ -86,7 +49,6 @@ NativeCamp members support center link redirects the users here. An error messag
 
 > **Controller Name:** `CsController/complete` &nbsp; **Routes:** `/cs/complete`
 
-</a>
 
 ***
 
@@ -114,36 +76,7 @@ This [dialog box](https://gyazo.com/1faa91d6a0715850cffda8d6be07ed0f.png) opens 
 
 ***
 
-<a name="form-cs">
-
-**`Form Validation`** 
-
-1. **`button`** 
-
-   1.1 Initial State: `Enabled` (except for the send back button)
-
-   1.2 Clickable: `YES` (except for send back button)
-
-   1.3 should redirect to the next page
-
-1. **`textarea`** 
-
-   2.1 Required: `YES` (except for reply_txt textarea)
-
-   2.2 State: `Editable` 
-
-   2.3 Maxlength: `1000` (for message textarea only)
-
-   2.4 Allow numbers, letters and symbols: `YES`
-
-   2.5 should display faq list for similar keywords [Example](https://gyazo.com/1c02053b01afffd96077d23401182007.png)
-
-   2.6 Allow text-wrapping: `YES`
-
-   2.7 Allow copy-paste of data: `YES`
-
 </a>
-
 
 <br />
 

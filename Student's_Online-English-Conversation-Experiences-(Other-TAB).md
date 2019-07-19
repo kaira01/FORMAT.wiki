@@ -10,8 +10,6 @@
 
    - [Callan Method Experience 10 Questions](#voice1)
 
-   - [Form Validation](#form)
-
 </a>
 
 ***
@@ -79,25 +77,6 @@ Ten important questions with answers about Callan Method experiences are present
 
 - [Click here for the callan method](https://github.com/kaira01/FORMAT/wiki/Student's_Callan-Method#callan-1)
 
-***
-
-<a name="form">
-
-**Form Validation**
-
-1. **`image links`**
-  
-     1.1 Allow opening to new tab/ page: `NO`
-
-     1.2 on mouseover, the image is blurred 
-
-1. **`links`**
-
-    2.1 Allow opening to new tab/ page: `NO`(except for textbook series and notice coinrate links)
-
-    2.2 should redirect to the right page (example: Philip teacher link redirects students to the teacher's profile)
-
-</a> 
 
 <br />
 

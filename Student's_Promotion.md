@@ -9,12 +9,8 @@
 
    - [Top Page](#top)
 
-   - [Form Validation](#form)
-
 1. [c009](#c009)
  
-   - [Form Validation](#form-c)
-
 </a>
 
 ***
@@ -55,25 +51,6 @@ This section shows the achievements that **NC** have made so far.
 
 - [Google Chrome](https://gyazo.com/7c0762384e5d8b8fc89fe389c121f4ef.png)
 
-<a name="form">
-
-**Form Validation**
-
-1. **`buttons`**
- 
-   1.1 Required: `NO`
-
-   1.2 Clickable: `YES`
-
-   1.3 should redirect to the right page
-
-1. **`links`** 
-
-   2.1 Allow opening to new tab: `YES`
-
-   2.2 should redirect to the right screen/ URL 
-
-</a>
 
 </a>
 
@@ -99,28 +76,6 @@ This page banner texts is **`Unlimited number of lessons for free for 7 days aft
 
 - [Contact Us](https://gyazo.com/ac843e830d04011e6529e2655083523c.png)
 
-
-<a name="form-c">
-
-**Form Validation**
-
-1. **`links`**  
-
-   1.1 Allow opening to new tab: `NO` (except for the Operating Company link)
-
-   1.2 should have red font color when clicked
-
-   1.3 should redirect to the right screen/ URL 
-
-1. **`button`** 
-
-   2.1 Required: `NO`
-
-   2.2 Clickable: `YES`
-
-   2.3 should redirect to the right page
-
-</a>
 
 </a>
 

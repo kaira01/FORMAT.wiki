@@ -5,13 +5,8 @@
 
 1. [NativeCamp Plaza](#nc-plaza)
 
-    - [Form Validation](#form)
-
 1. [Adding/Editing Topics & Deleting Comments](#add-edit-delete)
 
-    - [Form Validation](#form-add) 
-
-    - [Error Messages](#error)
 
 </a>
 
@@ -49,40 +44,6 @@ Found below **NC** Plaza, this area lists the topic and the number of comments o
 - [contact us](https://github.com/kaira01/FORMAT/wiki/Student's_CS-(Inquiry)-Page#inquiries) 
 
 - [NativeCamp Plaza Usage Rules](https://gyazo.com/e4b6d3f0dd66eada3481bff9aa7eef05.png)
-
-***
-
-<a name="form">
-
-**Form Validation**
-
-1. **`links`** 
-
-    1.1 Allow opening in new page: `YES`
-
-    1.2 should redirect to the right page/ URL 
-
-1. **`button`** 
-   
-    2.1 Default State: `Enabled`
-
-    2.2 Clickable: `YES`
-
-    2.3 should redirect to the right page 
-
-1. **`dropdown`**
-
-   3.1 Required: `YES`
-
-   3.2 Allow single selection ONLY: `YES`
-
-1. **`textbox`**
-
-   4.1 Required: `YES`
-
-   4.2 State: `Editable`
-
-   4.3 Allow copy-paste of data: `YES`
 
 ***
 
@@ -153,47 +114,7 @@ Deleting comments is only possible when the user created them. Otherwise, deleti
 
 </a>
 
-***
-
-<a name="form-add">
-
-**Form Validation**
-
-1. **`textarea`**
-
-   1.1 Required: `YES`
-
-   1.2 State: `Editable`
-
-   1.3 Maxlength: `1000`
-
-   1.4 Allow Text Wrap: `YES`
-
-1. **`buttons`** 
-
-   2.1 Default State: `YES`
-
-   2.2 Clickable: `YES`
-
-   2.3 should redirect to the right page
-
-1. **`link`** 
-
-   3.1 Allow opening to new tab: `YES`
-
-   3.2 should redirect to the right screen/ URL 
-
-1. **`dropdown`** 
-
-   4.1 Required: `YES`
-
-   4.2 Allow single selection ONLY: `YES`
-
-   4.3 should display the right result based on selected option
-
-</a>
-
-<a name="error">
+--- 
 
 **Error Messages**
 
@@ -202,8 +123,6 @@ Deleting comments is only possible when the user created them. Otherwise, deleti
 |_words exceed more than 1000 characters_|"Only up to 1000 characters" ("最大1000文字のみ。")|
 |_empty textarea_|"Please enter the content" ("内容を入力してください")|
 |_invalid topic_|"Invalid topic" ("無効なトピック")|
-
-</a>
 
 </a>
 

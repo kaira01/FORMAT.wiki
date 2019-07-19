@@ -7,6 +7,13 @@
 
 ## LINKS 
 
+
+1. [Textbooks](#textbooks)
+
+   A. [Choose from the course](#course)
+
+   B. [Choose from the type of teaching materials](#teaching-material)
+
 [Textbook Series news](#12)
 
 [Textbook Series speaking](#13)
@@ -21,11 +28,30 @@
 
 ## 1. Textbooks 
 
-Here, in this page, students can find out the right textbook that matches their level. They can either choose from the course of the type of teaching material 
+Here, in this page, students can find out the right textbook that matches their level. They can either choose from the COURSE of the type of TEACHING MATERIAL.  
 
 ### A. Choose from the Course 
 
 ![textbooks](https://gyazo.com/108ad2145a83dc41cbd39d924bf8be00.png)
+
+```html
+//here follows some requirements
+// rearrange later
+
+**Controller Name:** `TextbookController` &nbsp; **Routes:** `/textbook`
+table name 
+cols
+
+
+form validation 
+
+links 
+# of textbooks on display 
+level filter
+button 
+
+
+``
 
 ***
 

@@ -5,8 +5,6 @@
 
 1. [Guidepost to Advanced Campers](#orientation)
 
-   - [Form Validation](#form)
-
    - [Imagine a Goal](#orientation-goal)
 
    - [Find a Partner](#orientation-partner)
@@ -58,6 +56,7 @@ This page presents some English Learning trip notes.
 </a>
 
 ***
+
 <a name="orientation-continue">
 
 ### Let's Continue the Journey  
@@ -70,24 +69,3 @@ NC-related comments, stories, suggestions, etc. are posted here for users to vie
 
 </a>
 
-*** 
-
-<a name="form">
-
-**Form Validation** 
-
-1. **`buttons`**
-
-   1.1 Default State: `Enabled`
-
-   1.2 Clickable: `YES`
-
-   1.3 should redirect to the right page
-
-</a>
-
-<br />
-
-[Back to TOP](#top)
-
-***

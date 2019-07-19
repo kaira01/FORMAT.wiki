@@ -6,11 +6,7 @@
 
 1. [Notation](#notation)
 
-   - [Form Validation](#form)
-
 1. [Notice of Payment](#payment)
-
-   - [Form Validation](#form-payment)
 
 1. [Notice Coinrate](#coinrate)
 
@@ -48,18 +44,6 @@ Legal information based on the Act on Specified Commercial Transactions is prese
 
 - please apply for withdrawal from [here](https://github.com/kaira01/FORMAT/wiki/Student's_Account-Deactivation#deactivation-campaign)
 
-<a name="form">
-
-**Form Validation**
-
-1. **`links`**
-  
-     1.1 Allow opening to new tab/ page: `YES` (except for the account withdrawal link)
-
-     1.2 should redirect to the right page 
-
-</a>
-
 </a>
 
 ***
@@ -77,18 +61,6 @@ Changes in credit card payment agency company are presented here and are describ
 **Page Link**
 
 - [inquiry form](https://github.com/kaira01/FORMAT/wiki/Student's_CS-(Inquiry)-Page#inquiries)
-
-<a name="form-payment">
-
-**Form Validation**
-
-1. **`link`**
-  
-   1.1 Allow opening to new tab/ page: `YES` 
-
-   1.2 should redirect to the right page/ URL 
-
-</a>
 
 </a>
 

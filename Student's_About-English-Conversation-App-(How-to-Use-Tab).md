@@ -5,16 +5,6 @@
 
 ---
 
-<a name="top">
-
-## LINK 
-
-1. [Form Validation](#form)
-
-</a>
-
----
-
 ## About English Conversation App 
 
 This page shows why NC  is a service that allows you to learn English conversation using your smartphone or tablet anytime, anywhere. 
@@ -23,30 +13,6 @@ This page shows why NC  is a service that allows you to learn English conversati
 
 ![About App Full Page View](https://gyazo.com/5601d2ad194b459f45b60ed65678e783.png)
 
-
-***
-
-<a name="form">
-
-**Form Validation**
-
-1. **`buttons`** 
-
-   1.1 Default State: `Enabled`
-
-   1.2 Clickable: `YES`
-
-   1.3 can use tab + enter as shortcut keys 
-
-   1.4 should redirect to the right page/ screen 
-
-1. **`links`**
-
-   2.1 Allow opening to new tab/ window: `NO`
-
-   2.2 should redirect to the right page/ screen 
-
-</a>
 
 ***
 

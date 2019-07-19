@@ -5,21 +5,9 @@
 
 1. [Create an Account](#create-an-account)
 
-   - [Form Validation](#form)
-
-   - [Error Messages](#error)
-
 1. [User Information](#user-information)
 
-   - [Form Validation](#form-user)
-
-   - [Error Messages](#error-user)
-
 1. [Free Trial Registration](#free-trial-registration)
-
-   - [Form Validation](#form-free)
-
-   - [Error Messages](#error-free)
 
 1. [Notices](#notice)
 
@@ -47,70 +35,6 @@ This form requires users to fill in a valid **`mail address`** and **`password`*
 
 ***
 
-<a name="form">
-
-**Form Validation**
-
-1. **`email & e-mail address (for confirmation)textbox`** 
-
-    1.1 Required: `YES` 
-
-    1.2 State: `Editable` 
-
-    1.3 Maxlength: `100` 
-
-    1.4 Valid Format: `email@example.com` 
-
-    1.5 Case Sensitive: `NO`
-
-    1.6 Allow copy-paste of data: `YES`
-
-    1.7 email and email confirm textbox must match 
-
-    1.8 should check for existing account (email textbox ONLY)
-
-    1.9 should display error messages for invalid, empty and incorrect input 
-
-1. **`password & password (for confirmation) textbox`** 
-
-    2.1 Required: `YES`
-
-    2.2 State: `Editable`
-
-    2.3 Case-sensitive: `NO`
-
-    2.4 password and password_confirm textbox must match 
-
-    2.5 Allow copy-paste of data: `YES`
-
-    2.6 input mask: &bull;
-
-    2.7 should display error messages for invalid, empty and incorrect input 
-
-1. **`next button`** 
-
-    3.1 Default State: `Enable`
-
-    3.2 Shortcut Key: `None`
-
-    3.3 Allow Duplicate Entries: `No`
-
-    3.4 should redirect to the next page if all fields are correct  
-
-1. **`links`**
-
-    4.1  Allow opening to new tab: `YES`
-
-    4.2 should follow consistency on mouseover
-
-    4.3 should redirect to the right URL/ screen
-
-</a>
-
-***
-
-<a name="error">
-
 **Error Messages**
 
 | Mail Address Conditions  |   Error Messages |
@@ -132,7 +56,6 @@ This form requires users to fill in a valid **`mail address`** and **`password`*
 
 </a>
 
-</a>
 
 ***
 
@@ -154,75 +77,7 @@ If all fields are correct and there are no error warnings, the second step requi
 
 - [Handling of Personal Information](https://github.com/kaira01/FORMAT/wiki/Student's_ToS,-Privacy-and-Maintenance#privacy) 
 
-***
-
-<a name="form-user">
-
-**Form Validation**
-
-1. **`nickname textbox`** 
-
-   1.1 Required: `YES`
-
-   1.2 State: `Editable`
-
-   1.3 Maxlength: `50`
-
-   1.4 Allow Numbers and Letters: `YES`
-
-   1.5 Allow Symbols: `NO`
-
-   1.6 Allow copy-paste of data: `YES`
-
-   1.7 should display error messages for invalid, empty and incorrect input 
-
-1. **`birthday dropdowns (byear, bmonth and bday)`** 
-
-   2.1 Required: `YES`
-
-   2.2 State: `Editable`
-
-   2.3 Allow Single Selection ONLY: `YES`
-
-   2.4 should contain correct list of options 
-
-   2.5 should have proper scrollbar implementation 
-
-   2.6 should display an error message for empty fields 
-
-1. **`gender radio buttons (male, woman and unspecified)`**
-
-   3.1 Required: `YES` 
-   
-   3.2 State: `Editable`
-
-   3.3 Allow un-select: `YES`
-
-   3.4 Allow Single Selection ONLY: `YES`
-
-1. **`next button`**
-
-   4.1 Default State: `Enabled`
-
-   4.2 Clickable: `YES`
-
-   4.3 should redirect to the next page if all fields are correct 
-
-1. **`links`**
-
-    5.1  Allow opening to new tab: `YES`
-
-    5.2 should follow consistency on mouseover
-
-    5.3 should redirect to the right URL/ screen
-
-
-</a>
-
-
 *** 
-
-<a name= "error-user">
 
 **Error Messages**
 
@@ -231,8 +86,6 @@ If all fields are correct and there are no error warnings, the second step requi
 |_nickname is empty_ | "Nickname is a required item."("ニックネームは必須項目です。") |
 |_nickname contains special character/s_ |"Please enter half-width alphanumeric characters." ("半角英数字でご入力ください。") |
 |_birthdate is empty_ | "Date of birth is a required item."("生年月日は必須項目です。") |
-
-</a>
 
 </a>
 
@@ -278,90 +131,6 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
 
 *** 
 
-<a name="form-free">
-
-**Form Validation**
-
-1. **`next button`**
-
-   1.1 Default State: `Enabled`
-
-   1.2 Clickable: `YES`
-
-   1.3 should open a form for entering credit card information 
-
-1. **`return button`** 
-
-   2.1 Default State: `Enabled`
-
-   2.2 Clickable: `YES`
-
-   2.3 should return the page to its initial view 
-
-**
-
-1. **`credit card number textbox`** 
-
-   1.1 Required: `YES`
-
-   1.2 State: `Editable`
-
-   1.3 Allow copy-paste of data: `YES`
-
-   1.4 should display error messages for invalid, incorrect and empty input 
-    
-1. **`dropdowns (expiration date and month)`**
-
-   2.1 Required: `YES`
-
-   2.2 State: `Editable`
-
-   2.3 Allow single selection ONLY: `YES`
-
-   2.4 should display an error message for empty fields 
-
-1. **`credit card name textbox`**
-
-   3.1 Required: `YES`
-
-   3.2 State: `Editable`
-
-   3.3 Accepts copy-paste of data: `YES`
-
-   3.4 should display error message for invalid, incorrect and empty input 
-
-1. **`checkbox`** 
-
-   4.1 Required: `YES`
-
-   4.2 State: `Editable`
-
-   4.3 Allow un-select: `YES`
-
-   4.4 should display an error message if not clicked 
-
-1. **`Register for a free 7 day trial button`**
-
-   5.1 Default State: `Enabled`
-
-   5.2 Clickable: `YES`
-
-   5.3 should redirect to the next page if all fields are correct 
-
-1. **`links`**
-
-    6.1  Allow opening to new tab: `YES`
-
-    6.2 should follow consistency on mouseover
-
-    6.3 should redirect to the right URL/ screen
-
-</a>
-
-***
-
-<a name="error-free">
-
 **Error Messages**
 
 |  Conditions  |   Error Messages |
@@ -372,9 +141,6 @@ In order to continue using **NativeCamp** and to enjoy more or all of its privil
 |_no selected YEAR_ | "Please enter "expiration date (year)." ("「有効期限(年)」を入力してください。")|
 |_no selected EXPIRATION date MONTH and Year_ | "Please enter "expiration date (year)." ("「有効期限(年)」を入力してください。")|
 |_credit card name is incorrect / empty/ has special chars_ | "Card name incorrect Please enter the name written on the credit card in single-byte alphabets."("カード名義が正しくありません　クレジットカードに記載されている名前を半角英字で入力してください。") |
-
-
-</a>
 
 
 ***

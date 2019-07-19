@@ -5,23 +5,11 @@
 
 1. [Main Login Page](#main-login)
     
-    - [Form Validation](#form)
-
-    - [Error Messages](#error)
-   
 1. [Forgot Password](#forgotten-passwords) 
-
-    - [Form Validation](#form-pass)
-
-    - [Error Messages](#error-pass)
 
 1. [Forgot Mail Address](#forgot-mail)
 
-    - [Form Validation](#form-email)
-
 1. [Set Timezone](#set-timezone)
-
-    - [Form Validation](#form-set)
 
 1. [Logout](#logout)
 
@@ -53,70 +41,6 @@ This is the main login page form which will ask a user for a registered mail add
 - [Google PlayStore](https://gyazo.com/eec03d7986fb1bb4815fbd4c7d4c2283.png)
 
 ***
-<a name="form">
-
-**Form Validation**
-
-1. **`mail address textbox`**
-
-   1.1 Required: `YES`
-
-   1.2 State: `Editable`
-
-   1.3 Maxlength: `100`
-
-   1.4 Valid format: `email@example.com`
-
-   1.5 Allow copy-paste of data: `YES`
-
-   1.6 Case sensitive: `NO` 
-
-   1.7 should display error messages for invalid, incorrect and empty input 
-
-1. **`password textbox`** 
-
-   2.1 Required: `YES`
-
-   2.2 State: `Editable`
-
-   2.3 Input Mask: &bull;
-
-   2.4 should display error messages for invalid, incorrect and empty input
-
-1. **`Buttons`** 
-
-   3.1 Default State: `Enabled`
-
-   3.2 Clickable: `YES`
-
-   3.3 Allow 'Enter' shortcut key: `YES` (for login button ONLY)
-
-   3.4 should redirect to the right pages 
-
-   3.5 Allow opening to new tab: `YES` (for app store and google play buttons ONLY)
-
-   3.6 should display error messages for incorrect, empty and invalid input (for login button ONLY)
-
-1. **`checkbox`** 
-
-   4.1 Required: `NO`
-
-   4.2 State: `Editable`
-
-   4.3 Allow un-select: `YES`
-
-1. **`links`** 
-
-   5.1 Allow opening to new tab: `NO`
-
-   5.2 should follow consistency on mouseover 
-
-   5.3 should redirect to the right URL/ screen
-
-</a>
-
-*** 
-<a name="error">
 
 **Error Messages**
 
@@ -130,7 +54,6 @@ This is the main login page form which will ask a user for a registered mail add
 |_password is empty_ | "Please fill out this field." |
 |_password is wrong / incorrect_ |"There is an error in the email address or password" |
 
-</a>
 
 </a>
 
@@ -174,59 +97,6 @@ An activation link is sent on the enrolled email address of users which needs to
 
 ***
 
-<a name="form-pass">
-
-**Form Validation**
-
-1. **`mail address textbox`**
-
-    1.1 Required: `YES`
-
-    1.2 State: `Editable`
-
-    1.3 Valid format: `email@example.com`
-
-    1.4 Case sensitive: `NO`
-
-    1.5 Allow copy-paste of data: `YES`
-
-1. **`password and password (for confirmation) textbox`** 
-
-    2.1 Required: `YES`
-
-    2.2 State: `Editable`
-
-    2.3 Case Sensitive: `NO`
-
-    2.4 password and password_confirm textbox must match 
-
-    2.5  input mask: &bull; 
-
-1. **`buttons`** 
-
-    3.1 Default State: `Enabled` 
-
-    3.2 Clickable: `YES`
-
-    3.3 Allow shortcut key: `NO`
-
-    3.4 should redirect to the right pages 
-
-    3.5 should display error messages for invalid, incorrect and empty input (for save button ONLY)
-
-1. **`links`**
-
-    4.1 Allow opening to new tab: `NO`
-
-    4.2 should follow consistency on mouseover 
-
-    4.3 should redirect to the right URL/ screen
-
-</a>
-
-*** 
-<a name="error-pass">
-
 **Error Messages** 
 
 | Conditions  | Error Messages |
@@ -242,8 +112,6 @@ An activation link is sent on the enrolled email address of users which needs to
 
 </a>
 
-</a>
-
 ***
 
 <a name="forgot-mail">
@@ -255,33 +123,6 @@ Clicking the **※ If you have forgotten your e-mail address, please contact us 
 ![cs](https://i.gyazo.com/1de369ecbec68bfc66a2d3a0bdae824d.png)
 
 > **Controller Name:** `CsController`  **Routes:** `/cs/*`
-
-***
-<a name="form-email">
-
-**Form Validation**
-
-1. **`links`**
-
-   1.1 Allow opening to new tab: `NO`
-
-   1.2 should follow consistency on mouseover 
-
-   1.3 should redirect to the right URL/ screen
-
-1. **`button`** 
-
-   2.1 Default State: `Enabled`
-
-   2.2 Clickable: `YES`
-
-   2.3 Allow shortcut key: `NO`
-
-   2.4 should redirect to the right pages
-
-   2.5 Allow opening to new tab: `YES`
-
-</a>
 
 </a>
 
@@ -298,31 +139,6 @@ Confirming with the timezone sets up this display message next:
 
 <img src="https://gyazo.com/14902dfc94fd479c681684b8643a5594.png" alt="success" width=450 />
 
-***
-
-<a name="form-set">
-
-**Form Validation**
-
-1. **`dropdown`** 
-
-   1.1 Required: `YES`
-
-   1.2 Allow single selection ONLY: `YES`
-
-   1.3 Allow Typing: `NO`
-
-   1.4 should have proper scrollbar implementation
-
-1. **`buttons`**
-   
-   2.1 Default State: `Enabled`
-
-   2.2 Clickable: `YES`
-
-   2.3 should function accordingly based on the label description (ex. set button sets the selected timezone)
-
-</a>
 
 ***
 

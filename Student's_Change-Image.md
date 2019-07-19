@@ -65,7 +65,7 @@ This will allow users to change their current/ old picture into a new one.
 |:---:|:---:|
 |_unacceptable file_|**`<filename>`** cannot be uploaded. Acceptable file types: gif, jpg, png|
 |_max limit reaches above 5 mb_|Max limit upload size 5mb.|
-|_error occured_|Error uploading **`<filename>`**. Please try again. <br /> System error uploading **`<filename>`**. Contact webmaster.|
+|_error occured_|1. Error uploading **`<filename>`**. Please try again. <br /> 2. System error uploading **`<filename>`**. Contact webmaster.|
 |_no file selected for the upload_|No file Selected|
 
 </a>

@@ -8,8 +8,6 @@
 
 1. [With Favorite Teacher/s](#with-fave)
 
-   - [Form Validation](#form)
-
 </a>
 
 ***
@@ -68,50 +66,3 @@ _For large display:_
 
 ***
 
-<a name="form">
-
-**Form Validation**
-
-1. **`button`**
-  
-   1.1 Default State: `Enabled`
-
-   1.2 Clickable: `YES`
-
-   1.3 should refresh the page every time the user clicks it 
-
-1. **`link`**
-
-   2.1 Allow opening to new tab: `YES`
-
-   2.2 should redirect to the right screen/ URL 
-
-1. **`image`**
-
-   3.1 should contain quality resolution 
-
-   3.2 should be adjusted according to the preferred display 
-
-1. **`pagination`**
-
-   4.1 The maximum number of display per page is 30
-
-   4.2 Clickable: `YES`
-
-   4.3 first button is disabled if currently on First Page  
-
-   4.4 last button is disabled if currently on Last page
-
-   4.5 should have correct implementation of Forward and Next 
-
-   4.6 should have correct record display
-
-   4.7 displays are arranged in descending order based on teachers last login time
-
-</a>
-
-<br />
-
-[Back to TOP](#top)
-
-***

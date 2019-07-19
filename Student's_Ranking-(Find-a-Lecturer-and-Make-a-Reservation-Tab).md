@@ -5,8 +5,6 @@
 
 1. [Ranking](#ranking)
 
-   - [Form Validation](#form)
-
    - [tabs](#tabs)
 
    - [top section](#top)
@@ -32,37 +30,6 @@ This page displays the top 20 teachers who excel within a specific period of agg
 ![teacher's ranking](https://gyazo.com/078979fd582186fb5d24401aa946880d.png)
 
 </a>
-
-***
-
-<a name="form">
-
-**Form Validation**
-
-1. **`tabs`**
- 
-    1.1 should display the right display based on the tab's title 
-
-1. **`dropdown`** 
-
-    2.1 should display right result based on selected option 
-
-    2.2 Allow single selection: `YES`
-
-    2.3 Allow Typing: `NO`
-
-    2.4 should have correct scrollbar implementation
-
-1. **`button`**
- 
-    3.1 Default State: `Enabled`
-
-    3.2 Clickable: `YES`
-
-    3.3 should head to the top page when clicked 
-
-</a>
-
 
 ***
 

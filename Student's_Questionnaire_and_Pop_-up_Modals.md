@@ -5,27 +5,15 @@
 
 1. [Registration Questionnaire](#questionnaire)
 
-   - [Form Validation](#form)
-
-   - [Error Messages](#error)   
-
 1. [Pop-Up Modals](#popup) 
 
    - [Lesson Environment Check](#lesson-environment-check)
 
       - [Test Connect](#test-connect) 
-
-      - [Form Validation](#form-lesson)
  
    - [Request SMS authentication](#request-sms-auth)
 
-      - [Form Validation](#form-request)
-
    - [Enter Authentication Number](#enter-auth-number)
-
-      - [Form Validation](#form-enter)
-
-      - [Error Messages](#error-enter)
 
 
 </a>
@@ -46,58 +34,6 @@ Users need to provide answers in order to continue with the next process. The sy
 
 ***
 
-<a name="form">
-
-**Form Validation**
-
-1. **`radio buttons`** 
-
-    1.1 Required: `YES`
-
-    1.2 State: `Editable`
-
-    1.3 Allow un-selection: `YES`
-
-    1.4 Allow single selection ONLY: `YES`  
-
-1. **`texarea`**
-
-   2.1 Required: `YES`
-
-   2.2 Initial State: `Read Only` (except when the 'Other' radiobtn and/or checkbox is chosen)
-
-   2.3 Maxlength: `1000`
-
-   2.4 Allow Text wrapping: `YES`
-
-   2.5 Allow copy-paste of data: `YES`
-
-1. **`checkbox`** 
-
-   3.1 Required: `YES`
-
-   3.2 State: `Editable`
-
-   3.3 Allow un-selection: `YES`
-
-   3.4 Allow multiple selections: `YES`
-
-1. **`button`** 
-
-   4.1 Default State: `Enabled`
- 
-   4.2 Clickable: `YES`
-
-   4.3 should redirect to the right page 
-
-   4.4 Allow shortcut key: `NO`
-
-</a>
-
-
-*** 
-
-<a name="error">
 
 **Error Messages**
 
@@ -107,7 +43,6 @@ Users need to provide answers in order to continue with the next process. The sy
 |_'Other' is chosen, but no response on textarea (Q1, Q2)_|"If "Other" is selected, please enter a comment" ("その他」を選択された場合はコメントを入力してください。") |
 |_'Other' is chosen, but lack answers (Q3)_|"Please select one or more." ("どれか１つ以上選択してください。") |
 
-</a>
 
 </a>
 
@@ -138,27 +73,6 @@ This page opens when the student chooses 'ok'. Browser, camera, microphones, pic
 
 </a>
 
-<a name="form-lesson">
-
-**Form Validation**
-
-1. **`button`** 
-
-   1.1 Default State: `Enabled`
-
-   1.2 Clickable: `YES`
-
-   1.3 should redirect to the right page 
-
-1. **`links`** 
-
-   2.1 should redirect to the right page 
-
-   2.2 Allow opening to new page/ tab: `YES`
-
-</a>
-
-</a>
 
 ***
 
@@ -184,47 +98,6 @@ This will ask user for a valid phone number that follows the chosen country code
 
 - [Native Camp Members Support Center](https://github.com/kaira01/FORMAT/wiki/Student's_CS-(Inquiry)-Page)
 
-<a name="form-request">
-
-**Form Validation**
-
-1. **`links`** 
-
-   1.1 Allow opening to new pages: `YES`
-
-   1.2 should redirect to the right page 
-
-1. **`dropdown`** 
-
-    2.1 Required: `YES`
-
-    2.2 State: `Editable`
-
-    2.3 Allow single selection ONLY: `YES`
-
-    2.4 should have proper scrollbar implementation
-  
-1. **`textarea`**
-
-    3.1 Required: `YES`
-
-    3.2 State: `Editable`
-
-    3.3 Maxlength: `11`
-
-    3.4 Numeric ONLY
-
-1. **`button`**
-
-    4.1 Default State: `Enabled`
-
-    4.2 Clickable: `YES`
-
-    4.3 Allow shortcut key: `NO`
-
-    4.4 should redirect to the right page  
-
-</a>
 
 </a>
 
@@ -255,36 +128,6 @@ If the provided phone number is correct, they will receive a confirmation number
 
 ***
 
-<a name="form-enter">
-
-**Form Validation**
-
-1. **`links`** 
-
-   1.1 Allow opening to new tab/ page: `YES`
-
-   1.2 should redirect to the right page
-
-1. **`button`** 
-
-   2.1 Default 
-
-1. **`textarea`**
-
-   3.1 Required: `YES`
-
-   3.2 Maxlength: `4`
-
-   3.3 Numeric ONLY 
-
-   3.4 State: `Editable`
-
-</a>
-
-***
-
-<a name="error-enter">
-
 **Error Messages**
 
 |Conditions|Error Messages|
@@ -293,9 +136,6 @@ If the provided phone number is correct, they will receive a confirmation number
 |_empty_|There is an error in the authentication number. Please check again and enter. (認証番号に誤りがあります。再度ご確認の上、入力をお願いします。)|
 
 </a>
-
-</a>
-
 
 <br />
 

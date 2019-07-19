@@ -4,8 +4,6 @@
 
 // changes in tables have been made > refer to this https://github.com/VJSOL/NativeCamp/blob/master/user/Controller/AnnounceController.php#L25
 
-// include form validation 
-
 
 ```
 

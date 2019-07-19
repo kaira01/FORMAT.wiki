@@ -6,10 +6,6 @@
 
 1. [Account Deactivation](#account-deactivation)
 
-    - [Form Validation](#form)
-
-    - [Error Messages](#error)
-
 1. [Account Deactivation-Campaign](#deactivation-campaign)
 
 1. [Membership Type after Deactivation](#deactivation-type)
@@ -74,48 +70,6 @@ Should there are errors/ issues, this would be the display message:
 
 > **Controller Name:** `AccountDeactivationController` &nbsp; **Routes:** `/account/deactivation/error`
 
-***
-
-<a name ="form">
-
-**Form Validation**
-
-1. **`link`** 
-
-   1.1 Allow opening to new page/ tab: `NO`
-
-   1.2 should redirect to the right screen/ URL
-
-1. **`email notifications`** 
-
-   2.1 users should receive a notification of completion of NC withdrawal procedure  
- 
-1. **`button`** 
-
-   3.1 Default State: `Enabled`
-
-   3.2 Clickable: `YES`
-
-   3.3 should redirect to the right screen/ URL
-
-1. **`textarea`**
-
-   4.1 Required: `YES`
-
-   4.2 State: `Editable`
-
-   4.3 Maxlength: `3000` | Minlength: `1`
-
-   4.4 Allow text-wrapping: `YES`
-
-   4.5 Allow copy-paste of data: `YES`
-
-
-</a>
-
-***
-
-<a name="error">
 
 **Error Messages**
 
@@ -123,8 +77,6 @@ Should there are errors/ issues, this would be the display message:
 |---|:---:|
 |_free users want to withdraw_|"Free members can not withdraw" ("無料会員の方は退会ができません。")|
 |_empty reason of withdrawal field_|"Please indicate the reason for withdrawal." ("退会の理由を記載してください。")|
-
-</a>
 
 </a>
 

@@ -10,8 +10,6 @@
 
 1. [Sitemap](#sitemap)
 
-    - [Form Validation](#form)
-
 ***
 
 <a name="sitemap">
@@ -66,17 +64,3 @@ Links to different pages are compiled in this section, making it easier for user
 </a>
 
 ***
-
-<a name="form">
-
-**Form Validation**
-
-1. **`links`**
-
-    1.1. Allow opening to new tab: `NO` (except for Corporation, For educational institutions, FAQ (Contact Us), Lesson Environment Check and blog links)
-
-    1.2 should redirect to the right page 
-
-    1.3 on mouseOver, links are blurred 
-
-</a>

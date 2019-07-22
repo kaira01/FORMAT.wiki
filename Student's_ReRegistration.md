@@ -6,15 +6,7 @@
 
 1. [Re-registration](#re-registration)
 
-   - [Form Validation](#form)
-
-   - [Error Messages](#error)
-
 1. [Re-registration Credit Cards](#re-registration-cards)
-
-   - [Form Validation](#form-cards)
-
-   - [Error Messages](#error-cards)
 
 </a>
 
@@ -50,72 +42,6 @@ For the re-registration process, the users have to complete the reinstatement pr
 
 ***
 
-<a name="form">
-
-**Form Validation**
-
-1. **`mail address textbox`** 
-
-   1.1 Required: `YES`
-
-   1.2 State: `Editable`
-
-   1.3 Maxlength: `100`
-
-   1.4 Valid format: `email@example.com`
-
-   1.5 Allow copy-paste of data: YES
-
-   1.6 Case sensitive: NO
-
-   1.7 should display error messages for invalid, incorrect and empty input
-
-1. **`password textbox`** 
-
-   2.1 Required: `YES`
-
-   2.2 State: `Editable`
-
-   2.3 Input Mask: •
-
-   2.4 should display error messages for invalid, incorrect and empty input
-
-1. **`button`** 
-   
-   3.1 Default State: Enabled
-
-   3.2 Clickable: YES
-
-   3.3 Allow shortcut key: NO
-
-   3.4 should redirect to the right pages
-  
-1. **`links`** 
-
-   4.1 Allow opening to new tab: NO
-
-   4.2 should follow consistency on mouseover
-
-   4.3 should redirect to the right URL/ screen
-
-1. **`radio buttons`**
-
-   5.1 Required: `YES`
-
-   5.2 State: Editable
-
-   5.3 Allow un-select: YES
-
-   5.4 Allow Single Selection ONLY: YES
-
-   5.5 Default value: `Registered credit card`
-
-</a>
-
-***
-
-<a name="error">
-
 **Error Messages**
 
 |  Mail Address Conditions  |   Error Messages |
@@ -131,10 +57,8 @@ For the re-registration process, the users have to complete the reinstatement pr
 |_empty field_ | "Please fill out this field." |
 |_contains wrong/ special character(s)_ |" Password is incorrect." ("パスワードが正しくありません。")|
 
-</a>
 
 </a>
-
 
 ***
 
@@ -239,53 +163,6 @@ Enrolling for a new credit card follows the same procedures as the registered cr
 
 ***
 
-<a name="form-cards">
-
-**Form Validation**
-
-1. **`credit card number textbox`**
-
-    1.1 Required: YES
-
-    1.2 State: Editable
-
-    1.3 Allow copy-paste of data: YES
-
-    1.4 should display error messages for invalid, incorrect and empty input
-
-1. **`dropdowns (expiration date and month)`**
-
-    2.1 Required: YES
-
-    2.2 State: Editable
- 
-    2.3 Allow single selection ONLY: YES
-
-    2.4 should display an error message for empty fields
-
-1. **`credit card name textbox`**
-
-    3.1 Required: YES
-
-    3.2 State: Editable
-
-    3.3 Accepts copy-paste of data: YES
-
-    3.4 should display error message for invalid, incorrect and empty input
-
-1. **`buttons`**
-   
-    5.1 Default State: Enabled
-
-    5.2 Clickable: YES
-  
-    5.3 should redirect to the next page if all fields are correct, else error messages are returned 
-
-</a>
-
-*** 
-<a name="error-cards">
-
 **Error Messages**
 
 |  Conditions|  Error Messages |
@@ -301,8 +178,6 @@ Enrolling for a new credit card follows the same procedures as the registered cr
 |Connection Error |"Error : Connect Error"|
 |TelNo Error|"Error:The phone number is incorrect Please enter in single-byte numbers. The hyphen (-) is not necessary." ("Error : 電話番号が正しくありません　半角数字で入力してください。ハイフン(-)は必要ありません。")|
 |Invalid IP client| "Error:Payment failure" ("Error : 決済失敗")|
-
-</a>
 
 </a>
 

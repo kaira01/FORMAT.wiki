@@ -1,14 +1,3 @@
-
-***
-
-## LINKS 
-
-1. [Form Validation](#form)
-
-1. [Error Messages](#error)
-
-***
-
 ## Vocabulary Book 
 
 Allows users to **`register`**, **`update`** and **`delete`** words and their corresponding meanings  
@@ -21,41 +10,6 @@ Allows users to **`register`**, **`update`** and **`delete`** words and their co
 
 ***
 
-<a name="form">
-
-**Form Validation**
-
-1. **`textboxes`** 
-  
-   1.1 Required: `YES`
-
-   1.2 State: `Editable`
-
-   1.3 Allow copy-paste of data: `YES`
-  
-   1.4 Allow numbers, letters and symbols: `YES`
-
-1. **`buttons`** 
-   
-   2.1 Default State: `Enabled`
-
-   2.2 Clickable: `YES`
-
-   2.3 should perform according to text description
-
-   2.4 should not create duplicate entries/ records 
-    
-1. **`pagination`**
-
-   3.1 page limit is 5 
-
-   3.2 Words are alphabetically arranged in ascending ORDER
-
-</a>
-
-***
-<a name="error">
-
 **Error Messages** 
 
 |Conditions|Error Messages|
@@ -66,4 +20,3 @@ Allows users to **`register`**, **`update`** and **`delete`** words and their co
 |_deleting a word and its meaning_|"english.fdc-inc.com says Are you sure you want to delete it?" ("english.fdc-inc.com says 本当に削除してよろしいですか？") |
 |_field has a combination of special characters_|"english.fdc-inc.com says Please enter in the alphabet." ("english.fdc-inc.com says アルファベットで入力して下さい。")|
 
-</a>

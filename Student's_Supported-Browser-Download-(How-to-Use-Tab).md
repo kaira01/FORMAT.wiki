@@ -2,8 +2,6 @@
 
 1. [Request for Compatible Browser Download](#request)
 
-    - [Form Validation](#form)
-
 ***
 
 <a name="request">
@@ -25,17 +23,5 @@ This page presents the compatible browsers and the flow after a successful downl
 - [Google Chrome download here](https://gyazo.com/7c0762384e5d8b8fc89fe389c121f4ef.png)
 
 - [questions please contact us](https://github.com/kaira01/FORMAT/wiki/Student's_CS-(Inquiry)-Page#inquiries)
-
-<a name="form">
-
-**Form Validation**
-
-1. **`links`**
-
-    1.1 Allow opening to new tab: `YES`
-
-    1.2 should redirect to the right page 
-
-</a>
 
 </a>

@@ -42,15 +42,6 @@ Here, in this page, students can find out the right textbook that matches their 
 table name 
 cols
 
-
-form validation 
-
-links 
-# of textbooks on display 
-level filter
-button 
-
-
 ``
 
 ***

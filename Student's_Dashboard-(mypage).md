@@ -114,26 +114,6 @@ If the student has any reservation/s, the reservation information will be on dis
 
 <a name="crowded-lesson">
 
-## Crowded Lesson
-
-For lessons that are crowded/ full, this will be on display. 
-
-![crowded lesson](https://i.gyazo.com/e6b329728ab014456e5c5569a34f16ff.png)
-
-Choosing the crowd calendar opens a Crowd Calendar table that describes the lesson forecast on a particular time period and day. Indications signify the status of a lesson during a particular period and will guide students when to take a lesson and when not to. Texts highlighted in `'red'` signifies the days of the week while time periods are found on the left side with a `'green'` highlight. 
-
-- ◎ - signifies that its a preferable time for taking a lesson 
-
-- 〇 - signifies that lessons are relatively easy to take 
-
-- △ - signifies that lessons are very crowded 
-
-- × - signifies that within that period, maintenance is ongoing 
-
-![crowd calendar](https://gyazo.com/1895ee130e6299c73a076971f292799d.png)
-
-> **Controller Name:** `CrowdCalendarController` &nbsp; **Routes:** `/crowd_calendar`
-
 
 </a>
 

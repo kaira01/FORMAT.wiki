@@ -8,8 +8,6 @@
 
 1. [Personal Information Handling](#privacy)
 
-    - [Form Validation](#form)
-
 1. [Maintenance](#maintenance)
 
 </a>
@@ -45,18 +43,6 @@ Here covers the privacy policy of **NativeCamp** which covers the legal and prop
 **Page Link**
 
 - [Native Camp Members Support Center](https://github.com/kaira01/FORMAT/wiki/Student's_CS-(Inquiry)-Page#inquiries)
-
-<a name="form">
-
-**Form Validation**
-
-1. **`link`** 
-
-   1.1 Allow opening to new tab: `YES`
-
-   1.2 should redirect to the right page 
-
-</a>
 
 </a>
 

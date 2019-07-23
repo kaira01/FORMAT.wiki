@@ -1,10 +1,5 @@
 ---
 
-```
-> modified
-> need a link for the instructor list
-```
-
 <a name="top">
 
 ## LINKS 
@@ -26,9 +21,6 @@ This page displays teachers individual reviews and ratings from students. Studen
 **First page:**
 
 **Controller Name:** `InstructorReviewController`  &nbsp; **Routes:** `/waiting/reviews/:tId`
-
-**Condition:** `SQL Query Optimization` &nbsp; **Table Name:** [users_class_evaluations](https://github.com/VJSOL/NativeCamp/wiki/Database-and-Tables-(N-to-Z)#userclass-evaluation) &nbsp; **Columns:** `id, user_comment, created, rate`
-
 
 ***
 

@@ -22,23 +22,26 @@ For corporate-related concerns, users can choose the [Click here for companies](
 
 ![Corporate](https://i.gyazo.com/a2b06f06753422dfcccf51486ad7c6ce.png)
 
-> **Controller Name:** `CorporateController/cs` &nbsp; **Routes:** `/corporate/cs`
+**Controller Name:** `CorporateController/cs` &nbsp; **Routes:** `/corporate/cs`
+
+***
 
 **Confirm the Inquiry**
 
 ![corporation confirm ](https://i.gyazo.com/96fb3f8eb01fec9293153d957c8b2de7.png)
 
-> **Controller Name:** `CorporateController/cs_confirm` &nbsp; **Routes:** `/corporate/cs/confirm`
+**Controller Name:** `CorporateController/cs_confirm` &nbsp; **Routes:** `/corporate/cs/confirm`
+
+***
 
 **Complete the Inquiry**
 
-Completing the inquiry allows a user to receive a `notice of acceptance of inquiry` email with the content and the company name included on the mail. 
+Completing the inquiry allows a user to receive a **`notice of acceptance of inquiry`** email with the content and the company name included on the mail. 
 
 ![corporation complete](https://i.gyazo.com/bb426361010a13ac8d6bb7af4ae11afa.png)
 
-> **Controller Name:** `CorporateController/cs_complete` &nbsp; **Routes:** `/corporate/cs/complete`
+**Controller Name:** `CorporateController/cs_complete` &nbsp; **Routes:** `/corporate/cs/complete`
 
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) | [corporates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28A-to-M%29/#corporates)  &nbsp; **Columns:** `users.email, users.native_language2, corporates.company_name, corporates.name, corporates.url, corporates.email, corporatescontact_number, corporates.memo `
 
 </a>
 
@@ -52,13 +55,17 @@ With regard to school concerns and such, users can choose the [Click here for ed
 
 ![School](https://i.gyazo.com/a2b06f06753422dfcccf51486ad7c6ce.png)
 
-> **Controller Name:** `CorporateController/school_cs` &nbsp; **Routes:** `/school/cs`
+**Controller Name:** `CorporateController/school_cs` &nbsp; **Routes:** `/school/cs`
+
+***
 
 **Confirm the Inquiry**
 
 ![School confirm ](https://i.gyazo.com/96fb3f8eb01fec9293153d957c8b2de7.png)
 
-> **Controller Name:** `CorporateController/school_cs_confirm` &nbsp; **Routes:** `/school/cs/confirm`
+**Controller Name:** `CorporateController/school_cs_confirm` &nbsp; **Routes:** `/school/cs/confirm`
+
+***
 
 **Complete the Inquiry**
 
@@ -66,9 +73,7 @@ Completing the inquiry allows a user to receive a `notice of acceptance of inqui
 
 ![School complete](https://i.gyazo.com/bb426361010a13ac8d6bb7af4ae11afa.png)
 
-> **Controller Name:** `CorporateController/school_cs_complete` &nbsp; **Routes:** `/school/cs/complete`
-
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) | [corporates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28A-to-M%29/#corporates) &nbsp; **Columns:** `users.email, users.native_language2, corporates.company_name, corporates.name, corporates.url, corporates.email, corporates.contact_number, corporates.memo `
+**Controller Name:** `CorporateController/school_cs_complete` &nbsp; **Routes:** `/school/cs/complete`
 
 </a>
 
@@ -82,13 +87,17 @@ For media personnel and media-relevant concerns, users can choose the [Media and
 
 ![media](https://i.gyazo.com/7d7afdf986f1ce4ab75ed8dae13a4f28.png)
 
-> **Controller Name:** `CsController/media` &nbsp; **Routes:** `/cs/media`
+**Controller Name:** `CsController/media` &nbsp; **Routes:** `/cs/media`
+
+***
 
 **Confirm the Inquiry**
 
 ![media confirm ](https://i.gyazo.com/96fb3f8eb01fec9293153d957c8b2de7.png )
 
-> **Controller Name:** `CsController/media_confirm` &nbsp; **Routes:** `/cs/media_confirm`
+**Controller Name:** `CsController/media_confirm` &nbsp; **Routes:** `/cs/media_confirm`
+
+***
 
 **Complete the Inquiry**
 
@@ -96,9 +105,7 @@ Completing the inquiry allows a user to receive a `notice of acceptance of inqui
 
 ![media complete](https://i.gyazo.com/bb426361010a13ac8d6bb7af4ae11afa.png)
 
-> **Controller Name:** `CsController/media_complete` &nbsp; **Routes:** `/cs/media_complete`
-
-> **Table Name:** [users](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28N-to-Z%29/#users) | [corporates](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables-%28A-to-M%29/#corporates)  &nbsp; **Columns:** `users.email, users.native_language2, corporates.company_name, corporates.name, corporates.url, corporates.email, corporates.contact_number, corporates.memo`
+**Controller Name:** `CsController/media_complete` &nbsp; **Routes:** `/cs/media_complete`
 
 </a>
 

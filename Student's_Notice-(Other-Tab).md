@@ -4,6 +4,7 @@
 
 // changes in tables have been made > refer to this https://github.com/VJSOL/NativeCamp/blob/master/user/Controller/AnnounceController.php#L25
 
+> table name: Filtered Announce 
 
 ```
 
@@ -39,14 +40,7 @@
 
 ***
 
-- In the example below, there are two announcements for the month of JUNE 2019. 
-
-- All announcements have **To the news list** link. This returns the students to the page above where they can choose any  announcements. 
-
-- And in order for users to easily navigate one announcement from the another, **forward and next** links are situated below. 
-
 ![first announcement](https://i.gyazo.com/3a0b5adddcca2363c9c0e550ad797c40.png)
-
 
 <img src="https://gyazo.com/8028730552f147470ab07d4024ead3f9.png" alt="second announce" width=650 />
 
@@ -56,11 +50,6 @@
 ***
 
 > **Controller Name:** `AnnounceController` 
-
-> **Table Name:** [announces](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#announces) &nbsp; **Columns:** `id, title, disp_date`  
-
-> **Table Name:** [notifications_read](https://github.com/kaira01/FORMAT/wiki/Database-and-Tables/#notif-read) &nbsp; **Columns:** `id, notif_id, notif_type, user_id, seen_flg, read_flg, created, modified, created_ip, modified_ip` 
-
 
 ***
 

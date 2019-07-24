@@ -28,8 +28,6 @@ These users can access their dashboard after they are logged in. Premium users c
 
 ![Premium Paid and Free Users](https://gyazo.com/f77ee6a4664b49b8b3ccfa45964e3a9e.png)
 
-> **Controller Name:** `MyPageController` &nbsp; **Routes:** `/mypage`
-
 </a>
 
 ***
@@ -38,7 +36,7 @@ These users can access their dashboard after they are logged in. Premium users c
 
 ## 2. Temporary Users
 
-Users who haven't completed their registration. those who have not entered their credit card info too
+Users who haven't completed the registration and those who have not entered their credit card info are considered as temporary users. 
 
 ![Temporary Users](https://i.gyazo.com/520062d9d139d1d7b4ef7177f8b015b1.png)
 
@@ -55,37 +53,20 @@ Users who haven't completed their registration. those who have not entered their
 
 Withdrawn/ unsubscribed users won't be able to login unless they re-enroll and completed the process. 
 
-For Re-enrollment > [Re-registration](https://github.com/kaira01/FORMAT/wiki/Student's_ReRegistration)
-
-For Account Deactivation > [Account Deactivation](https://github.com/kaira01/FORMAT/wiki/Student's_Account-Deactivation)
-
 ![Withdrawn Users](https://i.gyazo.com/fe82388fbfbc9573992aaff42f89acd9.png)
 
-```
-Here are some factors that users have to be mindful of: 
-
-- Even if you are withdrawn once, it is possible to inherit your previous account information and rejoin. 
-
-- When rejoining, data such as user information at the time of withdrawal, coins, lesson history, chat history, word book, favorites etc. will be inherited. 
-
-- After the re-enrollment procedure, it will be the monthly settlement date starting from the re-enrollment date.
-```
 </a>
 
 ***
-
 
 <a name="free-users">
 
 ## 4. Free Users
 
-7 day free trial period 
+Free users experience a 7-day free trial period. After that, they can subscribed to the premium plan and experience all of its benefits.  
 
 ![Free Users](https://i.gyazo.com/4fa4352a9f737ebcb3116163502bcff1.png)
 
-> **Controller Name:** `MyPageController`
-
-> **Routes:** `/mypage`
 
 </a>
 
@@ -96,25 +77,11 @@ Here are some factors that users have to be mindful of:
 
 ## 5. Corporate Users
 
-representative and members 
-
+Corporate representatives have the greater control on almost anything. They will also shoulder the expenses on behalf of all the acknowledged members.
+ 
 ![Corporate Users](https://i.gyazo.com/99026c10aa2411c6aed9bb57b30caeac.png)
 
-> **Controller Name:** `MyPageController`
-
-> **Routes:** `/mypage`
-
-
 </a>
-
-
-```
-- which to document? the representative, member or both 
-
-- possible conditions 
-
-- steps and process 
-```
 
 ***
 
@@ -124,23 +91,11 @@ representative and members
 
 ## 6. Family Users
 
-parent and members
+Family users consist of a parent and members. The parent is usually the one who enroll members and will also pay for the monthly payment. 
 
 ![Family Users](https://i.gyazo.com/31c9d043ac34f54160ec33d2db1efd24.png)
 
-> **Controller Name:** `MyPageController`
-
-> **Routes:** `/mypage`
-
 </a>
-
-```
-- which to document? the representative, member or both 
-
-- possible conditions 
-
-- steps and process 
-```
 
 <br />
 

@@ -91,7 +91,7 @@ Corporate representatives have the greater control on almost anything. They will
 
 ## 6. Family Users
 
-Family users consist of a parent and members. The parent is usually the one who enroll members and will also pay for the monthly payment. 
+Family users consist of a parent and members. Parents/ representatives are the ones who can manage the plan by enrolling, stopping or cancelling it. In other words, family management. They are also the ones who will shoulder the expenses on members behalf. 
 
 ![Family Users](https://i.gyazo.com/31c9d043ac34f54160ec33d2db1efd24.png)
 

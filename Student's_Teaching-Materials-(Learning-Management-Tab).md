@@ -1,12 +1,16 @@
 ---
 
+<a name="top">
+
 ## LINKS 
 
 1. [Textbooks](#textbooks)
     * [Choose from the course](#course)
     * [Choose from the type of teaching materials](#teaching)
 1. [Level Indication](#level)
-1. [Course, teaching material diagnosis](#course)
+1. [Course, teaching material diagnosis](#courses)
+
+</a>
 
 *** 
 
@@ -40,6 +44,8 @@ Users can either choose based on the COURSE or the TYPE OF TEACHING MATERIAL.
 
 ***
 
+<a name="level">
+
 ## 2. Level Indication 
 
 This page presents 7 set levels which are used as the basis for selecting teaching materials. 
@@ -48,10 +54,20 @@ This page presents 7 set levels which are used as the basis for selecting teachi
 
 ![textbook levels](https://gyazo.com/893b9d148503bfcfd15c64a2606ec57e.png) 
 
+</a>
+
 ***
+
+<a name="courses">
 
 ## 3. Course, teaching materials diagnosis 
 
 This provides recommended course/ teaching materials which can help users. Refer to this [link](https://github.com/VJSOL/NativeCamp/wiki/Course,-Teaching-Material-Diagnosis#course) for more information. 
 
 </a>
+
+</a>
+
+<br />
+
+[Back to TOP](#top)

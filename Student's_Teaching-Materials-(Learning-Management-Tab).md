@@ -1,58 +1,57 @@
-```
-//still working 
-//use the part of the url (for example: /textbook/series/51) 
-//use 51 as the #
-
-
-[Textbook Series news](#12)
-
-[Textbook Series speaking](#13)
-
-[Textbook Series 5 minutes discussion](#51)
-
-[Textbook Series Grammar](#/5#class31)
-
-[Textbook Series Practice Pronunciation](#63)
-
-```
 ---
 
 ## LINKS 
 
-
 1. [Textbooks](#textbooks)
+    * [Choose from the course](#course)
+    * [Choose from the type of teaching materials](#teaching)
+1. [Level Indication](#level)
+1. [Course, teaching material diagnosis](#course)
 
-   A. [Choose from the course](#course)
+*** 
 
-   B. [Choose from the type of teaching materials](#teaching-material)
-
+<a name="textbooks">
 
 ## 1. Textbooks 
 
-Users can either choose from the COURSE or the TYPE OF TEACHING MATERIAL.  
+Users can either choose based on the COURSE or the TYPE OF TEACHING MATERIAL.  
 
-### A. Choose from the Course 
+<a name="course">
+
+* **Choose from the Course** 
 
 **Controller Name:** `TextbookController` &nbsp; **Routes:** `/textbook`
 
 ![textbooks](https://gyazo.com/108ad2145a83dc41cbd39d924bf8be00.png)
 
-- Clicking any of the links redirect the user to the course page where a more detailed explanation of courses are presented. _(For detailed explain, create separate pages for the courses)_
-
-- Level filter ranges from 1-7 in which 7 is the highest level and 1 is the lowest. Students can choose the range between the minimum and the maximum limit and the system displays the relevant results. 
-
-course, teaching materials diagnosis redirects here > https://github.com/kaira01/FORMAT/wiki/Course,-Teaching-Material-Diagnosis 
-
+</a>
 
 ***
 
-### B. Choose from the type of teaching materials 
+<a name="teaching">
 
-> **Controller Name:** `TextbookController`  &nbsp; **Routes:** `/textbook`
+- **Choose from the type of teaching materials** 
+
+**Controller Name:** `TextbookController`  &nbsp; **Routes:** `/textbook`
 
 ![teaching material type](https://gyazo.com/0465583bf3c88e0873bb21078f1c8e0f.png)
 
-_(For detailed explain, create separate pages for the courses)_
+</a>
 
+***
 
+## 2. Level Indication 
 
+This page presents 7 set levels which are used as the basis for selecting teaching materials. 
+
+**Controller Name:** `TextbookController/levels` &nbsp; **Routes:** `/textbook/levels`
+
+![textbook levels](https://gyazo.com/893b9d148503bfcfd15c64a2606ec57e.png) 
+
+***
+
+## 3. Course, teaching materials diagnosis 
+
+This provides recommended course/ teaching materials which can help users. Refer to this [link](https://github.com/VJSOL/NativeCamp/wiki/Course,-Teaching-Material-Diagnosis#course) for more information. 
+
+</a>

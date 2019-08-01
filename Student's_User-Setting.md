@@ -1,9 +1,3 @@
-```
-//still working 
-
-// need an individual page for some features/ tab 
-
-```
 
 ***
 
@@ -11,17 +5,19 @@
 
 ## LINKS 
 
-[1. User Settings](#user-settings)
+<details><summary>1. User Settings</summary><p>
  
- - [Change Image](https://github.com/kaira01/FORMAT/wiki/Student's_Change-Image#change) 
- - [Nickname Change](#nickname-change)
- - [E-mail Address Change](https://github.com/kaira01/FORMAT/wiki/Student's_Email-Address-Change)
- - [Change Password](https://github.com/kaira01/FORMAT/wiki/Student's_Change-Password)
- - [Credit Information Change](#credit-info-change)
- - [Add a Coin](#add-coin)
- - [Usage Details (Web Receipt Issued)](#usage-details)
- - [Campaign Details](#campaign-details)
- - [Family Management](#family-management)
+1.1 [Change Image](https://github.com/kaira01/FORMAT/wiki/Student's_Change-Image#change) 
+1.2 [Nickname Change](#nickname-change)
+1.3 [E-mail Address Change](https://github.com/kaira01/FORMAT/wiki/Student's_Email-Address-Change)
+1.4 [Change Password](https://github.com/kaira01/FORMAT/wiki/Student's_Change-Password)
+1.5 [Credit Information Change](#credit-info-change)
+1.6 [Add a Coin](#add-coin)
+1.7 [Usage Details (Web Receipt Issued)](#usage-details)
+1.8 [Campaign Details](#campaign-details)
+1.9 [Family Management](#family-management)
+
+</p></details>
 
 [2. Notification Setting](#notification-setting)
 
@@ -32,57 +28,18 @@
 </a>
 
 ***
-# STUDENT'S ACCOUNT SETTING 
-
-<br />
-
-In this page, users can view their account information and can even make some modifications. The page is divided into four (4) sections, each contains either some fields or information. 
-
-a.) User Settings 
-
-b.) Notification Setting
  
-c.) Profile Details 
+## 1. User Settings 
 
- d.) Unsubscribed 
-
-Users are allowed to update/ change/ add information on the respective fields anytime, except for the **nickname** and the **Member ID**. The nickname change requires **NativeCamp** Management's permission and the Member ID is a static field. It means that the user's member ID is for a lifetime to the extent of the program. 
-
-<br />
-
-<a name="user-settings">
-
-## User Settings 
-
-- The User Settings section consists of the users information in **Nativecamp**.
-
-- It can be accessed in two different ways: 
-   
-  _a. Students can choose the 'User Setting' under the "Configuration" tab or;_
-
-  _b. Click their photo between the word top and the number of coins._
- 
--  Links are provided at the right part which will allow the users to modify/ add/ manage details. Of course, each link _(except for the nickname change)_ opens to a new tab. 
+Users are allowed to update/ change/ add information on the respective fields anytime, except for the **nickname** and the **Member ID**. The nickname change requires **NativeCamp** Management's permission and the Member ID is STATIC.
 
 ![user settings](https://gyazo.com/7f111a0454488396f7e89e8f75ab71af.png)
 
-<br />
-
-
-
-<br />
-
 ***
 
-<a name="nickname-change">
+1.1 
 
-**Nickname Change**
 
-- A [Nickname change](https://gyazo.com/6ab29cf67e1d55d82bc4b6bc077c9682.png) will only happen once the user contacts the **NC** Management Team. 
-
-- With that said, a link is available which will direct the user to the [Member Information Page Inquiry](t). Click [here](https://github.com/kaira01/FORMAT/wiki/Student's-CS-(Inquiry)-Page) for more information about CS/ INQUIRY.
-
-</a>
 
 ***
 
@@ -196,67 +153,54 @@ If successful, the display result would be like this. Clicking the **return to t
 
 **Campaign Details**
 
-- This section consists the details of a campaign. Currently, **NC** features refer a friend campaign which encourages the users to invite their family, friends, relatives, neighbors, etc to **NativeCamp**. 
-
-- Besides the steps on how to invite people, an invitation link and Q&A's are also presented which will further explain how the campaign works. 
-
 ![campaign invite friends ](https://gyazo.com/dad53a9dc4431dbeb47079b12d20c2e7.png)
 
 </a>
 
-<br />
 
 ***
+
 <a name="family-management">
 
 **Family Management**
 
-- In the family management section, users can add a family member that will also use the **NativeCamp** features. With that, they will automatically become the representative. Choosing the [add family member](https://gyazo.com/26b7befad27b29794c633f6b8e21ef26.png) button will open a new page for adding a new family member. [Details of family plan are here>](https://gyazo.com/96b2d17d86b21e4a7f44a107b836ebb1.png) link is found at the upper right side which explains a lot of things about family plan. 
-
 ![Family management](https://gyazo.com/0d69773bb09e239cc8fe9ffd24885678.png) 
 
-> **Controller Name:** `FamilyController` &nbsp; **Routes:** `/family`
+**Controller Name:** `FamilyController` &nbsp; **Routes:** `/family`
 
 refer to this for more info [About Family Plan](https://github.com/kaira01/FORMAT/wiki/Student's_Account-Setting#family-management)
 
 </a>
 
 </a>
-<br />
 
-***
 ***
 
 <a name="notification-setting">
 
 ## Notification Setting
 
-- In this section, users can choose between turning the notification on or off whether its an **E-mail magazine delivery, Notification of reservation lesson** or **Reservation lesson cancellation email notification**. Changing the notification status can be done anytime without having to click a link or a button. 
-
 ![notification setting](https://gyazo.com/3656c50b5ba920b2a014bfc7d9e7d43e.png)
 
-> **Controller Name:** `AccountController`&nbsp; **Routes:** `/account`
+ **Controller Name:** `AccountController`&nbsp; **Routes:** `/account`
 
 </a>
-<br />
+
 
 ***
-***
+
+```
+
+```
 <a name ="profile-details">
 
 ## Profile Details
 
-- This section basically describes the users basic information such as **sex, birthday, country of citizenship and residence**. 
-
-- Although country of citizenship and residence fields are not required, both sex and birthday fields have asterisk(*) on them which denotes that they are required items. `*The mark is a required item` cannot be empty. 
-
-- Users also get to choose between displaying their profile publicly or privately. 
-
-- Empty fields return error messages which will restrict the user to save changes unless data are place. If the required items contain fields, the system returns a message at the top of the page that states `"Your profile has been updated"("あなたのプロフィールが更新されました。")`. This suggests a successful update. 
+ `"Your profile has been updated"("あなたのプロフィールが更新されました。")`. This suggests a successful update. 
 
 ![profile details](https://gyazo.com/e41f16a59f39acb2cc5ec9a2878b511d.png)
 
-> **Controller Name:** `AccountController`&nbsp; **Routes:** `/account`
+ **Controller Name:** `AccountController`&nbsp; **Routes:** `/account`
 
 |Conditions| Display Messages|
 |--- |--- |
@@ -265,24 +209,15 @@ refer to this for more info [About Family Plan](https://github.com/kaira01/FORMA
 
 </a>
 
-<br />
-
 ***
-***
-
-<br />
 
 <a name="unsubscribed">
 
 ## Unsubscribed
 
-- For users who want to deactivate/ withdraw their account, simply clicking the right link will direct them to a new tab which contains some information on how to unsubscribed. To have more idea on how this works, [Procedure of Withdrawal is this>](https://github.com/kaira01/FORMAT/wiki/Student's-Account-Deactivation). 
-
-- Whether users are thinking of taking a short or a long-term break, **NativeCamp** accepts re-enrolled user. This is a reason why a link for the **re-enrollment procedure** is available. Choosing the [Click here](http://faq.nativecamp.net/print/faq/4900) link will open a faq page instead. 
-
 ![unsubscribed](https://gyazo.com/cb93d557cc0cd34872ea3ef2819847a9.png)
 
-> **Controller Name:** `AccountController`&nbsp; **Routes:** `/account`
+**Controller Name:** `AccountController` &nbsp; **Routes:** `/account`
 
 </a>
 

@@ -1,9 +1,9 @@
-```
-not sure about conditions 
+***
+## LINKS 
 
-```
+***
 
-## Card Information Change 
+## 1. Card Information Change 
 
 Users can change/ update the information of their credit card. 
 
@@ -11,10 +11,14 @@ Users can change/ update the information of their credit card.
 
 
 ***
+* fail and success cards follow the same conditions 
 
-> success 
+* 
 
-> fail 
+* even if the cards were successfully registered, users won't still be able to have the privileges that success cards have. users will redirect to the settings page afterward. 
+
+![fail card complete]https://gyazo.com/4988c88fd1445f9f7b066979ec19711b
+
 
 For fail cards, 
 

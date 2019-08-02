@@ -29,6 +29,7 @@ Users can change/ update the information of their credit card.
 
 ![credit card info change](https://gyazo.com/064029ee59ec80c997286c39a6b818e7.png) 
 
+***
 
 **Error Messages**
 
@@ -82,5 +83,3 @@ Family members can't change their credit cards as long as they're part of a fami
 <br />
 
 [Back to TOP](#top)
-
-

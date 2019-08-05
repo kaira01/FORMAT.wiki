@@ -12,6 +12,13 @@
 
 *** 
 
+```
+//member tries to add more coins 
+
+this will return this error message > https://gyazo.com/9ab20dc45fc3c19e9cc9c42e893b8817 
+
+```
+
 <a name="coin">
 
 ## 1. Coin 

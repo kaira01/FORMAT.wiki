@@ -1,43 +1,63 @@
+*** 
+
+## LINKS 
+
+1. [Reservation List](#reservationlist)
+
+**CATEGORIES:** 
+1. [Under Reservation](#underreservation)
+1. [Lesson Completed](#lessoncompleted)
+1. [Cancel Already](#cancel)
+1. [All](#all)
+
+*** 
+
 ## Reservation List 
 
-This page presents a list of completed, reserved and canceled lessons. 
+Pagination: **`20`**
 
-**No Corresponding Lessons**
-
-![Reservation List](https://gyazo.com/e34223efdcb712e6bd21a77a914b1544.png) 
+Sorting Condition: **`DESCENDING ORDER based on Lesson Date and Time`**
 
 **Controller Name:** `LessonReservationController` &nbsp; **Routes:** `/lesson-reservation`
 
-```
-no displays for these routes
+**1.1 Not Empty**
 
-./lesson-reservation/textbook
-./lesson-reservation/update-reservation
+> [screenshot](https://gyazo.com/36d58e85bffd5eb48b1fe79cdcc3726d.png)
 
-```
+***
 
-```
+**1.2 Empty** 
 
-https://gyazo.com/26855e7e3b76a3f6e88e2d5f9495c00c.png
+![reservation list](https://gyazo.com/ef3cf66050b0f1c1a56a30c0dd13c49d.png) 
 
-//change of teaching materials 
+*** 
 
-https://gyazo.com/ae1e1269ac7f8549c2c38e22d8ef867a.png 
+## 2. Under Reservation Category
 
-// cancel reservation 
+**`Under Reservation`** category is where students who booked a lesson can find lesson info.  
 
-https://gyazo.com/50fd70de818670c36c445fcc2a1d8d2c.png
+![under reservation](https://gyazo.com/a68a1a592fc7386180928e123a11fec2.png)
 
-> included here are the lesson reservation contents such as date and time of reservation, teacher name and the number of cancellations
+*** 
 
-> display msg after successful cancellation (https://gyazo.com/0f10bd24659db6e664b5a5ed9675f18e.png)
-```
-```
-possible conditions; 
+**2.1 Change Teaching Materials** 
 
-> for reservations < 1; display message is "There are no lessons corresponding to the conditions." 
-> current time and date + set timezone is on display
-> pagination 
-> status from reserved to cancelled 
+Every time the student changes the teaching material, the teacher receives an email. 
 
-```
+<img src="https://gyazo.com/4320c6a35f34e61c78c597214809cc3f.png" alt="changematerial" width=630 height=500 /> 
+
+*** 
+
+**2.2 Cancel Reservation** 
+
+Student cancels the reservation. Once completed, the reservation will be remove from the **`Under Reservation`** category and will be moved to **`Cancel Already`** category. 
+
+![cancel reservation](https://gyazo.com/e2dee818acda8f1fbcac7ec2a50dc41a.png)
+
+*** 
+
+## 3. Lesson Completed 
+
+If the reservation status is completed, the reservation will be moved to **`Lesson Completed`** category. 
+
+

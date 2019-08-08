@@ -32,7 +32,9 @@ Sorting Condition: **`DESCENDING ORDER based on Lesson Date and Time`**
 
 *** 
 
-## 2. Under Reservation Category
+## CATEGORIES: 
+
+## 2. Under Reservation
 
 **`Under Reservation`** category is where students who booked a lesson can find lesson info.  
 
@@ -56,8 +58,20 @@ Student cancels the reservation. Once completed, the reservation will be remove 
 
 *** 
 
-## 3. Lesson Completed 
+## 2. Lesson Completed 
 
 If the reservation status is completed, the reservation will be moved to **`Lesson Completed`** category. 
 
+*** 
 
+## 3. Cancel Already
+
+what if the teacher cancels? 
+
+// student cancellation works here 
+
+*** 
+
+## 4. All 
+
+lists all the sorting conditions from the under reservation, lesson completion and cancelled ones too. 

@@ -1,12 +1,23 @@
 ```
 TRY THE COUNSELOR on staging with marj account (check the WaitingController for more ideas)
 
+//these would need purchase of teaching materials before a lesson will be done
+//retrace your steps similar to a normal lesson; always check the controller 
+
+SUDDEN CALLAN RESERVATION 
+SUDDEN TOEIC RESERVATION 
+SUDDEN EIKEN RESERVATION 
+***
+
+
+LESSON FAIL AND LESSON FINISH 
+
 ```
 *** 
 
 ### LINKS  
 
-<details><summary>1. Sudden Normal Lesson/ Lesson Now</summary><p>
+<details><summary>1. Sudden Lesson(Lesson Now)</summary><p>
 
    * [Before the Lesson](#beforelesson)
    * [During the Lesson](#duringlesson)
@@ -14,7 +25,7 @@ TRY THE COUNSELOR on staging with marj account (check the WaitingController for 
 
 </p></details>
 
-<details><summary>2. Reserved Lesson</summary><p>
+<details><summary>2. Reserved Lesson(Booking Lesson)</summary><p>
 
    * [Before the Lesson](#before)
    * [During the Lesson](#during)
@@ -28,48 +39,81 @@ TRY THE COUNSELOR on staging with marj account (check the WaitingController for 
 
 <a name="beforelesson">
 
- * ### Before the Lesson 
+> ### Before the Lesson 
 
-Go to teacher's profile 
-
+On Teacher's Profile, student chooses the [`Go to Lesson Now`](https://gyazo.com/2e3eff9cb22940fc1e09bef623062049.png) button
 
 </a>
 
-* BOOK a LESSON 
-* ON TEACHER'S  PROFILE, CHOOSE THE `GO TO LESSON NOW` BUTTON (https://gyazo.com/2e3eff9cb22940fc1e09bef623062049.png)
-* no coin is required 
-* SCREENSHOTS FOR THE DISPLAY DIALOG 
-* MODALS (CHECK FOR BOTH SIDES)
-* WHAT ARE THE GUIDELINES? (https://english.fdc-inc.com/usage/lesson_start)
-* CONTROLLER AND ROUTES
-* CAN THE SETTINGS GET ADJUSTED? 
+*** 
+
+<a name="duringlesson">
+
+> ### During the Lesson 
+
+```(Finish and Fail)```
+
+**The Lesson Was Completed**
+
+![lesson completed](https://gyazo.com/fcd17e913586b46f8b08b59cdd86bb21.png)
 
 *** 
 
-wait/class 
+**Change Teaching Material**
 
-THE LESSON WAS COMPLETED > https://gyazo.com/fcd17e913586b46f8b08b59cdd86bb21.png 
-CHANGING TEACHING MATERIAL SELECTION > https://gyazo.com/44cff22629c716253c01174070996751.png 
-RECONNECT BUTTON WHEN YOU NEED HELP > https://gyazo.com/c12e711be53173c44bc491b052f611ad.png 
-STUDENT'S LESSON PAGE > https://gyazo.com/c755a3c8d2f783e89b5d4f021d8fe3d3.png 
-CHAT LOGS > https://gyazo.com/00b40a9c45c840ec8a058d53e4b04ba1.png 
+![change teaching material](https://gyazo.com/44cff22629c716253c01174070996751.png)
 
-SIDEBAR == 
-teacher's profile with chat box > https://gyazo.com/626d9393399e7d3478cbf81ea3340608.png 
-CHANGE TEACHING MATERIALS > https://gyazo.com/478b858557e432d0174aa4aed2ea69c8.png 
-MEMO > https://gyazo.com/3df4192a42274e9de287e0665d5bda2f.png 
-TRANSLATION > https://gyazo.com/9c93b35bb8591e10dae07ea39adc52c2.png 
-HELP > https://gyazo.com/512687572496e8f33858008ec2a43b54.png 
-HELP PHRASE > https://gyazo.com/593565f649d25017f4c415d944190874.png 
-FONT SIZE SMALL > https://gyazo.com/356c76ec1fd063fd9ee399efe155c861.png 
-FONT SIZE BIG > https://gyazo.com/4f09a8556348ac8ef13db882e0794dee.png 
+*** 
 
-TOP 
-https://gyazo.com/51ae0d060317f758382bc1a69ec79d99.png 
+**Reconnect Button When You Need Help**
+
+![reconnect button when you need help](https://gyazo.com/c12e711be53173c44bc491b052f611ad.png)
+
+*** 
+
+**Student's Lesson View**
+
+**Controller Name:** `WaitingController/startClass` &nbsp; **Routes:** `/waiting/class`
+
+![waiting class](https://gyazo.com/89136cf780da4c3c2ec40969333463b6.png)
+
+***  
+
+**Various Menus/ Settings**
+
+* Teacher's Profile with Chatbox > [`link`](https://gyazo.com/626d9393399e7d3478cbf81ea3340608.png) 
+* Change Teaching Materials > [`link`](https://gyazo.com/478b858557e432d0174aa4aed2ea69c8.png)
+* Memo > [`link`](https://gyazo.com/3df4192a42274e9de287e0665d5bda2f.png)
+* Translation > [`link`](https://gyazo.com/9c93b35bb8591e10dae07ea39adc52c2.png) 
+* Help > [`link`](https://gyazo.com/512687572496e8f33858008ec2a43b54.png)
+* Help Phrase > [`link`](https://gyazo.com/593565f649d25017f4c415d944190874.png)
+* Font Size > [`link`](https://gyazo.com/4f09a8556348ac8ef13db882e0794dee.png)
+
+*** 
+
+**Cancel/ End Lesson**
+
+Student decides to [`exit`](https://gyazo.com/51ae0d060317f758382bc1a69ec79d99.png) the lesson. 
+
+![cancel /end lesson](https://gyazo.com/884008a6274886a3c88179003ed8ac60.png) 
+
+```
+**Chat Logs**
+
+![chat logs](https://gyazo.com/00b40a9c45c840ec8a058d53e4b04ba1.png)
+
+```
+
+</a>
+
+***  
+
+> ### After the Lesson 
 
 
-CANCEL LESSON / END LESSON 
-https://gyazo.com/884008a6274886a3c88179003ed8ac60.png 
+*** 
+
+
 
 
 LESSON FINISH 

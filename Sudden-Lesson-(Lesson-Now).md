@@ -71,35 +71,35 @@ On Admin side, the [`Finish Pattern`](https://gyazo.com/0fee223d1f98b13328c62ea0
 
 *** 
 
-_Questionnaires to answer (in order of display sequence):_
+**Questionnaires:**
 
-> **How was the Communication Status**
+> Q1: **How was the Communication Status**
   
 <img src="https://i.gyazo.com/17130b93ebf020613c6c9ff596facefc.png" alt="communication" width=650 height=520 />
 
 *** 
 
-> **How was the Content of the Teaching Material**
+> Q2: **How was the Content of the Teaching Material**
 
 <img src="https://gyazo.com/b346ffdf4b88b1e1948a832c07435527.png" alt="content" width=650 height=320 />
 
 *** 
 
-> **How was the Teacher taught** 
+> Q3: **How was the Teacher taught** 
 
 <img src="https://gyazo.com/b3b7f40f9ae973b1922b9915567e2f74.png" alt="teacherrate" width=650 height=550 />
 
 *** 
 
-> **Thank You for the Cooperation**
+**Thank You for the Cooperation**
 
-Students can choose between changing or not changing the [`teaching material selection`](https://i.gyazo.com/050514273058476a27bac454abc1e97d.png) 
+Students can choose between changing or not changing the [`teaching material selection`](https://i.gyazo.com/050514273058476a27bac454abc1e97d.png) which will be use in the next lesson. 
 
 <img src="https://gyazo.com/f1e74ef756bb80fbb6969a94fdee6a0f.png" alt="cooperation" width=650 height=320 /> 
  
 ***  
 
-> **Thank You for the Lesson** 
+**Thank You for the Lesson** 
 
 ![thank you for the lesson](https://gyazo.com/d711731975c44d0f650a2dfe7423d24c.png) 
 

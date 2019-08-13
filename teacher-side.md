@@ -22,7 +22,7 @@ after registration from the admin side
 
 *** 
 
-// link 
+5 mins review time > there is an image displayed when this happens 
 
 > 
 

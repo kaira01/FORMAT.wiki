@@ -1,6 +1,9 @@
 ```
 //GUIDELINES I HAVE TO CONSIDER 
-//refer to standards on student cancellation for more info Or check this one out [link](https://english.fdc-inc.com/usage/reservation_rules)
+* refer to standards on student cancellation for more info Or check this one out [link](https://english.fdc-inc.com/usage/reservation_rules)
+* what if student enroll on a lesson with low coins? 
+
+
 
 BEFORE THE LESSON 
 . student follows the suggested steps, success ? fail ? 
@@ -18,8 +21,9 @@ RESERVATION RULES
 . late or missed reservations > https://gyazo.com/57204a2fdee01dcf8a98b8476c28ad7c.png 
 . alternative teacher > https://gyazo.com/0d47dd47d9bb8400c17de2c25b0f1104.png 
 . lesson fail > communication errors occur and NC can return the coins in accordance to [coin return policy](http://faq.nativecamp.net/faq/show/5271)
-. lesson fail > [coinback guarantee](https://english.fdc-inc.com/campaign/coinback-guarantee)
-. reservation cancellation by member >  https://gyazo.com/da24babedf9482c6950b9018a5e0a0c1.png & reservation cancellation by teacher ? 
+. lesson is not satisfactory (user sends an inquiry to NC)> [coinback guarantee](https://english.fdc-inc.com/campaign/coinback-guarantee)
+. reservation cancellation by member >  https://gyazo.com/da24babedf9482c6950b9018a5e0a0c1.png & teacher cancellation (refer to wiki) 
+ . sending message requires 20 coins > refer to coin history 
 
 
 ** 
@@ -37,62 +41,111 @@ CALLAN
 
 ** 
 
-COUNSELING 
-. a jap counselor is required for the english proficiency test (approx 15 mins)
-. free once a month; for succeeding reservation within a month 100 coins is required
-. sheet needs to have data 
-. on admin side, a teacher that has counseling flag is on can become a `counselor`  
-. same rules apply with the reserved lesson (/usage/reservation_rules) 
-//consider the guidelines above
-  > is there an alternative counselor? 
-  > once a month is free / succeeding will be 100 per consultation
-  > is the maximum # of counseling reservation applicable? 
-  > late or missed reservation 
-  > is the coinback guarantee applicable here ? 
-  > maintenance 
-  > late and missed reservations? what happen to the coins? refundable or not esp with the initial consultation 
-  > reservation cancellation by member and by counselor 
-  
-
-** 
-
 EIKEN 
 . Members during the 7-day free trial period cannot reserve lessons for Eiken® secondary exam materials.
 
-
-** 
-
-possible questions:
-. what if the student books within 0-10 mins ? is this considered a sudden lesson? 
-. what if student enroll on a lesson with low coins? 
-. 
-
-```
+``` 
 
 *** 
 
 ## LINKS 
 
-1.[Reserved Lesson (Booking Lesson)](#reserved)
-  * [Lesson Finish](#finish)
-  * [Lesson Fail](#fail)
-  * [Lesson Cancellation](#cancel)
+
+
+***
+
+## 1. Rules of Booking a Lesson 
+
+> [screenshot](https://gyazo.com/5b0a4495ccb47397c2f4730f96862f73.png)
+
+**Controller Name:** `UsageController/reservation_rules` 
+
+*** 
+
+## Callan Level Check Test 
+* Students can book a lesson by going to teacher's profile and choosing  [`"Reserve"`](https://i.gyazo.com/5d5cf8210e9124a9e75a4e50b56abc06.png). 
+* Members can attend a Callan Lesson (level check test, courses and teaching materials )from eligible teachers only. [`Example of Eligible Callan Teachers`](https://gyazo.com/08cb22e354add2507871fb1a97064af9.png)
+* Callan Level Check Test requires **`0`** coins 
+* Textbook Change is not possible once reservation is made 
+
+//recheck the send message (-20) maybe the reflection time is adjusted
 
 
 
+finish 
+
+fail 
 
 
+* 
+### Callan Level Check Test
 
-* before the lesson > opening the selection material > https://gyazo.com/16b484d9f5e4128a553b7ba79b5ad480.png 
+![callan level check test](https://gyazo.com/516aa6eaf0df3aba45716ddca805e18a.png)
 
-* reservation / alternative instructor > https://gyazo.com/421ebcfaf570a7764215b4d068416ad6.png 
+**
 
-* confirm reservation https://gyazo.com/d38f4155fa517ef5d4368876b86fdd44.png 
+### Alternative Teacher 
 
-* reservation is done / confirmed https://gyazo.com/a20e2d0e77dd117fed944dd492138de9.png 
+![alternative teacher](https://gyazo.com/08b9c89b29c4d79625a8229c173756e1.png)
 
-* register with Google Calendar > https://gyazo.com/febf8a3b102dbe59185bdc1449ccb61e.png 
+** 
+
+## Confirmation of Reservation Details 
+
+![confirmation of reservation details](https://gyazo.com/d7506977f0d5deee09265afafc3f8f25.png)
+
+** 
+
+## Could Not Make A Reservation 
+
+* student reserve within 0-10 mins 
+
+![could not make a reservation](https://gyazo.com/22bbc763028eb27ab834360f8f890d9a.png)
+
+** 
+
+## Booking is Done
+
+![booking is done](https://gyazo.com/c866ac3ff2d1648a4503fdd30e129ca7.png)
 
 
 *** 
 
+
+
+**Possible Scenarios:**
+
+|Condition|Expected Result|
+|:---:|:---:|
+|_teacher has no data_|redirect the student to `/mypage?err=invalid_teacher`|
+|_no chat hash_|redirect student to `/mypage?err=no_lessononair`|
+|_empty chat hash_|redirect student to `/mypage?err=no_lesson_onair_chathash`|
+|_fail membership type_|redirect student to `/payment/payment_credit_register` |
+|_free users_|redirect student to `/plan/trial`|
+|_user not login_|[`expected page view`](https://gyazo.com/3a8e0fee4a579a991e9b72d608387720.png)|
+
+
+1. student cancellation >
+   1.1 student cancellation (refer to wiki)
+   1.2 email notification 
+ 
+2. teacher cancellation >
+   2.1 teacher is not on standby
+   2.2 teacher has network problems 
+   2.3 email notification
+
+3. admin cancellation > 
+  3.1 refer to admin page (check wiki too)   
+
+4. counselor 
+   4.1 is this applicable for teacher conditions? 
+   4.2 are the standards applicable? 
+
+```
+
+*** 
+
+
+
+*** 
+Callan lesson cancellation (teacher's auto cancellation) > https://gyazo.com/279249b10bf54e2205a73f4de0c95166.png 

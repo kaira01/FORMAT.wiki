@@ -41,13 +41,6 @@ after registration from the admin side
 
 *** 
 
+2. payslip 
 
-* during a lesson 
-* after a lesson 
-
-2. RESERVED LESSONS  
-
-* before a lesson 
-* during a lesson 
-* after a lesson 
-
+for teachers that have not available status https://gyazo.com/eeb6b9407164b597c33880de26e45fbc.png 

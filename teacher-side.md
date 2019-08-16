@@ -65,7 +65,14 @@ after registration from the admin side
 * Let's play > https://gyazo.com/c5ccb397f058f9a639d2a107cc33e180.png  
 
 ```
-
+```
 ADMIN CANCELLATION 
 
 https://gyazo.com/54438089526c567ec789bece5ee74714.png refer to miss akina translation 
+
+chat logs update (Callan) > https://gyazo.com/3da95442401552a358ce3c057303a52d.png
+send a callan message  https://gyazo.com/15be1bc30e04ec1f7b039fd05798f803.png 
+after completing the callan level check test > https://gyazo.com/00547f869e7776e75c3c15aa23e171e5.png 
+waiting for student > https://gyazo.com/a99cdd87614df4efc28bc05035ae1378.png 
+student is selecting textbook > https://gyazo.com/1f34855e5957b52fc95ae6515608d7f7.png 
+```

@@ -1,5 +1,7 @@
-//works with popular teacher campaign 4211 
-//coin receiving box 
+## Free Popular Teacher Campaign 
+
+
+
 
 ## Coin Receiving Box 
 
@@ -13,9 +15,9 @@ Used as a basis for all future grants and bonuses.
 
 ![coin receiving box](https://gyazo.com/1a5126646652fb04e3d97a4daf004c61.png)
 
-
 ```
 > need more screenshots after performing a lesson with the event (Popular Teacher Lesson Campaign) [link](https://english-staging.fdc-inc.com/campaign/free-popular_teacher)
+
 > history > arranges contents in descending order based on coinbox id 
 > not received > arranges contents in descending order based on coinbox id 
 

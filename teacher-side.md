@@ -1,4 +1,22 @@
-> TEACHER'S REGISTRATION on admin side 
+## Teacher's Registration
+
+New teachers can only be registered by the Admin(Management). If there are no problems, the registration can proceed. 
+
+![teacher register]()
+
+*** 
+
+### Teacher's Page 
+
+Logging in to teacher's page will require registered username and password. If there are errors in one or both fields, the system displays this error message **`Username or password is incorrect`**
+
+**Controller Name:**`` &nbsp; **Routes:** `/`
+
+![teacher main login page](https://gyazo.com/3408590705112c2b8f17c09a9c7482f5.png)
+
+*** 
+
+FIRST TIME TEACHERS WILL EXPECT TO RECEIVE IMPORTANT NOTICE! 
 
 Important notice: (in order) (/teacher/notification)
 
@@ -21,28 +39,15 @@ Important notice: (in order) (/teacher/notification)
 
 
 
-## Teacher Notification 
-
-after registration from the admin side 
-
-![after registration from the admin side](https://gyazo.com/c8ba04c2530c3d8f061d6fcf1e095a34.png)
-
-*** 
-
-## Referral Promo for Homebased Teachers 
-
-![referral promo for homebased teachers](https://gyazo.com/ab6880816ea1186507bc564eec24b9a1.png) 
-
-[link](https://drive.google.com/file/d/1ZNyHI_Oo6kOa3412GroptWytouZOCAUX/view )
 
 *** 
 * 5 mins review time > there is an image displayed when this happens 
 * once student reserves, details are found on reservation list > https://gyazo.com/bebdaf645ec6341d4bed37208739ed5c.png
 * once student reserves, the schedule will be replace with teacher pic and name > https://gyazo.com/fddb249c7c25ffdf85f1a72ddf622863.png  
 * 60 mins not standby disconnection > wait for at least an hour and make sure that status is not standby 
+* once the teacher reaches 16 + lessons, the booking fee is increased twicefold from the initial fee. ? does it affect the ratings too? 
 
 > 
-
 
 --- 
 

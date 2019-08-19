@@ -76,3 +76,8 @@ after completing the callan level check test > https://gyazo.com/00547f869e7776e
 waiting for student > https://gyazo.com/a99cdd87614df4efc28bc05035ae1378.png 
 student is selecting textbook > https://gyazo.com/1f34855e5957b52fc95ae6515608d7f7.png 
 ```
+
+During counseling ! 
+
+full page view > https://gyazo.com/c9f056d37cb0e1e4ac80e8db39fb98e1.png 
+reservation form > https://gyazo.com/69c8804e79af970969a7cb9cf5745231.png 

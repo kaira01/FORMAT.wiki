@@ -37,3 +37,12 @@ During counseling !
 
 full page view > https://gyazo.com/c9f056d37cb0e1e4ac80e8db39fb98e1.png 
 reservation form > https://gyazo.com/69c8804e79af970969a7cb9cf5745231.png 
+
+*** 
+* 5 mins review time > there is an image displayed when this happens 
+* once student reserves, details are found on reservation list > https://gyazo.com/bebdaf645ec6341d4bed37208739ed5c.png
+* once student reserves, the schedule will be replace with teacher pic and name > https://gyazo.com/fddb249c7c25ffdf85f1a72ddf622863.png  
+* 60 mins not standby disconnection > wait for at least an hour and make sure that status is not standby 
+* once the teacher reaches 16 + lessons, the booking fee is increased twicefold from the initial fee. ? does it affect the ratings too? 
+
+> 

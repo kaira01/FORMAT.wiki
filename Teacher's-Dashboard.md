@@ -3,7 +3,7 @@
 ## LINKS 
 
 1. [Teacher's Dashboard](#dashboard)
-    * [Target Income Setting](https://github.com/kaira01/FORMAT/wiki/teacher-side/#target-income-setting)
+    * [Target Income Setting](https://github.com/kaira01/FORMAT/wiki/Teacher%27s-Dashboard/#target-income-setting)
     * [Your Rank](#rank)
     * [Balance](#balance)
 

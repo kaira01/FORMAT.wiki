@@ -1,15 +1,42 @@
+//resume in creating links and acquiring screenshots 
+
 *** 
 <a name="top">
 
 ## LINKS 
 
-1. [Guidelines]()
-    * [Orientation]()
-    * [Tutor's Homepage]()
-    * [Prohibited List & Dismissal Procedures]()
-    * [Payment]()
-    * [Contract for Services]()
-    * [FAQ]()
+GUIDELINES 
+<details><summary>ORIENTATION</summary><p>
+
+* [Orientation]()
+* [Tools and Applications]() 
+* [Teacher's Website]()
+* [Teacher's Profile]()
+* [Procedures, Policies and Admin Support Team]()
+* [Learning Kit]()
+
+</p></details>
+
+***
+
+<details><summary>TUTOR'S HOMEPAGE</summary><p>
+
+
+
+* [Tutor's Homepage]()
+* [Tools and Functions]()
+
+</p></details>
+
+*** 
+<details><summary>PROHIBITED LIST AND DISMISSAL PROCEDURES</summary><p>
+
+* [Prohibitions]()
+
+</p></details>
+
+*** 
+
 
 </a>
 

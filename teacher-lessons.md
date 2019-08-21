@@ -1,11 +1,11 @@
 ```
 additional reminder:
 > add change profile picture (done in admin)
-
-
+> lesson preparation time https://gyazo.com/3d654887c1bd52154ffa8e19840bf787.png 
+> schedules can't be changed during breaktime https://gyazo.com/3aa2a84e65fd0bb2ace12830eef112f7.png (teacher tries to change the schedule from available to meal break during breaktime)
+> cannot change status unless a slot is open . https://gyazo.com/fbac17670b2c93cd2b2bbbd39ee17a7b.png 
+> forcefully disconnected from the lesson > https://gyazo.com/45c2b289bffbb49a92f9dbe8edce68f6.png 
 ```
-
-
 
 // different page 
 --- 
@@ -53,4 +53,15 @@ reservation form > https://gyazo.com/69c8804e79af970969a7cb9cf5745231.png
 * 60 mins not standby disconnection > wait for at least an hour and make sure that status is not standby 
 * once the teacher reaches 16 + lessons, the booking fee is increased twicefold from the initial fee. ? does it affect the ratings too? 
 
-> 
+
+
+## Text (this is too big since there are boxes that pop up (ex. side by side))
+
+* Student has not yet chosen a textbook > https://i.gyazo.com/4e76fb06e3731ddc8bfaa0dd2525bb09.png
+* I'm curious > https://i.gyazo.com/fa5fd0bc7f400ef172d7bb6c85e49fed.png
+* Let's Play > https://i.gyazo.com/c5ccb397f058f9a639d2a107cc33e180.png 
+
+
+* click to change the textbook > https://gyazo.com/7ae4337a45c8338e371b44dda5474f0e.png ; every time update button is clicked, the contents also change 
+
+ 

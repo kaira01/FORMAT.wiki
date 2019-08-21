@@ -5,6 +5,8 @@ additional reminder:
 > schedules can't be changed during breaktime https://gyazo.com/3aa2a84e65fd0bb2ace12830eef112f7.png (teacher tries to change the schedule from available to meal break during breaktime)
 > cannot change status unless a slot is open . https://gyazo.com/fbac17670b2c93cd2b2bbbd39ee17a7b.png 
 > forcefully disconnected from the lesson > https://gyazo.com/45c2b289bffbb49a92f9dbe8edce68f6.png 
+> compute payslip! > check admin https://english.fdc-inc.com/admin/home-based/payslip 
+
 ```
 
 // different page 

@@ -1,3 +1,11 @@
+```
+additional reminder:
+> add change profile picture (done in admin)
+
+
+```
+
+
 
 // different page 
 --- 

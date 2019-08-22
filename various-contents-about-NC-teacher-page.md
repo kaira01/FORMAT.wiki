@@ -1,11 +1,33 @@
 ```
-additional reminder:
+**ADDITIONAL REMINDERS:**
+
 > add change profile picture (done in admin)
 > lesson preparation time https://gyazo.com/3d654887c1bd52154ffa8e19840bf787.png 
 > schedules can't be changed during breaktime https://gyazo.com/3aa2a84e65fd0bb2ace12830eef112f7.png (teacher tries to change the schedule from available to meal break during breaktime)
-> cannot change status unless a slot is open . https://gyazo.com/fbac17670b2c93cd2b2bbbd39ee17a7b.png 
+ 
 > forcefully disconnected from the lesson > https://gyazo.com/45c2b289bffbb49a92f9dbe8edce68f6.png 
 > compute payslip! > check admin https://english.fdc-inc.com/admin/home-based/payslip 
+
+> when a student enters a sudden class and you have a booked class, your sudden class will automatically ends 5 minutes before the booked class 
+> is it possible to have a sudden class 5 minutes prior to the start of a booked class 
+> what is refresher training? refer to account deactivation 
+> Message can be edited within 24 hours after sending
+> on account, teacher has a badge/ textbook selection options which allow them to directly modify the teaching material badge without having to go to admin side > https://gyazo.com/61bd726de73a695ddd05b3281290a3e1.png 
+> make separate documentation for the incentives and the penalties > refer to this route (/teacher/guide/payment/fee)
+> 9 menus are found in admin side. check the tutor's category on admin side to change from one category to another. 
+> break limits (find this on admin side)
+> recommended native and Japanese teachers 
+> popular teacher campaign (refer to student's page)
+> teacher reports multiple account (found during an ongoing lesson)
+> lesson pop up list (admin)
+> message templates (when sending message to student after a class)
+> check teacher ranking on admin side, (https://gyazo.com/0ef9908dbf9064f93d06644ebbf25a85.png)
+> study behavior when student decides to do something which might affect the teacher page esp before, during and after a lesson 
+> counseling data sheet is stored in the admin side. teacher ight
+
+> homebased and officebased teachers have different side menu (what about the counselor?)
+> recruit teachers / applicant (found on admin teacher inquiry)
+> teacher is also a counselor 
 
 ```
 
@@ -25,12 +47,6 @@ additional reminder:
 
 2. payslip 
 
-```
-* if teacher has not yet chosen a textbook > https://gyazo.com/4e76fb06e3731ddc8bfaa0dd2525bb09.png 
-* I'm curious > https://gyazo.com/fa5fd0bc7f400ef172d7bb6c85e49fed.png 
-* Let's play > https://gyazo.com/c5ccb397f058f9a639d2a107cc33e180.png  
-
-```
 ```
 ADMIN CANCELLATION 
 
@@ -52,18 +68,13 @@ reservation form > https://gyazo.com/69c8804e79af970969a7cb9cf5745231.png
 * 5 mins review time > there is an image displayed when this happens 
 * once student reserves, details are found on reservation list > https://gyazo.com/bebdaf645ec6341d4bed37208739ed5c.png
 * once student reserves, the schedule will be replace with teacher pic and name > https://gyazo.com/fddb249c7c25ffdf85f1a72ddf622863.png  
-* 60 mins not standby disconnection > wait for at least an hour and make sure that status is not standby 
 * once the teacher reaches 16 + lessons, the booking fee is increased twicefold from the initial fee. ? does it affect the ratings too? 
 
 
 
-## Text (this is too big since there are boxes that pop up (ex. side by side))
-
-* Student has not yet chosen a textbook > https://i.gyazo.com/4e76fb06e3731ddc8bfaa0dd2525bb09.png
-* I'm curious > https://i.gyazo.com/fa5fd0bc7f400ef172d7bb6c85e49fed.png
-* Let's Play > https://i.gyazo.com/c5ccb397f058f9a639d2a107cc33e180.png 
 
 
-* click to change the textbook > https://gyazo.com/7ae4337a45c8338e371b44dda5474f0e.png ; every time update button is clicked, the contents also change 
+
+
 
  

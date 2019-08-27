@@ -9,7 +9,6 @@
 > compute payslip! > check admin https://english.fdc-inc.com/admin/home-based/payslip 
 
 > when a student enters a sudden class and you have a booked class, your sudden class will automatically ends 5 minutes before the booked class 
-> is it possible to have a sudden class 5 minutes prior to the start of a booked class 
 > what is refresher training? refer to account deactivation 
 > Message can be edited within 24 hours after sending
 > on account, teacher has a badge/ textbook selection options which allow them to directly modify the teaching material badge without having to go to admin side > https://gyazo.com/61bd726de73a695ddd05b3281290a3e1.png 
@@ -73,8 +72,3 @@ reservation form > https://gyazo.com/69c8804e79af970969a7cb9cf5745231.png
 
 
 
-
-
-
-
- 

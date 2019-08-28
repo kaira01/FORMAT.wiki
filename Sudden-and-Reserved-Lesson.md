@@ -1,37 +1,22 @@
-*** 
 
-## LINKS 
 
-*** 
+********************
 
-**Sudden Lesson for HomeBased Teachers** 
 
-Homebased teachers only have two status: (**`Not Standby`** and **`Standby`**). 
-
-![not standby](https://gyazo.com/44621847d703100ad6147c93df0d43a4.png)
-
-*** 
-
-```
-
-//possible affected references: 
-
-https://english.fdc-inc.com/teacher/guide/orientation/sudden_slot 
-https://english.fdc-inc.com/teacher/guide/orientation/sudden_slot
-https://english.fdc-inc.com/teacher/guide/orientation/sudden_slot_reminder
-https://english.fdc-inc.com/teacher/guide/orientation/unexpected_lesson
-https://english.fdc-inc.com/teacher/guide/tools/status
+// here follows some screenshots that are not yet arranged 
 
 
 
-Lesson Notes: 
+SUDDEN LESSON CANCEL (booked lesson) 
+> teacher cancels > PENALTIES 
+> student cancels > teacher receives an email 
+> admin cancels  > 
 
 
+> cannot send message during a lesson 
+> once callan is chosen, teacher cannot change the contents of the teaching materials 
 
 * student booked a lesson popup > https://gyazo.com/18c2fd98eda0b030f10f8382e62792dd & https://gyazo.com/e0eff219d7c5eadeefa8243ad188db24
-
-* its time for lesson > https://gyazo.com/96e832fd28f7dcb69fc6af9bd53a52e1
-
 
 ***
 
@@ -48,10 +33,13 @@ Lesson Notes:
 Sudden Lesson for Office Based Teacher 
 
 during lesson > https://gyazo.com/2b9a365d18e59526995c8fd3b43cd528 
-report shared account > https://gyazo.com/3395bba20829e286e693cdbd992e3fe5 can be found on multiple account on 
+report shared account > https://gyazo.com/3395bba20829e286e693cdbd992e3fe5 can be found on multiple account on ADMIN 
 
 
 *** 
+
+//have a callan lesson 
+
 
 during standby 
 

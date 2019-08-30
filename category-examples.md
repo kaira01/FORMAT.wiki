@@ -1,8 +1,8 @@
 
-SOLUTION 1: [`link`](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwil05yq16nkAhXSfSsKHZ_WAzYQjRx6BAgBEAQ&url=%2Furl%3Fsa%3Di%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fwww.researchgate.net%252Ffigure%252FFunctional-and-Non-Functional-Requirements_fig1_221004906%26psig%3DAOvVaw15MuuxgEw4oO1figjiLCa5%26ust%3D1567222991132361&psig=AOvVaw15MuuxgEw4oO1figjiLCa5&ust=1567222991132361)
+**SOLUTION 1**: https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwil05yq16nkAhXSfSsKHZ_WAzYQjRx6BAgBEAQ&url=%2Furl%3Fsa%3Di%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fwww.researchgate.net%252Ffigure%252FFunctional-and-Non-Functional-Requirements_fig1_221004906%26psig%3DAOvVaw15MuuxgEw4oO1figjiLCa5%26ust%3D1567222991132361&psig=AOvVaw15MuuxgEw4oO1figjiLCa5&ust=1567222991132361
 
 ```
-example: 
+sample format: 
 
 Member's Documentation (FRONT/ GENERAL)
 
@@ -16,11 +16,10 @@ iii. Login
     b. Forgot Password 
       
 ```
-
-SOLUTION 2: TABLE OF CONTENTS [link](https://krazytech.com/projects/sample-software-requirements-specificationsrs-report-airline-database)
+**SOLUTION 2**: https://krazytech.com/projects/sample-software-requirements-specificationsrs-report-airline-database
 
 ```
-example: 
+sample format: 
 
 I. Member's Documentation (FRONT/ GENERAL)
    1. Homepage 

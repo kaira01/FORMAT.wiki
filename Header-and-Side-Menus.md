@@ -1,4 +1,4 @@
-## Teacher Side and Top Menus 
+## Header and Side Menus  
 
 Depending on the [`tutor's category`](https://github.com/VJSOL/NativeCamp/wiki/Tutor-Category), menus might vary. Some might be AVAILABLE and others might be DISABLED/ NOT AVAILABLE for viewing. 
 

@@ -1,43 +1,23 @@
 ***
 ```
-GUIDELINES: 
-* once callan is chosen, teacher cannot change the contents of the teaching materials 
-* make sure to have a CALLAN lesson after normal lessons 
-* does campaigns and recommendations affect the payment of the teachers? 
-* refer here for the payment, fees and penalties https://english.fdc-inc.com/teacher/guide/payment/fee 
-
 During counseling ! 
 
 * full page view > https://gyazo.com/c9f056d37cb0e1e4ac80e8db39fb98e1.png 
 * reservation form > https://gyazo.com/69c8804e79af970969a7cb9cf5745231.png 
 
+***
+
 LETS MAKE THIS STEP BY STEP (my own guide only)
 
-FOR HOMEBASED TEACHERS!
-// 1. Teacher needs to open a slot before going STANDBY (display modal appears if the teacher does not open slots) 
-//2. Student reserves a slot. teacher is notified. reservation list count is reflected on teacher page. students name is reflected on student info 
-// 3. change of lamp color (depending on the current status of HB teacher)
-//4. Student Cancellation (0-1, 1-12, 12-24 and 24-), Teacher Cancellation (0-1, 1-12, 12-24 and 24-), Admin Cancellation (0-1, 1-12, 12-24 and 24-) 
-//5. Cancellation SCENARIOS: 
-  - Lesson starts. Student late cancellation 
-  - Lesson starts. Teacher auto cancellation 
-  - Lesson starts. Both teacher and student did not attend (teacher auto cancellation) 
-//6. During a Lesson 
-   - teacher can change the teaching materials except callan 
-   - during callan lessons, the teaching materials can't be change
-   - cannot send message while the class is going on 
-   - notes made by teachers and other teachers 
-//6.1. Lesson Finish
-   - lesson is completed 
-   - on teacher menu, updated menus are message, lesson review, history, reservation history 
-   - teacher can now send a message to the student 
-   - teacher status automatically goes from standby to not standby 
-6.2. Lesson Fail  
-   - system errors, FORCE disconnection, network errors, unexpected problems 
-   - what will happen on teacher side if these occur? 
-6.3 Student exits class while it is going on 
+FOR OFFICE BASED TEACHERS!
+1. Student booked a lesson. office based teachers can go to standby mode without opening a slot. teacher's menus will be updated
+2. Except for callan, toeic and counseling, teachers and students can still change the teaching materials 
+3. lesson cancellation happens (apply student and admin only)
+4. start of class (lesson finish, lesson fail, lesson cancel) //try to add guidelines if possible 
+5. REMINDER: consider the changes of lamp color since office based teachers have different work status 
+6. guidelines
+7. lesson start 
 
-  
 ```
 ***
 
@@ -72,19 +52,10 @@ Since this is a reserved lesson, student, admin or teacher cancellation can occu
 
 ### 1.3 Lesson Starts
 
-**Teacher Work Status**
+**Textbook Guidelines**
 
-* IF teacher is on STANDBY 5 minutes before the reserved time, lamp color changes from BLUE to YELLOW 
-* IF teacher is NOT STANDBY 5 minutes before the reserved time, lamp color changes from GRAY to ORANGE
-
-<br />
-
-**Lesson Guidelines**
-
-* Teacher can still change the teaching materials _EXCEPT_ Callan, Counseling  
-* During a Callan Lesson, teacher cannot change the teaching materials 
-* Teacher cannot send lesson message to the student while the class is going on 
-* Notes sent from other teachers can be reviewed and reserved teacher can also create and share notes 
+* Teacher can still change the teaching materials _EXCEPT_ Callan Method, Callan Business, Callan Kids, Eiken and Counseling 
+* During a Callan Lesson, the teacher cannot change the teaching materials 
 
 <br />
 
@@ -94,9 +65,9 @@ Since this is a reserved lesson, student, admin or teacher cancellation can occu
 
 *** 
 
-**Possible Scenarios:** While the class is going on, there are three possible scenarios that might happen: 
+**Possible Scenarios:** 
 
-1. LESSON FINISH - Lesson is completed and time is properly consumed. 
+1. **Lesson Finish** - Lesson is completed and time is properly consumed. 
 
 * On teacher's page, UPDATED MENUS are message, lesson review, history and reservation history. 
 * Homebased Teacher can now send lesson message to the student
@@ -104,7 +75,7 @@ Since this is a reserved lesson, student, admin or teacher cancellation can occu
 
 *** 
 
-1. LESSON FAIL - Errors or issues happen while the class is going on. 
+2. **Lesson Fail** - Errors or issues happen while the class is going on. 
 
 **Force Disconnection:**
  
@@ -112,12 +83,13 @@ Since this is a reserved lesson, student, admin or teacher cancellation can occu
 
 ***
 
-1. LESSON CANCEL - Student exits the class while going on. 
+3. **Lesson Cancel** - Student exits the class while going on. If the student does not return within the reservation time range, the system will automatically end the lesson.
 
-```
-```
 
-## Reserved Lesson for Office Based Teachers 
+***
+
+
+## Reservation Lesson for Office Based Teachers 
 
 * For Office based teachers, teacher can go to Standby, Other, break or meal break anytime (*conditions apply for some status*)
 * Office based teachers cannot cancel a reservation 
@@ -129,11 +101,11 @@ Since this is a reserved lesson, student, admin or teacher cancellation can occu
 1. LESSON FINISH 
 description: once lesson finish. office based teachers status will change depending on circumstances:  
 
-* lesson preparation time . https://gyazo.com/2937cf0bc7c6381e1708519828582286
+* lesson preparation time . https://gyazo.com* /2937cf0bc7c6381e1708519828582286
 * automatic standby > https://gyazo.com/ad0403be630405f82093fb60aef727c7 
 * schedules can't be changed during breaktime https://gyazo.com/3aa2a84e65fd0bb2ace12830eef112f7.png (teacher tries to change the schedule from available to meal break during breaktime)
 * forcefully disconnected from the lesson > https://gyazo.com/45c2b289bffbb49a92f9dbe8edce68f6.png 
-* break limit > check admin 
+* break limits > check admin 
 
 2. STUDENT EXITS THE CLASS 
  description: student exits class while it is going on 

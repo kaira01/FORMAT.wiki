@@ -1,3 +1,5 @@
+//rearrange & improve
+//lacking details 
 
 ***
 
@@ -10,11 +12,23 @@
 
 </a>
 
+```
+i. special case scenario
+ii. teacher opens slot and student reserved a lesson. menus will be updated. (affected menus include the schedule, reservation list, student info)
+iii. process (before, during, after)
+iv. lesson fail, lesson finish and lesson cancel (student exits the class)
+v. lesson cancellation policy > add what will happen once cancellation is applied . example. if student cancels lesson, the teacher is notified via email and teacher slot would be available unless time is up. 
+
+```
+
 ***
 
 <a name="homebase">
 
 ## 1. Reservation Lesson for Homebased Teachers 
+
+//links can be added here 
+
 
 _Special Case Scenario:_ Homebased Teachers need to open a slot first before they can go on Standby Mode. 
 
@@ -22,11 +36,12 @@ _Special Case Scenario:_ Homebased Teachers need to open a slot first before the
 
 *** 
 
-### Student Reserves Lesson 
+### 1.1 Student Reserves Lesson 
  
-Once a student reserves a lesson, a teacher will be notified and this display modal appears on teacher screen. Updates will apply on other menus too: 
+Once a student reserves a lesson, a teacher will be notified and a display modal appears on teacher screen. Menus updated on teacher's page are as follows: 
 
-* On Reservation list, count of reservation lesson is added 
+* On Schedule, student's image and nickname will be reserve 
+* On Reservation list, count of lesson reservation is added 
 * On Student's Info, the information of student/s who booked a reservation is added 
 
 <img src="https://gyazo.com/18c2fd98eda0b030f10f8382e62792dd.png" alt="notice" width=590 height=400 />
@@ -38,8 +53,9 @@ Once a student reserves a lesson, a teacher will be notified and this display mo
 
 * Cancellation done by Student or Admin notifies the teacher through email. 
 * Cancellation done by Teacher involve penalties. Penalties vary depending on the rank coin ID and the amount set by the Admin. <br />
+* (_Note:_ If both the teacher and the student fails to attend the lesson, the status would automatically be **`Teacher Auto Cancellation`**)
 
-_Example:_
+_Example:_ (Teacher rank coin ID is 13)
 
 **Controller Name:** `HBTeacherPayrollController/basicAmount` &nbsp; **Routes:** `/home-based`
 
@@ -66,7 +82,7 @@ _Example:_
 
 **SCENARIO I.** Lesson Finish
 
-* On teacher's page, the message, lesson review, history and reservation history menus will be updated. 
+* On teacher's page, the message, lesson review, history and reservation menus will be updated. 
 * Homebased Teacher can now send lesson message to the student
 * Homebased Teacher status AUTOMATICALLY goes from STANDBY to NOT STANDBY 
 
@@ -82,10 +98,11 @@ _Example:_
 
 **SCENARIO III.** Lesson Cancel 
 
-* Student exits the class while going on. If the student does not return within the reservation time range, the system will automatically end the lesson.
+* Student exits the class while it is going on. If the student does not return within the reservation time range, the system will automatically end the lesson.
 
 </a>
 
+***
 ***
 
 <a name="officebase">
@@ -99,12 +116,13 @@ _Special Case Scenario:_ Office based teachers can open lesson slots _EXCEPT_ du
 *** 
 ### Lesson Cancellation 
 
-There is no teacher cancellation for Office Based Teachers except `Teacher's Auto Cancellation`
+**`Teacher Auto Cancellation`** is the only cancellation possible for office based teachers since they can't cancel a reservation. 
 
+*** 
 
 ### Lesson and Textbook Guidelines
 
- 
+* Office based teachers can change their slot status from available to meal break. Slots with meal break status won't be visible on the student side.
 * Before the lesson starts, teachers are requested for device permissions (camera and microphone settings). Request for lessons will also appear if there are any.   
 * Teacher can still change the teaching materials _EXCEPT_ Callan Method, Callan Business, Callan Kids, Eiken and Counseling unless its a Callan Reservation.  
 * During a Callan Lesson, the teacher cannot change the teaching materials. 
@@ -112,29 +130,23 @@ There is no teacher cancellation for Office Based Teachers except `Teacher's Aut
 
 ![`FULL PAGE SCREENSHOT`](https://gyazo.com/1c871b3530b2a3798f628cd87deb2241.png)
 
-*** 
-
-_Break Limit:_
-
-Break limit depends on the number of limits that the ADMIN sets. 
-
-* Office based teachers can change their slot status from available to meal break. Slots with meal break status won't be visible on the student side.
-
-**Controller Name:** `InstructorBreakLimitController` &nbsp; **Routes:** `/break-limit/*`
-
-![break limit](https://gyazo.com/b8a219bb95cd7db63349663581d47966.png)
-
 ***
 
 ### Possible Scenarios
 
 **SCENARIO I.** Lesson Finish 
 
-* Automatic Standby - Current lesson is less than 5 minutes. Teacher status will aitomatically change to **`Standby`**. 
+* On teacher's page, the message, lesson review, history and reservation history menus will be updated. 
+* Office based teacher can now send lesson message to the student
+
+
+* Office based teacher status varies: 
+
+1. Automatic Standby - Current lesson is less than 5 minutes. Teacher status will aitomatically change to **`Standby`**. 
 
 <img src="https://gyazo.com/ad0403be630405f82093fb60aef727c7.png" alt="autstandby" width=600 /><br />
 
-* Lesson Preparation Time - Current lesson is more than 5 minutes. Teacher status will change to **`Other`**. 
+2. Lesson Preparation Time - Current lesson is more than 5 minutes. Teacher status will change to **`Other`**. 
 
 ![lesson preparation time](https://gyazo.com/2937cf0bc7c6381e1708519828582286.png)
 

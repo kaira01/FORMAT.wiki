@@ -1,37 +1,23 @@
-***
-```
-During counseling ! 
-
-* full page view > https://gyazo.com/c9f056d37cb0e1e4ac80e8db39fb98e1.png 
-* reservation form > https://gyazo.com/69c8804e79af970969a7cb9cf5745231.png 
 
 ***
+## LINKS 
 
-LETS MAKE THIS STEP BY STEP (my own guide only)
+1. [Reservation Lesson for Homebased Teachers](#homebase)
+1. [Reservation Lesson for Office Based Teachers](#officebase)
 
-FOR OFFICE BASED TEACHERS!
-1. Student booked a lesson. office based teachers can go to standby mode without opening a slot. teacher's menus will be updated
-2. Except for callan, toeic and counseling, teachers and students can still change the teaching materials 
-3. lesson cancellation happens (apply student and admin only)
-4. start of class (lesson finish, lesson fail, lesson cancel) //try to add guidelines if possible 
-5. REMINDER: consider the changes of lamp color since office based teachers have different work status 
-6. guidelines
-7. lesson start 
-
-```
 ***
 
 ## 1. Reservation Lesson for Homebased Teachers 
 
-**Special Case Scenario:** Homebased Teachers need to open a slot first before they can go on Standby Mode. 
+_Special Case Scenario:_ Homebased Teachers need to open a slot first before they can go on Standby Mode. 
 
 ![`screenshot`](https://gyazo.com/a09818fb13f50e43d068d5d8e191b19c.png)
 
 *** 
 
-### 1.1 Student Reserves a Lesson  
+### Student Reserves Lesson 
  
-Once a student reserves a lesson, a teacher will be notified and this display modal appears on teacher screen. Updates will apply on other menus: 
+Once a student reserves a lesson, a teacher will be notified and this display modal appears on teacher screen. Updates will apply on other menus too: 
 
 * On Reservation list, count of reservation lesson is added 
 * On Student's Info, the information of student/s who booked a reservation is added 
@@ -39,23 +25,27 @@ Once a student reserves a lesson, a teacher will be notified and this display mo
 <img src="https://gyazo.com/18c2fd98eda0b030f10f8382e62792dd.png" alt="notice" width=590 height=400 />
 <img src="https://gyazo.com/e0eff219d7c5eadeefa8243ad188db24.png" alt="notice" width=590 height=400 />
 
-***  
-
-### 1.2 Cancellation Scenarios 
-
-Since this is a reserved lesson, student, admin or teacher cancellation can occur before the lesson starts. (_Note:_ This applies to all cancellation types)
-
-* Cancellation done by Student or Admin notifies the teacher through email. 
-* Cancellation done by Teacher involve penalties. Penalties vary depending on the amount set by the Admin. 
-
 ***
 
-### 1.3 Lesson Starts
+### Lesson Cancellation 
 
-**Textbook Guidelines**
+* Cancellation done by Student or Admin notifies the teacher through email. 
+* Cancellation done by Teacher involve penalties. Penalties vary depending on the rank coin ID and the amount set by the Admin. <br />
 
-* Teacher can still change the teaching materials _EXCEPT_ Callan Method, Callan Business, Callan Kids, Eiken and Counseling 
-* During a Callan Lesson, the teacher cannot change the teaching materials 
+_Example:_
+
+**Controller Name:** `HBTeacherPayrollController/basicAmount` &nbsp; **Routes:** `/home-based`
+
+<img src="https://gyazo.com/159ef7b41461dd99eab30f8fb283fff6.png" alt="penalty" width=1000 />
+
+***  
+
+### Lesson and Textbook Guidelines
+
+* Before the lesson starts, teachers are requested for device permissions (camera and microphone settings). Request for lessons will also appear if there are any.  
+* Teacher can still change the teaching materials _EXCEPT_ Callan Method, Callan Business, Callan Kids, Eiken and Counseling unless its a Callan Reservation.  
+* During a Callan Lesson, the teacher cannot change the teaching materials. 
+* Teachers can ONLY send a message after the lesson. 
 
 <br />
 
@@ -65,17 +55,17 @@ Since this is a reserved lesson, student, admin or teacher cancellation can occu
 
 *** 
 
-**Possible Scenarios:** 
+### Possible Scenarios
 
-1. **Lesson Finish** - Lesson is completed and time is properly consumed. 
+**SCENARIO I.** Lesson Finish
 
-* On teacher's page, UPDATED MENUS are message, lesson review, history and reservation history. 
+* On teacher's page, the message, lesson review, history and reservation history menus will be updated. 
 * Homebased Teacher can now send lesson message to the student
 * Homebased Teacher status AUTOMATICALLY goes from STANDBY to NOT STANDBY 
 
 *** 
 
-2. **Lesson Fail** - Errors or issues happen while the class is going on. 
+**SCENARIO II.** Lesson Fail
 
 **Force Disconnection:**
  
@@ -83,39 +73,74 @@ Since this is a reserved lesson, student, admin or teacher cancellation can occu
 
 ***
 
-3. **Lesson Cancel** - Student exits the class while going on. If the student does not return within the reservation time range, the system will automatically end the lesson.
+**SCENARIO III.** Lesson Cancel 
+
+* Student exits the class while going on. If the student does not return within the reservation time range, the system will automatically end the lesson.
 
 
 ***
 
+## 2. Reservation Lesson for Office Based Teachers 
 
-## Reservation Lesson for Office Based Teachers 
+_Special Case Scenario:_ Office based teachers can open lesson slots _EXCEPT_ during breaktime.
 
-* For Office based teachers, teacher can go to Standby, Other, break or meal break anytime (*conditions apply for some status*)
-* Office based teachers cannot cancel a reservation 
+![screenshot](https://gyazo.com/3aa2a84e65fd0bb2ace12830eef112f7.png)
 
-[`FULL PAGE SCREENSHOT`](https://gyazo.com/1c871b3530b2a3798f628cd87deb2241)
+*** 
+### Lesson Cancellation 
 
-***
+There is no teacher cancellation for Office Based Teachers except `Teacher's Auto Cancellation`
 
-1. LESSON FINISH 
-description: once lesson finish. office based teachers status will change depending on circumstances:  
 
-* lesson preparation time . https://gyazo.com* /2937cf0bc7c6381e1708519828582286
-* automatic standby > https://gyazo.com/ad0403be630405f82093fb60aef727c7 
-* schedules can't be changed during breaktime https://gyazo.com/3aa2a84e65fd0bb2ace12830eef112f7.png (teacher tries to change the schedule from available to meal break during breaktime)
-* forcefully disconnected from the lesson > https://gyazo.com/45c2b289bffbb49a92f9dbe8edce68f6.png 
-* break limits > check admin 
+### Lesson and Textbook Guidelines
 
-2. STUDENT EXITS THE CLASS 
- description: student exits class while it is going on 
+ 
+* Before the lesson starts, teachers are requested for device permissions (camera and microphone settings). Request for lessons will also appear if there are any.   
+* Teacher can still change the teaching materials _EXCEPT_ Callan Method, Callan Business, Callan Kids, Eiken and Counseling unless its a Callan Reservation.  
+* During a Callan Lesson, the teacher cannot change the teaching materials. 
+* Teachers can ONLY send a message after the lesson. 
 
-3. LESSON FAIL 
-  description: disconnection notice, system error or network error  
-
+![`FULL PAGE SCREENSHOT`](https://gyazo.com/1c871b3530b2a3798f628cd87deb2241.png)
 
 *** 
 
-3. For teachers whose counseling flag is ON 
+_Break Limit:_
 
-```
+Break limit depends on the number of limits that the ADMIN sets. 
+
+* Office based teachers can change their slot status from available to meal break. Slots with meal break status won't be visible on the student side.
+
+**Controller Name:** `InstructorBreakLimitController` &nbsp; **Routes:** `/break-limit/*`
+
+![break limit](https://gyazo.com/b8a219bb95cd7db63349663581d47966.png)
+
+***
+
+### Possible Scenarios
+
+**SCENARIO I.** Lesson Finish 
+
+* Automatic Standby - Current lesson is less than 5 minutes. Teacher status will aitomatically change to **`Standby`**. 
+
+<img src="https://gyazo.com/ad0403be630405f82093fb60aef727c7.png" alt="autstandby" width=600 /><br />
+
+* Lesson Preparation Time - Current lesson is more than 5 minutes. Teacher status will change to **`Other`**. 
+
+![lesson preparation time](https://gyazo.com/2937cf0bc7c6381e1708519828582286.png)
+
+***
+
+**SCENARIO II** Lesson Fail 
+
+**Force Disconnection:**
+ 
+<img src="https://gyazo.com/45c2b289bffbb49a92f9dbe8edce68f6.png" alt="forcedisconnection" width=500 />
+
+***
+
+**SCENARIO III.** Lesson Cancel
+
+* Student exits the class while going on. If the student does not return within the reservation time range, the system will automatically end the lesson.
+
+
+*** 

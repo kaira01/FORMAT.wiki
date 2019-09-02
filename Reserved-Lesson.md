@@ -1,11 +1,18 @@
 
 ***
+
+<a name="top">
+
 ## LINKS 
 
 1. [Reservation Lesson for Homebased Teachers](#homebase)
 1. [Reservation Lesson for Office Based Teachers](#officebase)
 
+</a>
+
 ***
+
+<a name="homebase">
 
 ## 1. Reservation Lesson for Homebased Teachers 
 
@@ -77,8 +84,11 @@ _Example:_
 
 * Student exits the class while going on. If the student does not return within the reservation time range, the system will automatically end the lesson.
 
+</a>
 
 ***
+
+<a name="officebase">
 
 ## 2. Reservation Lesson for Office Based Teachers 
 
@@ -134,7 +144,7 @@ Break limit depends on the number of limits that the ADMIN sets.
 
 **Force Disconnection:**
  
-<img src="https://gyazo.com/45c2b289bffbb49a92f9dbe8edce68f6.png" alt="forcedisconnection" width=500 />
+<img src="https://gyazo.com/45c2b289bffbb49a92f9dbe8edce68f6.png" alt="forcedisconnection" width=600 />
 
 ***
 
@@ -142,5 +152,8 @@ Break limit depends on the number of limits that the ADMIN sets.
 
 * Student exits the class while going on. If the student does not return within the reservation time range, the system will automatically end the lesson.
 
+</a>
+
+[Back to TOP](#top)
 
 *** 

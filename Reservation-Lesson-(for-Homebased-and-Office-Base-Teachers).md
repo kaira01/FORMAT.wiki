@@ -27,29 +27,77 @@ v. lesson cancellation policy > add what will happen once cancellation is applie
 
 ## 1. Reservation Lesson for Homebased Teachers 
 
-//links can be added here 
-
-
 _Special Case Scenario:_ Homebased Teachers need to open a slot first before they can go on Standby Mode. 
 
 ![`screenshot`](https://gyazo.com/a09818fb13f50e43d068d5d8e191b19c.png)
 
 *** 
 
-### 1.1 Student Reserves Lesson 
+### Before Lesson Starts
  
-Once a student reserves a lesson, a teacher will be notified and a display modal appears on teacher screen. Menus updated on teacher's page are as follows: 
+Homebased teacher opens a schedule. Once student made a reservation, the following menus will be updated: 
 
-* On Schedule, student's image and nickname will be reserve 
-* On Reservation list, count of lesson reservation is added 
-* On Student's Info, the information of student/s who booked a reservation is added 
+* On _Schedule_, student's image and nickname will be added with the word reserved  
+* On _Reservation list_, count and lesson info will be added  
+* On _Student's Info_, the information of student/s who booked a reservation is added 
+
+<br />
+
+Teacher will be notified with this display modal:  
 
 <img src="https://gyazo.com/18c2fd98eda0b030f10f8382e62792dd.png" alt="notice" width=590 height=400 />
 <img src="https://gyazo.com/e0eff219d7c5eadeefa8243ad188db24.png" alt="notice" width=590 height=400 />
 
+*** 
+
+### During the Lesson  
+
+**Lesson and Textbook Guidelines**
+
+* Teachers are requested for device permissions (camera and microphone settings). Request for lessons will also appear if there are any.  
+* Teacher can still change the teaching materials _EXCEPT_ Callan Method, Callan Business, Callan Kids, Eiken and Counseling unless its a Callan Reservation.  
+* During a Callan Lesson, the teacher cannot change the teaching materials. 
+* Teachers can ONLY send a message after the lesson. 
+
+<br />
+
+**Controller Name:** `HomeController/chat` &nbsp; **Routes:** `/chat`
+
+![lesson start](https://gyazo.com/a6c7c83f72b05b0066eeb22b8604f3fd.png)<br />
+
+Once the lesson ends, updates will reflect on the following menus: 
+
+* Message count will increment by 1 
+* Reservation History 
+* Textbooks and Lesson Review 
+* Teaching history 
+
 ***
 
-### Lesson Cancellation 
+### Possible Scenarios: 
+
+**SCENARIO I.** Lesson Finished
+
+* Homebased Teacher can now send lesson message to the student
+* Homebased Teacher status AUTOMATICALLY goes from STANDBY to NOT STANDBY 
+
+*** 
+
+**SCENARIO II.** Lesson Failed
+
+**Force Disconnection:**
+ 
+<img src="https://gyazo.com/45c2b289bffbb49a92f9dbe8edce68f6.png" alt="forcedisconnection" width=500 />
+
+***
+
+**SCENARIO III.** Student Exits Class 
+
+* Student exits the class while it is going on. If the student does not return within the reservation time range, the system will automatically end the lesson.
+
+***
+
+### Lesson Cancellation Process 
 
 * Cancellation done by Student or Admin notifies the teacher through email. 
 * Cancellation done by Teacher involve penalties. Penalties vary depending on the rank coin ID and the amount set by the Admin. <br />
@@ -62,48 +110,6 @@ _Example:_ (Teacher rank coin ID is 13)
 <img src="https://gyazo.com/159ef7b41461dd99eab30f8fb283fff6.png" alt="penalty" width=1000 />
 
 ***  
-
-### Lesson and Textbook Guidelines
-
-* Before the lesson starts, teachers are requested for device permissions (camera and microphone settings). Request for lessons will also appear if there are any.  
-* Teacher can still change the teaching materials _EXCEPT_ Callan Method, Callan Business, Callan Kids, Eiken and Counseling unless its a Callan Reservation.  
-* During a Callan Lesson, the teacher cannot change the teaching materials. 
-* Teachers can ONLY send a message after the lesson. 
-
-<br />
-
-**Controller Name:** `HomeController/chat` &nbsp; **Routes:** `/chat`
-
-![lesson start](https://gyazo.com/a6c7c83f72b05b0066eeb22b8604f3fd.png)
-
-*** 
-
-### Possible Scenarios
-
-**SCENARIO I.** Lesson Finish
-
-* On teacher's page, the message, lesson review, history and reservation menus will be updated. 
-* Homebased Teacher can now send lesson message to the student
-* Homebased Teacher status AUTOMATICALLY goes from STANDBY to NOT STANDBY 
-
-*** 
-
-**SCENARIO II.** Lesson Fail
-
-**Force Disconnection:**
- 
-<img src="https://gyazo.com/45c2b289bffbb49a92f9dbe8edce68f6.png" alt="forcedisconnection" width=500 />
-
-***
-
-**SCENARIO III.** Lesson Cancel 
-
-* Student exits the class while it is going on. If the student does not return within the reservation time range, the system will automatically end the lesson.
-
-</a>
-
-***
-***
 
 <a name="officebase">
 

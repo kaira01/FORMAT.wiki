@@ -37,9 +37,9 @@ _Special Case Scenario:_ Homebased Teachers need to open a slot first before the
  
 Homebased teacher opens a schedule. Once student made a reservation, the following menus will be updated: 
 
-* On _Schedule_, student's image and nickname will be added with the word reserved  
-* On _Reservation list_, count and lesson info will be added  
-* On _Student's Info_, the information of student/s who booked a reservation is added 
+* On **_Schedule_**, student's image and nickname is added with the word reserved  
+* On **_Reservation list_**, count of lesson plus the lesson information is added  
+* On **_Student's Info_**, the information of student/s who booked a reservation is added 
 
 <br />
 
@@ -63,14 +63,18 @@ Teacher will be notified with this display modal:
 
 **Controller Name:** `HomeController/chat` &nbsp; **Routes:** `/chat`
 
-![lesson start](https://gyazo.com/a6c7c83f72b05b0066eeb22b8604f3fd.png)<br />
+![lesson start](https://gyazo.com/a6c7c83f72b05b0066eeb22b8604f3fd.png)
+
+***
+
+### After a Lesson
 
 Once the lesson ends, updates will reflect on the following menus: 
 
-* Message count will increment by 1 
-* Reservation History 
-* Textbooks and Lesson Review 
-* Teaching history 
+* **_Message_** count increments by 1 
+* **_Reservation History_** displays the detail of the reserved class, including its status 
+* **_Textbooks and Review evaluation_** rating changes  
+* **_Teaching history_** displays the history of lesson, including the Lesson Type
 
 ***
 

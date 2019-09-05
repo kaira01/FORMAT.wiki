@@ -1,132 +1,96 @@
 ## NC MONTHLY FEE REVISION (NC-6401)
 
-**Description:** On October 1, 2019 00:00:00, the monthly settlement fee for Premium Plan users will change from 5950 to 6480 yen
+**Description:** On October 1, 2019 00:00:00, the monthly settlement fee for Premium Plan users will change from ¥5950 to ¥6480. 
 
 ***
 
 ## 1. Old/ Existing Users  
 
-|Payment Plan|Plan Type| Currency |Next Settlement Date is Before October 1| Next Settlement Date is On or After October 1|
-|:---:|:---:|:---:| :---:| :---:|
-|Premium Plan (Paid)|Force Update| JPY | ¥ 5950 | ¥ 6480 | 
+|Payment Plan|Plan Type |Next Charge Date is Before October 1| Next Charge Date is On or After October 1|
+|:---:|:---:|:---:| :---:| 
+|Premium Plan (Paid)|Force Update | ¥5950 | ¥6480 | 
 
 ***
 
-### Free/ Failed Settlement to Premium Plan 
+### 1.1 Re-enroll from Failed Settlement to Premium Plan (Paid)
 
-**Failed Settlement** 
+**Description:** Failed Settlement users become Premium Plan user after successful re-enrollment. 
 
-_Description:_  users whose membership type is failed settlement won't have a next charge date. 
+* **Success Card** 
 
-_Checklist:_ 
+For failed settlement users who re-enroll to premium plan (paid) using success card, their next charge date would be one month after they re-enroll.  
 
-* no amount left on credit card
-* error in credit card 
-* failed by ADMIN 
+_Sample Scenario:_ 
 
+|Card Type|Re-enrollment Date|Next Charge Date | Monthly Settlement Fee | 
+|:---:|:---:| :---: | :---: | 
+|Success Card| September 5, 2019| October 5, 2019 | ¥6480  | 
+|Success Card| August 6, 2019| September 6, 2019 |¥5950  | 
 
-
-```
-//failed settlement == free trial 
-
-- happens when the card has no amount left 
-- during credit card change 
-
-//trial again 
-
-- manually set in admin 
-- there will be no next settlement date 
-
-```
-
-
-After 7-day trial period, free trial users will automatically change to premium plan users unless member has a FAILED card. 
 
 ***
 
-**1. Success Card** 
+* **Failed Card** 
 
-_Checklist:_ 
-
-* no error in credit card info 
-* has enough amount
-* not failed by ADMIN 
-
-_Expected Result:_ Free trial users will automatically change to Premium Plan users and the new monthly settlement fee will be applied if the next charge date is ON or AFTER October 1, 2019. 
-
-***  
-
-**2. Fail Card**  
-
-_Checklist:_ 
-
-* failed by ADMIN 
-* error in credit card info 
-* lack amount 
-
-_Expected Result:_ User will become a free user. There will be no settlement fee. 
+For failed card, the credit card registration will fail and there will be **NO next charge date** until the user inputs a success card. 
 
 *** 
 
-### Credit Card Change 
+### 1.2 Re-enroll from Trial Again to Premium Plan (Paid) 
 
-_Description:_ Premium Plan or Free Trial users changed credit card information. 
+**Description:** Trial Again Status is manually set in ADMIN. User will redirect to a 7-day free trial plan. 
 
+* **Success Card** 
 
+For trial again users who re-enroll to premium plan (paid) using success card, their next charge date would be 7 days after they re-enroll.  
+
+_Sample Scenario:_ 
+
+|Card Type|Re-enrollment Date|Next Charge Date | Monthly Settlement Fee |
+|:---:|:---:| :---: | :---: | 
+|Success Card|September 5, 2019|September 12, 2019|¥5950 |
+|Success Card|September 24, 2019|October 1, 2019|¥6480|
 
 
 ***
 
-```
+* **Failed Card**
+
+For failed card, the process will still proceed and the next charge date will be 7 days after the re-enrollment date. After 7 days, the user becomes **FAILED SETTLEMENT** only until the card is changed to a success card. 
+
+***
 
 ## 2. Newly Registered Users  
 
-Newly registered users 
- 
+Newly registered users will automatically become Premium Plan (Free) after registration. 
 
-### Registration 
+After 7-day free trial period:
 
-1. IF the next settlement date is before October 1, monthly payment fee is ¥ 5950 
-2. IF the next settlement date is ON or AFTER October 1, monthly payment fee is ¥ 6480
-
-*** 
-
-
-
-1.1 before OCTOBER 1 
-   - settlement fee would be 5950 
- 
-1.2 OCTOBER 1 and ABOVE 
-    - settlement fee would be 6480    
+* **Success Card** => User becomes Premium Plan (Paid)
+* **Fail Card** => User becomes Failed Settlement 
 
 *** 
 
-2. FROM FREE TO PREMIUM (after 7 day trial, the next charge date would be next month)  ID = 14; payment plan = premium plan ; currency_code = JPY ; plan type = force update 
+**Re-enroll from Failed Settlement to Premium Plan (Paid)**
 
-2.1 Success (card is ok)
-* if the next charge date is before oct 1, amount is 5950 
-* if the next charge date above oct 1, amount is 6480 
+_Description:_ Within 7-day free trial period, user becomes failed settlement. User will have to re-enroll. 
 
-2.2 Fail (card is not ok) 
-* retry; re-enroll and loop until success. 
+-Card Conditions:_
 
+Fail Card - User inputs fail card. There will be no next charge date. Credit card registration failed 
 
-
-***
-
-1. CREDIT CARD CHANGE (before OCTOBER 1)
-
-Success - charged user with 5950 fee  
-
-Fail - make user a free user; re-enroll (ID = 1)
+Success Card- User inputs success card. The next charge date would be one month after re-enrollment date. _For Example:_ if the user re-enroll on September 5, then the next charge date would be on October 5.  
 
 *** 
 
-2. CREDIT CARD CHANGE (on or after OCTOBER 1)
+**Re-enroll from Trial Again to Premium Plan (Free)**
 
-Success - charged user with 6480 ID = 14 
-
-Fail - make user a free user; re-enroll ID = 1 
+Description: Regardless of whether the used card is a failed or a success one, trial again user can still avail of the 7-day free trial period. 
 
 
-```
+***  
+
+Fail Card - user re-enroll and uses a failed card. user proceeds to 7-day free trial and the next charge date resumes 7 days after the re-enrollment date. after the trial ends, user becomes failed settlement. 
+
+success card - user re-enroll and uses a success card. user proceeds to 7-day free trial and the next charge date resumes 7 days after the re-enrollment date. after the trial ends, user becomes premium plan (paid)
+

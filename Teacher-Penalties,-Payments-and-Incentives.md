@@ -17,7 +17,7 @@
 
 ## 1. Payment Statements 
 
-_Reminder:_ For Homebased teachers, the booking fee is not equal to the salary amount. Currency can be changed into NCC, USD or Php.
+_Note:_ For Homebased teachers, the booking fee is not equal to the salary amount. (Example: Booking fee is around 100 NCC, teacher will get 60-70 NCC). NativeCamp coins will be converted to currency. 
 
 ***
 

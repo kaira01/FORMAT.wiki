@@ -1,5 +1,3 @@
-
-
 ## NC MONTHLY FEE REVISION (NC-6401)
 
 **Description:** On October 1, 2019 00:00:00, the monthly settlement fee for Premium Plan users will change from ¥5950 to ¥6480. 
@@ -58,7 +56,7 @@ _Sample Scenario:_
 |:---: |:---:| :---: | :---: | 
 |Success Card |September 5, 2019|September 12, 2019|¥5950 |
 |Success Card|September 24, 2019|October 1, 2019|¥6480|
-|Fail Card| September 24, 2019|October 1, 2019 | _(user becomes Failed Settlement)_ |
+|Fail Card| September 24, 2019|October 1, 2019 | _(retry cron runs and user becomes Failed Settlement)_ |
 
 ***
 
@@ -66,7 +64,7 @@ _Sample Scenario:_
 
 ### 1. Registration 
 
-If user is newly registered after Tuesday, September 24, 2019, the revised premium plan monthly fee of ¥ 6,480 will be applied after the 7-day free trial ends. 
+If user is newly registered after Tuesday, September 24, 2019, the premium plan monthly fee of ¥ 5,950 will be applied after the 7-day free trial ends. 
 
 *** 
  
@@ -75,15 +73,16 @@ If user is newly registered after Tuesday, September 24, 2019, the revised premi
 _Description:_ Within 7-day free trial period, user becomes free/ failed settlement. Can be manually adjust in Admin. 
 
 * User inputs success card. The next charge date would be **`one (1) month`** after re-enrollment date. (_For example:_ user re-enrolls on September 5, the next charge date would be on October 5. )
-* For fail card, the credit card registration will fail and there will be **NO Next Charge Date** until the user inputs a success card.
- 
+* For fail card, the credit card registration will fail and there will be **NO Next Charge Date** until the user uses a success card. 
+
 ***
 
 ### 3. Re-enroll from Trial Again to Premium Plan (Free)
 
 _Description:_ Within 7 days, user unsubscribes and re-enroll. User becomes a trial again user and would redirect to the premium plan (free). 
 
-
 * Trial again users who decide to re-enroll will redirect to 7-day free trial and inputs a success card. Next charge date will be 7 days after the re-enrollment date. After the trial ends, user automatically becomes a premium plan (paid). 
 
 * Trial again users who decide to re-enroll will redirect to 7-day free trial and inputs a fail card. User proceeds and the next charge date will be 7 days after the re-enrollment date. After the trial ends, user becomes free/ failed settlement. 
+
+

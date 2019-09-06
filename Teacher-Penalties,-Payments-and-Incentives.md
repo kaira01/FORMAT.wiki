@@ -5,6 +5,7 @@
 ## LINKS 
 
 1. [Payment Statements](#payment)
+2. [Payslip(Office Based Teachers)](#payslip)
 1. [Penalties](#penalties)
 1. [Incentives](#incentives)
 
@@ -26,12 +27,9 @@ _Reminder:_ For Homebased teachers, the booking fee is not equal to the salary a
 
 ***
 
-### Homebase Teachers 
+### 1.1 Overview 
 
-**1. Overview** 
-
-For homebased teachers, their payment summary can be found in Admin Homebased Payslip where a much detailed calculation of the payment is displayed. 
-
+Shows the computation based on the current cut-off period. 
  
 ![overview1](https://gyazo.com/b7fe4eb79febdb8c14c9429fe29e9c7e.png)
 ![overview2](https://gyazo.com/d31a776593210492277db7f669e2faaa.png)
@@ -39,20 +37,11 @@ For homebased teachers, their payment summary can be found in Admin Homebased Pa
    
 *** 
 
-**2. Payment History**
+### 1.2 Payment History
 
-Shows the payment history of the previous pay period. 
+Shows the payment history of the previous pay periods. 
 
-![payment history](https://gyazo.com/0ddf5f4c89050bfa88f12d18a621b53e.png)
-
-*** 
-
-### Office Base Teachers 
-
-Salary Computation of office based teachers is different from the homebased teachers 
-
-1. Overview
-2. Payment History 
+![payment history](https://gyazo.com/18b729e8c8b4d8ac7447f45657c5030c.png)
 
 </a>
 
@@ -61,8 +50,11 @@ Salary Computation of office based teachers is different from the homebased teac
 
 ## 2. Payslip (for Office Based Teachers)
 
-* For homebased teachers, their payment statement is similar to admin payslip //check admin homebased payslip
-* For office based teachers, their payslip is like this https://gyazo.com/d0b49635999965980b4386ccdac977fc.png 
+Displays the summary of computation within a pay period of a month. 
+
+**Controller Name:** `PayslipController`
+
+![office based](https://gyazo.com/d0b49635999965980b4386ccdac977fc.png) 
 
 </a>
 
@@ -81,7 +73,7 @@ _Example:_
 
 _Penalty Details:_
 
-If homebased teacher rank coin id is 13, then the amount of cancellation varies depending on the length of cancellation. Teacher Cancellation (1-12) deducts 10 
+If homebased teacher rank coin id is 13, then the amount of cancellation varies depending on the length of cancellation. Teacher Cancellation (1-12) deducts 10
 
 <img src="https://gyazo.com/159ef7b41461dd99eab30f8fb283fff6.png" alt="penalty" width=1000 />
 

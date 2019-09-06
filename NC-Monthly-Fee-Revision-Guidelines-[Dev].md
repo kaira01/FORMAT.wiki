@@ -23,7 +23,7 @@ When user unsubscribes, there will be NO Next Charge Date but Force Settlement i
 
 *** 
 
-### 2. Re-enroll from Free/ Failed Settlement to Premium Plan (Paid)
+### 2. Re-enroll from Failed Settlement to Premium Plan (Paid)
 
 _Failed Settlement Checklist:_ 
 *  Retry cron runs and users who place failed cards become failed settlement users. Re-enrollment is required. 
@@ -32,7 +32,7 @@ _Failed Settlement Checklist:_
 
 ***
 
-For free/ failed settlement users who re-enroll to premium plan (paid) using success card, their next charge date would be **`one (1) month`** after they re-enroll. There is **`NO NEXT CHARGE DATE`** for failed cards.  
+For failed settlement users who re-enroll to premium plan (paid) using success card, their next charge date would be **`one (1) month`** after they re-enroll. There is **`NO NEXT CHARGE DATE`** for failed cards.  
 
 _Sample Scenario:_ 
 
@@ -48,7 +48,7 @@ _Sample Scenario:_
 
 _Description:_ can be manually adjust in Admin 
 
-For trial again users who re-enroll to premium plan (free) using success card, their next charge date would be **`7 days`** after they re-enroll.  For failed card, the process will still proceed and the next charge date will be 7 days after the re-enrollment date. After 7 days, the user becomes **FREE/ FAILED SETTLEMENT** ONLY until the card is changed to a success card. 
+For trial again users who re-enroll to premium plan (free) using success card, their next charge date would be **`7 days`** after they re-enroll.  For failed card, the process will still proceed and the next charge date will be 7 days after the re-enrollment date. After 7 days, the user becomes **FAILED SETTLEMENT** ONLY until the card is changed to a success card. 
 
 _Sample Scenario:_ 
 
@@ -68,9 +68,9 @@ If user is newly registered after Tuesday, September 24, 2019, the premium plan 
 
 *** 
  
-### 2. Re-enroll from Free/ Failed Settlement to Premium Plan (Paid)
+### 2. Re-enroll from Failed Settlement to Premium Plan (Paid)
 
-_Description:_ Within 7-day free trial period, user becomes free/ failed settlement. Can be manually adjust in Admin. 
+_Description:_ Within 7-day free trial period, user becomes failed settlement. Can be manually adjust in Admin. 
 
 * User inputs success card. The next charge date would be **`one (1) month`** after re-enrollment date. (_For example:_ user re-enrolls on September 5, the next charge date would be on October 5. )
 * For fail card, the credit card registration will fail and there will be **NO Next Charge Date** until the user uses a success card. 
@@ -83,6 +83,6 @@ _Description:_ Within 7 days, user unsubscribes and re-enroll. User becomes a tr
 
 * Trial again users who decide to re-enroll will redirect to 7-day free trial and inputs a success card. Next charge date will be 7 days after the re-enrollment date. After the trial ends, user automatically becomes a premium plan (paid). 
 
-* Trial again users who decide to re-enroll will redirect to 7-day free trial and inputs a fail card. User proceeds and the next charge date will be 7 days after the re-enrollment date. After the trial ends, user becomes free/ failed settlement. 
+* Trial again users who decide to re-enroll will redirect to 7-day free trial and inputs a fail card. User proceeds and the next charge date will be 7 days after the re-enrollment date. After the trial ends, user becomes failed settlement. 
 
 

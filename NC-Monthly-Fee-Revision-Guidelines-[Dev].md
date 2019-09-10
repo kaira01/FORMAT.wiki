@@ -1,6 +1,6 @@
 ## NC MONTHLY FEE REVISION (NC-6401)
 
-**Description:** On October 1, 2019 00:00:00, the monthly settlement fee for Premium Plan users will change from ¥5950 to ¥6480. 
+**Description:** On October 1, 2019 1 AM, the monthly settlement fee for Premium Plan users will change from ¥5950 to ¥6480. 
 
 ***
 

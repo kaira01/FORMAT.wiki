@@ -1,8 +1,3 @@
-```
-1. lack office based payslip 
-2. service charge is deducted from the payment refer to teacher guidelines/ payment (works for home base teachers)
-
-```
 
 ***
 

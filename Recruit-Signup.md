@@ -53,7 +53,7 @@ Displays all the available time period within a week for demo and system check:
 
 ### STEP 2: Signup Complete 
 
-If the email is verified, the screenshot below is the expected message. For expired verification links, the expected display message would be **`Your verification email link has expired. Please signup again.`** 
+If the email is verified, the screenshot below is the expected message. For expired verification links, the expected display message would be **`"Your verification email link has expired. Please signup again."`** 
 
 **Controller Name:** `RecruitRegistration/signup_cert_complete` &nbsp; **Route:** `/recruit/signup_cert_complete`
 
@@ -81,11 +81,12 @@ To complete the signup process, user is requested to add information on the fiel
 
 ### STEP 4: Signup User Info Confirm 
 
-If there is an error with the confirmation procedure, the display message would be, **`Something went wrong with your registration Please try again`**
+If there is an error with the confirmation procedure, the display message would be, **`"Something went wrong with your registration Please try again"`**
 
 **Controller Name:** `RecruitRegistration/signup_userinfo_confirm` &nbsp; **Routes:** `/recruit/signup_userinfo_confirm`
 
 <img src="https://gyazo.com/d42e8a5f4ddcb65f18d88823f95329b4.png" alt="userconfirm" width=1000 />
+
 
 </a>
 
@@ -99,13 +100,13 @@ For inquiries and concerns related to the page, users can access this link. But 
 
 **Controller Name:** `RecruitContactController` &nbsp; **Routes:** `/recruit/contact`
 
-![contact us](https://gyazo.com/a45079ee68d30812724658ae743844cb.png)
+![contact us](https://gyazo.com/0ded9650ea7cb1360317709afcc0a713.png)
 
 *** 
 
 ### Recruit Contact Confirm 
 
-User is prompted to confirm the provided details. 
+User is prompted to confirm the provided details and once the submit button is chosen, the inquiry proceeds to complete stage. 
 
 **Controller Name:** `RecruitContact/contact_confirm` &nbsp; Routes: `/recruit/contact/confirm`
 
@@ -123,9 +124,9 @@ Inquiry is completed and can be viewed on Admin's Teacher Inquiry.
 
 <br />
 
-_Admin Teacher Inquiry:_
+_Admin Teacher Inquiry (Example):_
 
-**Controller Name:** `HomeBaseInquiry` &nbsp; **Routes:** `admin/teacherinquiry`
+**Controller Name:** `HomeBaseInquiryController` &nbsp; **Routes:** `admin/teacherinquiry`
 
 ![admin teacher inquiry](https://gyazo.com/0dd8c0f8e13d0978fa0a1ab92efffbac.png)
 

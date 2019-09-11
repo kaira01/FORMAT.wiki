@@ -1,5 +1,58 @@
+```
 
-Route: `/recruit/test`
+AGENDA: 
+
+finish the test then modify user status to fail to save the screenshot on login page (see login)
+add the menus on documentation spreadsheet 
+update the spreadsheet and include the features of recruit page
+
+```
+
+
+*** 
+## LINKS 
+
+
+
+*** 
+
+## Recruit Test 
+
+QUESTIONNAIRE MANAGEMENT 
+1. English Proficiency Test
+1. Grammar - Beginner
+1. Grammar - Middle 
+1. Grammar (Entry, Beginner, Middle, Advanced)
+1. Freetalking
+1. Daily News
+1. Intercultural Communication (Culture)
+1. Travel English
+
+ON RECRUIT PAGE: 
+
+1. English Proficiency Test
+2. System Check 
+3. Learning Kit
+4. Demo Lesson 
+5. Account Information 
+ 
+```
+Routes: 
+
+/recruit/test  
+/recruit/test-input
+/recruit/test-input/getExamQuestions
+/recruit/test-input/submitAnswer
+/recruit/test-result
+
+
+Controller/action (in order of routes)
+
+RecruitTeacherExamController/test
+RecruitTeacherExamController/test_input
+RecruitTeacherExamController/getExamQuestions
+RecruitTeacherExamController/submitAnswer
+RecruitTeacherExamController/test_result
 
 https://gyazo.com/2f27bc1e815830cce51ebbc53c8dcf5b
 

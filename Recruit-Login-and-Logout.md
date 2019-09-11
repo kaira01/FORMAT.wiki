@@ -71,7 +71,7 @@ Users will be redirected on this page once they click the confirmation email. An
 |Possible Scenarios|Expected Output|
 |:---:|:---:|
 |_1. no hash is found_ <br /> _2. invalid hash_|redirect user to the /recruit/login page|
-|_unmatched password and confirm password_|password and confirm password fields must match|
+|_unmatched password and confirm password fields_|password and confirm password fields must match|
 
 <br />
 

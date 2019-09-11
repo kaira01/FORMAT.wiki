@@ -1,10 +1,3 @@
-```
-AGENDA 
-1. add anchor tags
-2. continue with four and five 
-3. review and revise 
-
-```
 
 ***
 <a name="top">
@@ -15,7 +8,7 @@ AGENDA
 1. [Home/ Office Based to Counselors](#counselors)
 1. [Cancellation of Counseling Reservation](#cancel)
 1. [Starting a Lesson](#start)
-1. [Member's Info (During Reservation)](#memberinfo)
+1. [Member Information Menu (During Counseling Reservation)](#memberinfo)
 1. [Possible Scenarios](#scenarios)
 
 </a>
@@ -24,22 +17,39 @@ AGENDA
 
 ## Counseling Reservation
 
+<a name="overview">
+
 ### I. Overview   
 
 * **Rules of Lesson Reservation** is applicable to counseling.   
 * Booking fee is **Free Once a Month**. If reservation is done more than once within a month, fees would be **100 NCC/ reservation**. 
+* Students who have taken the counseling once will be able to make a reservation once again for free after the next monthly fee settlement.
 * **7-day Free Trial users** can also avail of the counseling reservation 
 * There is **No Alternative Teacher** for counseling reservation 
-* Counseling supports Four(4) consultations
-* Default language is **Japanese** <br />
+* Default language is **Japanese** 
 
-_Teacher's Page:_
+***
+
+**Reservation and Cancellation Rules** 
+
+|Lesson Rules|Description|
+|:---:|:---:|
+|Maximum Number of Reservations| 20 lessons|
+|Reservation| 4 lessons per day for a counselor|
+|Maximum Number of Cancellation|3 Cancellations per day|
+
+<br />
+
+
+_Counselor's Page:_
 
 ![counselors full page view for office based](https://gyazo.com/d03ca4393ba7ff39c73e5d9f450b0b7c.png)  
 
 </a>
 
 ***
+
+<a name="counselors">
 
 ### II. Home based/ Office Based Teachers to Counselors 
 
@@ -56,98 +66,146 @@ For new counselors, their order is posted as **`Not Yet`**. They are automatical
 <img src="https://gyazo.com/8aca0fc02ff8301e6477bb09c484707e.png" alt="counselorlist" width=1000 />
 <img src="https://gyazo.com/9aedf32b92768f8989a4e0d43d5f532c.png" alt="counselorlist" width=1000 />
 
+</a>
 
 *** 
 
+<a name="cancel">
+
 ### III. Cancellation of Counseling Reservation  
 
-Since the rules of reservation is applied in counseling, lesson cancellation policies work the same too. (_Note:_ Home Based Teachers can cancel the reservation ahead of time while ONLY **`Teacher Auto Cancellation`** works for Office Based Teachers)
+_Note:_ **`Teacher Auto Cancellation`** is the ONLY cancellation type applicable to Office Based Counselors. 
 
 |Cancellation Type|Expected Result|
 |:---:|:---:|
-|Student Late Cancellation |Teacher receives notification email. Cancelled Time is CLOSED and DISABLED |
-|Student's Cancellation(0-1), (1-12), (12-24) & (24-)|Teacher receives notification email. Cancelled TIME is still AVAILABLE until TIME expires|
+|Student Late Cancellation |Counselor receives notification email. Cancelled Time is CLOSED and DISABLED |
+|Student's Cancellation(0-1), (1-12), (12-24) & (24-)|Counselor receives notification email. Cancelled TIME is still AVAILABLE until TIME expires|
 |Admin Cancellation (0-1), (1-12), (12-24) and (24-)|Cancelled TIME is OFF |<br />
 
 
 **Teacher Cancellation**
 
-* Cancellation done by Teacher involve penalties. Penalties vary depending on the rank ID and the basic amount ID set by the Admin. 
-* If both the teacher and the student fails to attend the lesson, the status would automatically be **`Teacher Auto Cancellation`**
+* Cancellation done by Home Based Counselor involve penalties. Penalties vary depending on the rank ID and the basic amount ID set by the Admin. 
+* If both the counselor and the student fails to attend the lesson, the status would automatically be **`Teacher Auto Cancellation`**
 
-_Example:_ (Teacher rank ID is 18 and Basic Amount ID is 643)
+_Example:_ (Rank ID is 18 and Basic Amount ID is 643)
 
 <img src="https://gyazo.com/8d25a43ee51668949d202c49fd9b645d.png" alt="penalty" width=1000 />
 
 
+</a>
+
 *** 
+<a name="start">
 
 ### IV. Starting A Lesson 
 
-If two or more counselor teachers opened a slot for consultation, the teacher with the **Highest Order** is prioritized. Other counselors can still open their slots on other AVAILABLE hours or days.  
+If two or more counselors opened a slot for consultation, the counselor with the **HIGHEST ORDER** is prioritized. Other counselors can still open their slots on other AVAILABLE hours or days.  
 
 **Controller Name:** `CounselorController` &nbsp; **Routes:** `admin/counselor-list`
 <img src="https://gyazo.com/a39b671842e25c9bbaffe47fc2c37099.png" alt="startinglesson" width=1000 />
 
 ***
 
-**Overview During the Counseling Reservation:**
+**Guideline During the Counseling Reservation:**
 
 * It is possible to proceed to counseling ahead of reserved time as long as the counselor is online. But this only works for the student/s who already made reservations.  
-* Teachers cannot send message while class is going on 
-* There is **NO Request for Lesson** in a Counseling Reservation  
-* Both teacher and student can change the teaching material while the class is going on 
-* When teaching material is changed to Callan Method, the content is replaced with a level check test which requires **0 coins** <br />
-
+* Counselors cannot send message while class is going on 
+* There is **No Request for Lesson** in a Counseling Reservation  
+* Both counselor and student can change the teaching material while the class is going on 
+* When teaching material is changed to **Callan Method**, the content is replaced with the Level Check Test which requires **0 coins** <br />
 
 **Controller Name:** `HomeController/chat` &nbsp; **Route:** `/chat` 
 
 ![full view of counseling](https://gyazo.com/1b17122d6cbfb386dc81e86831e053e6.png)
 
+</a>
+
 *** 
-```
+
+<a name="memberinfo">
+
+### V. Member Information Menu (During Counseling Reservation)
+
+A release reservation button is added which counselor can used once the student exits the class. 
+
+**Member Information**
+
+<img src="https://gyazo.com/d93abc621896ab755e633aa7f562353d.png" alt="memberinfo" width=1000 />
+
+*** 
+
+**Add Note**
+
+There are two ways to ADD NOTE (**`Memo`** AND **`Level Check`**). Both can be used and will be added as notes at the top of the student page
+
+1. **Memo** 
+
+![memo only](https://gyazo.com/f71ebe6bfa0f4b289d4e67852b8cda9c.png)
+
+
+2. **Level Check** 
+
+![level check](https://gyazo.com/fc83389afdf20a93ee3a49c17101053d.png)
+![level check2](https://gyazo.com/50327c6c577d9a9f1d88f65ef986825b.png)  
+
+*** 
+
+**Counseling Attended Flag**
+
+> Description: Counselor or Admin can modify the Counseling Attended Flag
+
+|Counseling Attended Flag|Remarks|
+|:---:| :---:|
+|ON | users consume 100 coins |
+|OFF | users consume 0 coins |
+|ON/ OFF| Counselor can decide to change the flag status if counseling is necessary |
+|OFF| Member cancels the reservation |
+|ON| Member cancellation status is Student Late Cancellation|
+|-|Counseling Flag is updated when payment is successful on next charge date|
+|OFF|Settlement of Re-subscription|
+
+</a>
+
+*** 
+
+<a name="scenarios">
 
 ### VI. Possible Scenarios 
 
-1. **Lesson Finished** 
+**1. LESSON FINISHED** 
 
-#for OFFICE based 
+Depending on the length of lesson, status for office based counselors can either be **`Automatic Standby`** or **`Lesson Preparation Time`** while home based counselors will automatically redirect to **`Not Standby`** after the lesson ends. 
 
-- automatic standby and lesson preparation time 
+* Automatic Standby - Current lesson is less than 5 minutes. Teacher status will aitomatically change to **`Standby`**. 
 
-#for HOME based 
-
- - teacher's status automatically change from Standby to Not Standby 
-
-// once the lesson ends, some menus will refresh and become updated: reservation history, member information will add info about student, message count increments, lesson history, review (both textbook and evaluation review)
-
-2. **Lesson Failed**
-
-#force disconnection - teacher was disconnected from the class 
-
-https://gyazo.com/826a3260b868d4c278ed4b5471f59174 
+<img src="https://gyazo.com/ad0403be630405f82093fb60aef727c7.png" alt="autstandby" width=600 /><br />
 
 
-**
+* Lesson Preparation Time - Current lesson is more than 5 minutes or the lesson ends successfully. Teacher status will change to **`Other`**. 
 
-3. **Lesson Cancels**
+![lesson preparation time](https://gyazo.com/2937cf0bc7c6381e1708519828582286.png)
 
-student exits the class. counselor can either continue to wait or release the reservation to end the class. once student exits class and teacher chooses the release reservation button on member's info, the lesson ends and teacher automatically goes to Not Standby  
+***
 
-**
+**2. LESSON FAILED**
 
-### V. Member's Info (During Counseling Reservation)
+> **Force Disconnection**
 
-- student's profile -https://gyazo.com/d93abc621896ab755e633aa7f562353d 
-- memo and level check - https://gyazo.com/7005900d7f844006f011dbe972e85e6d
-- memo only - https://gyazo.com/f71ebe6bfa0f4b289d4e67852b8cda9c . after saving the memo, the memo will be posted at the top of the student info  
-- level check only 1 - https://gyazo.com/fc83389afdf20a93ee3a49c17101053d
-- level check only 2 - https://gyazo.com/50327c6c577d9a9f1d88f65ef986825b
+<img src="https://gyazo.com/826a3260b868d4c278ed4b5471f59174.png" alt="lessonfailed" width=600 />
 
-#once the teacher added memo, the notes would be displayed at the top and would still be editable during and after a lesson  (https://gyazo.com/b5ab5f43a48570e25d7bf8135555b351) 
+*** 
 
-#counseling attended flag can also be found on admin side 
+**3. STUDENT EXITS THE CLASS WHILE IT IS GOING ON**  
+
+> Description: Student exits the class. Counselor can either continue waiting for the student until the time ends or Release Reservation to end the class. Once Release Reservation button is chosen, the lesson automatically ends and teacher goes to **`Not Standby`**.  
+
+[![Release Reservation](https://i.gyazo.com/9bccdac0b9c57d62cc63469d49846c8e.gif)](https://gyazo.com/9bccdac0b9c57d62cc63469d49846c8e)
+
+</a>
 
 <br />
 
 [Back to TOP](#top)
+
+

@@ -4,7 +4,7 @@
 ## LINKS 
 
 1. [Recruit Signup](#signup)
-1. [Contact Us](#contact)
+1. [Contact Us / Recruit Inquiry Form](#contact)
 
 </a>
 
@@ -35,7 +35,7 @@ For individuals invited to become a teacher, they can log in on recruit page and
 
 ### STEP 1: Signup Email
 
-A verification email is submitted on the inputted email and once the URL is clicked, user proceeds to the next step. 
+User applies and completes the step. A verification email is then submitted on the inputted email and once the URL is clicked, user proceeds to the next step. 
 
 **Controller Name:** `RecruitRegistration/signup_cert_mail` &nbsp; **Routes:** `/recruit/signup_cert_mail`
 
@@ -63,6 +63,8 @@ If the email is verified, the screenshot below is the expected message. For expi
 
 ### STEP 3: Signup User Information 
 
+To complete the signup process, user is requested to add information on the fields mark with asterisk (*). 
+
 |Possible Scenarios|Expected Output|
 |:---:|:---:|
 |_empty timezone field_|Please select timezone|
@@ -79,12 +81,11 @@ If the email is verified, the screenshot below is the expected message. For expi
 
 ### STEP 4: Signup User Info Confirm 
 
-Once confirm, users will redirect to the test page where they will undergo 5 tests. If there is an error with the confirmation procedure, the display message would be, **`Something went wrong with your registration Please try again`**
+If there is an error with the confirmation procedure, the display message would be, **`Something went wrong with your registration Please try again`**
 
 **Controller Name:** `RecruitRegistration/signup_userinfo_confirm` &nbsp; **Routes:** `/recruit/signup_userinfo_confirm`
 
 <img src="https://gyazo.com/d42e8a5f4ddcb65f18d88823f95329b4.png" alt="userconfirm" width=1000 />
-
 
 </a>
 
@@ -94,6 +95,8 @@ Once confirm, users will redirect to the test page where they will undergo 5 tes
 
 ## II. Contact Us/ Recruit Inquiry Form 
 
+For inquiries and concerns related to the page, users can access this link. But they have to fill up the fields mark with asterisk (*) before submitting the form. 
+
 **Controller Name:** `RecruitContactController` &nbsp; **Routes:** `/recruit/contact`
 
 ![contact us](https://gyazo.com/a45079ee68d30812724658ae743844cb.png)
@@ -101,6 +104,8 @@ Once confirm, users will redirect to the test page where they will undergo 5 tes
 *** 
 
 ### Recruit Contact Confirm 
+
+User is prompted to confirm the provided details. 
 
 **Controller Name:** `RecruitContact/contact_confirm` &nbsp; Routes: `/recruit/contact/confirm`
 
@@ -110,11 +115,19 @@ Once confirm, users will redirect to the test page where they will undergo 5 tes
 
 ### Recruit Contact Complete 
 
-Choosing the ok button redirects the user to the contact us page (/recruit/contact)
+Inquiry is completed and can be viewed on Admin's Teacher Inquiry.  
 
 **Controller Name:** `RecruitContact/contact_complete` &nbsp; **Routes:** `/recruit/contact/complete`
 
 ![recruit contact complete](https://gyazo.com/3f6c961ecf803c4b7f76cc9177133ae0.png)
+
+<br />
+
+_Admin Teacher Inquiry:_
+
+**Controller Name:** `HomeBaseInquiry` &nbsp; **Routes:** `admin/teacherinquiry`
+
+![admin teacher inquiry](https://gyazo.com/0dd8c0f8e13d0978fa0a1ab92efffbac.png)
 
 </a>
 

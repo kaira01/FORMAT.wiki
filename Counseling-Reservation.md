@@ -127,7 +127,7 @@ If two or more counselors opened a slot for consultation, the counselor with the
 
 ### V. Member Information Menu (During Counseling Reservation)
 
-A release reservation button is added which counselor can used once the student exits the class. 
+A **`Release Reservation`** button is added which counselor can used once the student exits the class. 
 
 **Member Information**
 
@@ -147,7 +147,6 @@ There are two ways to ADD NOTE (**`Memo`** AND **`Level Check`**). Both can be u
 2. **Level Check** 
 
 ![level check](https://gyazo.com/fc83389afdf20a93ee3a49c17101053d.png)
-![level check2](https://gyazo.com/50327c6c577d9a9f1d88f65ef986825b.png)  
 
 *** 
 
@@ -207,5 +206,3 @@ Depending on the length of lesson, status for office based counselors can either
 <br />
 
 [Back to TOP](#top)
-
-

@@ -28,7 +28,7 @@ For individuals invited to become a teacher, they can log in on recruit page and
 
 **Controller Name:** `RecruitRegistrationController` &nbsp; **Routes:** `/recruit/signup`
 
-![recruit signup](https://gyazo.com/b8d43a9487c4384592a680f216646635.png) 
+![recruit signup](https://gyazo.com/827c75111b20c8ba676e619de45d549b.png) 
 
 
 ***  

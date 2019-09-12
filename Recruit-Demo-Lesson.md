@@ -88,3 +88,68 @@ _Results:_ //these results can only be set by Admin
 
 ![scoring](https://gyazo.com/23a2aa8589923d318f6500beb9a1c249.png) 
 
+
+
+
+#before teacher proceeds to account information https://gyazo.com/93c923ccb9d259af374f7df234ed9421  
+
+
+Route: `/recruit/learning_kit_2`
+
+1. https://gyazo.com/ec629a3a3ddab4548ddb826fd6fd26b7 
+2. https://gyazo.com/0e70684a9d3207d0c8fd7d2b6975a37c 
+
+***
+
+#recruit textbook detail > displays the details of a textbook / can be considered as learning kit guideline 
+
+Route: `/recruit/textbook_detail`    screenshot example >  https://gyazo.com/b3d59a01c7aadebbff7a8337529ba75a
+
+***
+
+#start quiz button is clicked 
+
+Grammar Entry (beginner, middle and advanced)
+
+Route: /recruit/quiz_2-input/3  (https://gyazo.com/9cfe15beabcc8eef2df2627e7de005ac.png)
+
+** 
+
+after answering the quiz, the teacher redirects here https://gyazo.com/39d8dbad4b85562fe88594480751ca53 
+
+*** 
+
+starting the next quiz proceeds to free talking
+
+#freetalking
+
+Route: /recruit/quiz_2-input/4  > https://gyazo.com/09f95001f3caf2cd1876bd8e095ab810 
+
+quiz content will keep on checking ok (what if the teacher fails to answer the questions?)
+
+** 
+
+#daily news
+
+Route:  /recruit/quiz_2-input/5 > https://gyazo.com/3b4df06e50a3a3c7485d151f8b5d24fb (daily news) (* all fields require answers before the submit button will be enabled)
+
+
+** 
+
+##intercultural communication (culture)
+
+Route: /recruit/quiz_2-input/6 > https://gyazo.com/083055a7338026713bab78c339bae2e4
+
+**
+
+#travel english 
+
+Route: /recruit/quiz_2-input/7 > https://gyazo.com/73aadb648034a842fbd27acd1f9b6361 
+
+** 
+
+#account information 
+
+Route: /recruit/quiz_2 
+
+after completing the quiz, the system returns this display message > https://gyazo.com/a552db99fbe030800f9fd46e0d7c67f9 

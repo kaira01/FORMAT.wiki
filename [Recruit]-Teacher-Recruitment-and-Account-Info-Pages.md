@@ -59,7 +59,7 @@ Recruits can view and read the tutor's agreement located on a .pdf file. **`<Fil
 
 <a name="recruitrecord">
 
-## 2. Recruit Introduction Video 
+## 2. Recruit Record Video 
 
 Displays recommendations on how to take a good introduction video: 
 

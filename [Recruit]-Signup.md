@@ -13,7 +13,7 @@
 
 <a name="signup">
 
-## I. Recruit Signup
+## 1. Recruit Signup
 
 For individuals invited to become a teacher, they can log in on recruit page and follow the signup process to complete the registration. 
 
@@ -34,7 +34,7 @@ For individuals invited to become a teacher, they can log in on recruit page and
 
 ***  
 
-### STEP 1: Signup Email
+### [STEP 1]: Signup Email
 
 User applies and completes the step. A verification email is then submitted on the inputted email and once the URL is clicked, user proceeds to the next step. 
 
@@ -52,7 +52,7 @@ Displays all the available time period within a week for demo and system check:
 
 *** 
 
-### STEP 2: Signup Complete 
+### [STEP 2]: Signup Complete 
 
 If the email is verified, the screenshot below is the expected message. For expired verification links, the expected display message would be **`"Your verification email link has expired. Please signup again."`** 
 
@@ -62,7 +62,7 @@ If the email is verified, the screenshot below is the expected message. For expi
 
 *** 
 
-### STEP 3: Signup User Information 
+### [STEP 3]: Signup User Information 
 
 To complete the signup process, user is requested to add information on the fields mark with asterisk (*). 
 
@@ -80,7 +80,7 @@ To complete the signup process, user is requested to add information on the fiel
 
 *** 
 
-### STEP 4: Signup User Info Confirm 
+### [STEP 4]: Signup User Info Confirm 
 
 If there is an error with the confirmation procedure, the display message would be, **`"Something went wrong with your registration Please try again"`**
 
@@ -95,7 +95,7 @@ If there is an error with the confirmation procedure, the display message would 
 
 <a name="contact">
 
-## II. Contact Us/ Recruit Inquiry Form 
+## 2. Contact Us/ Recruit Inquiry Form 
 
 For inquiries and concerns related to the page, users can access this link. But they have to fill up the fields mark with asterisk (*) before submitting the form. 
 

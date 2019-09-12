@@ -1,15 +1,13 @@
 ```
 AGENDA: 
 
-1. finish gathering all data then modify user status to fail to save the screenshot on login page (see login)
-2. add the menus on documentation spreadsheet 
-3. update the spreadsheet and include the features of recruit page
+
 
 ```
 
-## English Proficiency Test Tab 
+## 1. English Proficiency Test Tab 
 
-After applicants complete the signup process (_confirming mail and completing the basic account info_), they will proceed to the English Proficiency Test next. 
+After applicants complete the signup process (_confirming mail and completing basic account info_), they will redirect to this tab. 
 
 **Controller Name:** `RecruitTeacherExamController/test` &nbsp; **Routes:** `/recruit/test`
 
@@ -19,7 +17,7 @@ After applicants complete the signup process (_confirming mail and completing th
 
 ### Recruit Test Input
 
-For the EPT(English Proficiency Test), there will be 40 exam questions which will be answered within 20 minutes. Teacher exam passing rate is 30%. 
+For the EPT(English Proficiency Test), there will be 40 exam questions which will be answered within 20 minutes. Teacher exam passing rate is **30%**. 
 
 **Controller Name:** `RecruitTeacherExamController/test_input` &nbsp; **Routes:** `/recruit/test-input`
 

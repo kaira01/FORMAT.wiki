@@ -1,10 +1,22 @@
+<a name="top">
+
 ## 4. Demo Lesson 
+
+* [STEP 1: Recruit Demo Lesson (Not Standby)](#notstandby)
+* [STEP 2: Recruit Demo Lesson (Standby)](#standby)
+* [STEP 3: Recruit Demo Lesson (Results)](#result)
+* [STEP 4: Learning Kit 2](#learning)
+* [STEP 5: Start Quiz](#quiz)
+
+***
 
 Recruit starts a demo lesson with an Admin and Admin evaluate the teacher's performance. (_pass, fail or retry_) 
 
 **Controller Name:** `RecruitDemoLessonController` &nbsp; **Routes:** `/recruit/demo_lesson`
 
 ![demo lesson](https://gyazo.com/c422fc288c094a2fc598a61524215489.png)
+
+</a>
 
 *** 
 
@@ -18,7 +30,9 @@ Starting a demo lesson opens the demo lesson self check.
 
 *** 
 
-### Recruit Demo Lesson (Not Standby) 
+<a name="notstandby">
+
+### [STEP 1] Recruit Demo Lesson (Not Standby) 
 
 Next step button is clicked and this page appears. This [`modal`](https://gyazo.com/aac0ff3efaa75789d585f891d52640ea.png) displays first. If there is lesson on air, redirect to chat page **`/recruit/demo_lesson/chat`**
 
@@ -26,9 +40,12 @@ Next step button is clicked and this page appears. This [`modal`](https://gyazo.
 
 ![demo lesson not standby](https://gyazo.com/42b70bf98b4eefc99e2880db74858811.png)
 
-***
+</a>
 
-### Recruit Demo Lesson (Standby)
+***
+<a name="standby">
+
+### [STEP 2] Recruit Demo Lesson (Standby)
 
 Recruit teacher goes to **`Standby`** and starts a lesson with an Admin. If there is no available time for demo, recruit redirects to **`/recruit/demo_lesson`**
 
@@ -50,9 +67,13 @@ Admin can either end the lesson or consume the lesson period (25 minutes). Once 
 
 <img src="https://gyazo.com/55b7bdcb77d889662223eeed0ff67e34.png" alt="demolessonends" width=600 />
 
+</a>
+
 ***   
 
-### Recruit Demo Lesson Results 
+<a name="result">
+
+### [STEP 3] Recruit Demo Lesson Results 
 
 Once demo lesson ends, results are judged by the Admin: 
 
@@ -69,9 +90,13 @@ _Results are only set by the Admin:_
 |_3. FAIL_|If the result is fail, recruit will have to sign out of the page|![fail](https://gyazo.com/f49fe3a56a0d88cc33225031ee67b442.png)|
 |_4. SCORING_|If the result is scoring, teacher will have to wait for admin to update the test result|![scoring](https://gyazo.com/23a2aa8589923d318f6500beb9a1c249.png)|
  
-*** 
+</a>
 
-### Learning Kit 2 
+***
+
+<a name="learning"> 
+
+### [STEP 4] Learning Kit 2 
 
 Recruit can read the learning kit guidelines or start the quiz 
 
@@ -97,9 +122,14 @@ Displays the details of a particular textbook (refer to example below)
 
 ![sample txtbook detail](https://gyazo.com/b3d59a01c7aadebbff7a8337529ba75a.png)
 
+
+</a>
+
 ***
 
-### Start Quiz
+<a name="quiz">
+
+### [STEP 5] Start Quiz
 
 Quizzes include the Grammar Entry (beginner, middle and advanced), Freetalking, Daily News, Intercultural Communication (Culture) and Travel English. 
 
@@ -118,3 +148,9 @@ After answering each quiz, the teacher will redirect here. This will display the
 Once all quizzes are taken and completed, this would be the expected view: 
 
 ![quiz 2](https://gyazo.com/a552db99fbe030800f9fd46e0d7c67f9.png) 
+
+</a>
+
+<br />
+
+[Back to TOP](#top)

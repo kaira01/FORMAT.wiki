@@ -46,7 +46,7 @@ A camera check test is performed by the Admin. Admin decides the result (_pass, 
 |:---:|:---:|
 |_check demo available time_| render **`/Recruit/SystemCheck/unavailable_system_chat`** view |
 |_system check fail_|redirect recruit to logout page|
-| _if sys_chk_status is equals to 3_| redirect recruit to the previous page: **`/recruit/system_check_camera`**| 
+| _if sys_chk_status is equals to '3'_| redirect recruit to the previous page: **`/recruit/system_check_camera`**| 
 
 <br />
 

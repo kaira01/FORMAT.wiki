@@ -1,15 +1,7 @@
-````
-AGENDA: 
-
-need screenshots and arranged conditions by monday
-go to /recruit_counselor after
-
-```
-
 
 ## Recruit Preregister 
 
-Route: `/recruit/preregister`
+**Controller Name:** `RecruitController/preregister` &nbsp; **Routes:** `/recruit/preregister`
 
 *** 
 

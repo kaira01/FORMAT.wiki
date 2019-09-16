@@ -1,16 +1,3 @@
-#guidelines for other pages related to teachers
-
-#review student page 
-
-***
-
-> refer new teacher 
-
-overview: refer to 'introducing tutor's incentive' to learn more. this one might have a connection with recruitment, so check the /recruit page. 
-
-- new recruit teachers will have to apply and undergo exam
-- referrer will receive an incentive based on the id #check admin 
-- system and demo check are also found here 
 
 *** 
 

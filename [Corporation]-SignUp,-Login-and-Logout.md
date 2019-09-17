@@ -1,4 +1,8 @@
+```
+this signup process is manually configured on the Admin Page; check how a corporate representative signs in using an account of his/ her own
 
+
+```
 *** 
 <a name="top">
 
@@ -18,7 +22,7 @@
 
 ## 1. Registration/ SignUp 
 
-Corporate representatives are registered through Admin. Their next settlement date would be the **`first day of next month`**. After successful registration, representative can login.  
+Corporate representatives can be registered by an Admin. Their next settlement date would be the **`first day of next month`**. After successful registration, representative can login.  
 
 **Controller Name:** `CorporateRegistrationController/register` &nbsp; **Routes:** `/admin/corporate-registration/register`
 

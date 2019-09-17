@@ -16,13 +16,13 @@ Corporate representative can change their password. For incorrect, empty and inv
 
 ![change password](https://gyazo.com/754c63295c972773dfd182d10bb70f88.png)
 
-|||
-|||
-|||
-|||
-|||
+***
 
-* lack characters 
-* mismatch fields 
-* empty fields 
-* incorrect current password 
+|Possible Scenarios|Expected Output|
+|:---:|:---:|
+|_lack characters_| "Enter a password between 8 and 16 characters." ("パスワードは8文字以上16文字以下で入力してください。") |
+|_mismatch fields_| "Passwords do not match." ("パスワードが一致しません。")|
+|_empty fields_|Error Message 1: "Please enter your password." ("パスワードを入力してください。") <br /> Error Message 2: "Password (for confirmation) is a required field. Please enter." ("パスワード（確認用）は必須項目です。入力してください。")|
+|_incorrect current password_| "The current password is different." ("現在のパスワードがちがいます。")|
+
+ 

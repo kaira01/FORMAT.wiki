@@ -39,29 +39,20 @@ Corporate representative creates an account for a corporate user. User won't hav
 
 *** 
 
-These modals will appear after representative create account: 
+Additional Guidelines > https://gyazo.com/c72a96743e227f52a8b4c063dbd7e5e0 
 
-![display modal 1](https://gyazo.com/0d9c6fd16c342519bcf53fd96063053f.png)
+Closing the modals will redirect the representative on Student Account Management. Registered account will reflect on the table: 
+
+* 3000 monthly bonus coins are awarded to Corporate Premium Users 
 
 
 
-After closing the modals, representative will redirect on Student Account Management. Registered account will reflect on the table
 
 _Example:_
 
 ![example](https://gyazo.com/3f36c12d749674cc2f6dfb08b6154878.png)
 
 ```
-
-_These modals appear after entering fields:_ 
-
-
-
-![display modal 2](https://gyazo.com/5bf63c837d24cc865b8c9c0b475efa1e.png) 
-
-
-
-> closing the 2nd display modal redirects the rep to the student account management 
 
 1. corporate premium users would automatically be awarded with 3k coins per month as monthly bonus while corporate standard users receive 0 coins from the date o  registration. > check memo on admin user manage 
 2. add a screenshot to prove your point
@@ -78,9 +69,20 @@ _These modals appear after entering fields:_
 
 *** 
 
+<a name="addcoin">
+
+## 2. Add Coin 
+
+add coin is exclusive for corporate standard users ONLY. 
+
+</a>
+
+
+***
+
 <a name="search">
 
-## 2. Search 
+## 3. Search 
 
 </a>
 
@@ -89,4 +91,4 @@ _These modals appear after entering fields:_
 <a name="stop">
 
 
-## 3. Stop and Resume Plans 
+## 4. Stop and Resume Plans 

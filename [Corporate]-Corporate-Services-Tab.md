@@ -1,5 +1,12 @@
 ## Corporate Services (Main Page)
 
+1. [Contact/ Quotation]() 
+1. [Free Trial Application]()
+
+<br />
+
+**TABS**
+
 1. [To the person in charge of considering introduction]()
 1. [Rate Plan]()
 1. [Purchase coins and teaching materials]()

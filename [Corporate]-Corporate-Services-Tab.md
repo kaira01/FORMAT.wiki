@@ -1,7 +1,13 @@
-## Corporate Main Page
+## Corporate Services (Main Page)
 
-This provides an overview of the corporate plan and how it works:
- 
+1. [To the person in charge of considering introduction]()
+1. [Rate Plan]()
+1. [Purchase coins and teaching materials]()
+1. [Recommended teaching materials]()
+1. [Other]()
+
+*** 
+
 **Controller Name:** `CorporateController` &nbsp; **Routes:** `/corporate`
 
 ![corporate](https://gyazo.com/553f42244d0404929e2e0fe520993d94.png)

@@ -1,4 +1,4 @@
-## Account Management  
+## Student Account Management  
 
 1. [Add Account](#account)
 1. [Search](#search)
@@ -6,15 +6,36 @@
 
 *** 
 
-screenshot > https://gyazo.com/f788c268114b1ab7f6e84e890166f0e1 
+Displays a list of all corporate users arranged in descending order based on Member's ID. 
 
-route > /corporation/account-management controller : CorporationController/account_management 
+**Controller Name:** `CorporationController/account_management` &nbsp; **Routes:** `/corporation/account-management`
+
+![Student account management](https://gyazo.com/a044974c5e00ab9b2e567da429725649.png)
+
 
 *** 
 
+<a name="account">
+
+### 1. Add Account 
+
+for corporate premium users > 3k coins will automatically be added while corporate standard users would only need the representative to add coin 
+
+add a screenshot to prove your point 
+
+</a>
+
+*** 
+
+<a name="search">
+
+### 2. Search 
+
+</a>
+
+*** 
+
+<a name="stop">
 
 
-
-1. Add Account 
-2. Search 
-3. Stop and Resume Plans 
+### 3. Stop and Resume Plans 

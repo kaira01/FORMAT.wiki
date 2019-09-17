@@ -1,8 +1,3 @@
-```
-this signup process is manually configured on the Admin Page; check how a corporate representative signs in using an account of his/ her own
-
-
-```
 *** 
 <a name="top">
 

@@ -4,7 +4,7 @@ Allow representative to purchase and check the availability of coins.
 
 **Overview:**
 1. Acceptable values are hundreds only (example: 100, 200, 300 etc.)
-2. Purchased coins can **ONLY** be shared to Corporate Standard Users. Corporate Premium users have fixed **`MONTHLY BONUS COINS`** amounting to  3000 or 3100 coins depending on the number of days in a month. _(100 coins each day)_
+2. Purchased coins can **ONLY** be distributed to Corporate Standard Users. Corporate Premium users have fixed **`MONTHLY BONUS COINS`** amounting to  3000 or 3100 coins depending on the number of days in a month. _(100 coins each day)_
 
 ***
 

@@ -1,4 +1,22 @@
+```
+1. stock quantity  ; order > stock quantity (what will happen?) //check textbook stock management on admin side 
+2. version (paperback and e-book)
+   > #should i separate books that are paperback and books that are e-book
+3. add screenshots esp on error messages 
+4. re-arrange 
+5. uniformity
+```
+<a name="top">
+
 ## Purchase of Teaching Materials 
+
+1. [Purchase of Teaching Materials Confirm](#confirm)
+    * [Corporation Store Delivery Details](#store)
+1. [Purchase of Teaching Materials Complete](#complete)
+
+</a>
+
+*** 
 
 Displays all teaching materials in which the representative is also allowed to purchase teaching materials. 
 
@@ -15,7 +33,71 @@ Displays all teaching materials in which the representative is also allowed to p
 
 *** 
 
-## Purchase of Teaching Materials Confirm 
+<a name="confirm">
 
-Controller Name: 
+### 1. Purchase of Teaching Materials Confirm 
 
+Order will not be settled unless the delivery address is SET. If there are no errors save the order and redirect representative to Purchase of Teaching Materials Complete page **`/corporation/purchase-complete`**
+
+* Delivery address is **UNSET** for first time orders
+* If there's previous shopping destination, delivery address is automatically SET but settings can still be change 
+
+|Possible Scenarios|Expected Output|
+|:---:|:---:|
+|_error in purchase_|redirect to **`/corporation/textbook-purchase?error=item_error_`** |
+|_missing parameters_|redirect to **`/corporation/textbook-purchase?error=missing_parameters`** |
+|_form was submitted and transaction was a failure_|redirect to **`/corporation/textbook-purchase?error=`** |
+
+***
+
+**Controller Name:** `CorporationController/textbook_confirm` &nbsp; **Routes:** `/corporation/textbook-confirm` 
+
+![purchase](https://gyazo.com/7b87d64df48bccf520b70a4937f8dea1.png)
+![purchase](https://gyazo.com/2e090834b8a3d6a3dffb235266c1c131.png)
+
+```
+***
+
+If order is save : save_order()
+
+|Possible Scenarios|Expected Output|
+|:---:|:---:|
+|_no session variables_|return error message: "missing_session_memcached_paramters"|
+|_no shopping cart and destination_|return error message: "missing_cart_information"|
+|_no new sales item was created_|return error message: "unable_to_create_new_sales"|
+
+if storing corporate receivable payment was unsuccessful > redirect to unable_to_save_receivable_payment 
+
+```
+
+*** 
+
+<a name="store">
+
+> **Corporation Store Delivery Details**
+
+Representative can update/ change the delivery address and other settings here. If there are no errors, redirect to **`/corporation/textbook_confirm?store_delivery_added=1`**.
+
+**Controller Name:** `CorporationController/store_delivery` &nbsp; **Routes:** `/corporation/store-delivery`
+
+![store delivery details](https://gyazo.com/2de56dbf46e63d1126e2ee0dd4b59f99.png)
+
+</a>
+
+*** 
+
+<a name="complete">
+
+### 2. Purchase of Teaching Materials Complete 
+
+Completing the delivery details store the information on Admin Textbook Sales. For Corporate Delivery, there would be no Order ID. 
+
+**Controller Name:** `CorporationController/purchase_complete` &nbsp; **Routes:** `/corporation/purchase-complete`
+
+![purchase complete](https://gyazo.com/53ac888d582bfd3ad38e53bf1b17145a.png)
+
+</a>
+
+<br />
+
+[Back to TOP](#top)

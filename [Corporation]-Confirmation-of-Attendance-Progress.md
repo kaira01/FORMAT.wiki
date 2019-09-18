@@ -13,11 +13,6 @@ Corporate representative can check the members lesson attendance. Details are ar
 
 ***
 
-```
-on total lesson time , is student cancellation during the lesson counted? 
-
-```
-
 **Controller Name:** `CorporationController/lesson_progress` &nbsp; **Routes:** `/corporation/lesson-progress`
 
 ![attendance progress](https://gyazo.com/d13350a2438d5d1bc71c9667fad2c059.png)
@@ -69,7 +64,7 @@ Displays the lesson history of a corporate member. Representatives can view the 
 
 **Controller Name:** `CorporateLessonHistoryController` &nbsp; **Routes:** `/corporation/lesson-history` 
 
-![view details](.png)
+![view details](https://gyazo.com/7e6b5e1ff6ec938f15c9dd68cfc96c93.png)
 
 </a>
 
@@ -79,11 +74,11 @@ Displays the lesson history of a corporate member. Representatives can view the 
 
 ### 4. Printing
 
-Opens a new tab which allow the representative to print a copy of all corporate members. 
+Opens a new tab which allow the representative to print a copy of the lesson history of all corporate members. 
 
 **Controller Name:** `CorporateLessonHistoryController/print_lesson_history` &nbsp; **Routes:** `/corporation/print-lesson-history`
 
-![printing](.png)
+![printing](https://gyazo.com/36f4a487aa9c5fbb17fcc31f397b09a4.png)
 
 </a>
 

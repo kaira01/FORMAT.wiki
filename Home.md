@@ -39,7 +39,5 @@ screenshot > https://gyazo.com/219a2a21c50bd30d4ebb4973fdcf1980
 
 
  ORDER: 
-1. purchase of textbook 
-2. student account management 
-3. corporate membershp types 
+1. corporate membershp types 
  

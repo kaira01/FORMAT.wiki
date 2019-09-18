@@ -17,7 +17,7 @@ Displays the billing detail of the representative. (_Note: Since Corporate Premi
 
 ### 1. Overview
 
-* Corporate plans are **POSTPAID**. This means that the billing date for the current month will be charge on the first day of the next month. 
+* Corporate plans are **POSTPAID**. This means that the billing details for the current month will be charge on the first day of the next month. 
 * Currently (September 2019), the tax value is 8% which sums to **`6426 YEN`** (monthly usage fee + tax). With the new tax increase (10%) on October 1, 2019 the total expected amount is raised to **`6450 YEN`** on the next charge date.  
 
 ```

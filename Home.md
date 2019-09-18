@@ -1,5 +1,7 @@
 corporate users > similar with the regular users but can be combined in the corporation documentation 
 
+#add a link for corporate users
+
 include the types of corporate plans for the documentation.
 
 CORPORATE PREMIUM  

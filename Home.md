@@ -2,6 +2,8 @@ corporate users > similar with the regular users but can be combined in the corp
 
 #add a link for corporate users
 
+#add error messages for users who are not allowed to purchase coins > /error_corporate_account
+
 include the types of corporate plans for the documentation.
 
 CORPORATE PREMIUM  

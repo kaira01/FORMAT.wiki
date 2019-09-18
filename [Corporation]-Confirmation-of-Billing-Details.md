@@ -11,7 +11,7 @@
 
 ***
 
-Displays the billing detail of the representative, including the corporate member usage fees, textbook purchase price and  coin purchase price. (_Note: Since Corporate Premium Plan is currently under a promotion, the price is the same with Corporate Standard Plan (5950 Yen)_)
+Displays the billing detail of the representative. (_Note: Since Corporate Premium Plan is currently under a promotion, the price is the same with Corporate Standard Plan (5950 Yen)_)
 
 <a name="overview">
 

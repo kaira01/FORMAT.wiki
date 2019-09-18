@@ -7,7 +7,7 @@
 
 *** 
 
-Displays a list of all registered corporate users, including their membership type:  
+Displays a list of all registered corporate users:  
 
 * Arranged in Descending Order based on Member's ID
 * Page Limit is 20  
@@ -31,38 +31,28 @@ There are two(2) ways to add corporate users:
 
 ### A. Add Student Account
 
-Corporate representative creates an account for a corporate user. User won't have to undergo the signup process and can login on student page using the registered mail address and password.
+Corporate representative creates an account for a corporate user. User can automatically login to the NativeCamp page without registering to the 7-day free trial. _(Note: Corporate Premium Users are automatically given with 3000 or 3100 monthly bonus coins after registration.)_
 
 **Controller Name:** `CorporationController/create_account` &nbsp; **Routes:** `/corporation/create-account`
 
-![add student acct](https://gyazo.com/67670ebb1b5afadc45f47da88a0d9b01.png)
+![add student acct](https://gyazo.com/67670ebb1b5afadc45f47da88a0d9b01.png) <br />
 
 *** 
 
-Additional Guidelines > https://gyazo.com/c72a96743e227f52a8b4c063dbd7e5e0 
+**Additional Guidelines:** 
 
-Closing the modals will redirect the representative on Student Account Management. Registered account will reflect on the table: 
+![additional guidelines](https://gyazo.com/c72a96743e227f52a8b4c063dbd7e5e0.png)
 
-* 3000 monthly bonus coins are awarded to Corporate Premium Users 
-
-
-
-
-_Example:_
-
-![example](https://gyazo.com/3f36c12d749674cc2f6dfb08b6154878.png)
-
-```
-
-1. corporate premium users would automatically be awarded with 3k coins per month as monthly bonus while corporate standard users receive 0 coins from the date o  registration. > check memo on admin user manage 
-2. add a screenshot to prove your point
-3. corporate representative is the sole payer for all corporate accounts. next charge date would be one month after the corp rep enrolls ; regardless of the registration date of the corporate users, next charge date remains the same for everyone   
-4. payment amt = number of accounts x plan monthly fee + booking option fee 
-
-
-***
+*** 
 
 ### B. Create Accounts in Bulk 
+
+Representatives can start a bulk registration. Multiple accounts can be created at a single time. 
+
+**Controller Name:** `CorporationController/import_account` &nbsp; **Routes:** `/corporation/import-account`
+
+![batch creation](https://gyazo.com/26abcbe9d09e4252638e04ee208932c2.png)
+![batch creation](https://gyazo.com/a2f991d6fbacf1a8070f436756699045.png)
 
 </a>
 

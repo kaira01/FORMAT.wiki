@@ -40,4 +40,9 @@ screenshot > https://gyazo.com/219a2a21c50bd30d4ebb4973fdcf1980
 
  ORDER: 
 1. corporate membershp types 
+2. add the school view pages 
+3. counselor 
+4. partner
+5. admin  
+
  

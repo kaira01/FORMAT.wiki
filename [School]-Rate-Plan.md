@@ -1,4 +1,4 @@
-## Rate Plan 
+## Rate Plan tab
 
 Explains the plan rate for each corporate membership type. 
 

@@ -1,6 +1,14 @@
 
 
 ```
+
+ON CORPORATION: 
+
+#some pages need update especially on wording
+#check this link for better presentation https://english.fdc-inc.com/school/faq . 
+#arrange plus the format
+
+
  ORDER: 
 2. add the school view pages 
 3. counselor 

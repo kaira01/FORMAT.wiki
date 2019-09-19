@@ -1,13 +1,3 @@
-corporate users > similar with the regular users but can be combined in the corporation documentation 
-
-#might have to include the /school view page on corporate. CorporateController
-
-#add a link for corporate users
-
-#add error messages for users who are not allowed to purchase coins > /error_corporate_account
-
-#include the types of corporate plans for the documentation.
-
 CORPORATE PREMIUM  
 
 - price
@@ -22,22 +12,6 @@ CORPORATE PREMIUM
 
 
 *** 
-
-CORPORATE STANDARD 
-
-- price 
-- membership type (students can be banned)
-- scope and limits 
-- coins
-- account suspension
-- privileges 
-
-for booked reservation, if the amount of coins is not enough, the system displays a modal for the user
-
-screenshot > https://gyazo.com/219a2a21c50bd30d4ebb4973fdcf1980 
-
-
-
  ORDER: 
 1. corporate membershp types 
 2. add the school view pages 

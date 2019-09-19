@@ -1,13 +1,3 @@
-```
-FOR NOW: 
-
-> on ADMIN, Corporate `History of purchasing materials` is inaccessible 
-> corporate users textbook history can be found on user manage `ORDER HISTORY` 
-> how will corporate rep divide/ rather share the books>? 
-> delivery information is stored in admin `TEXTBOOK ORDER HISTORY`
-> check admin for more details
-
-```
 
 <a name="top">
 
@@ -60,7 +50,7 @@ Order will not be settled unless the delivery address is SET. If there are no er
 
 ***
 
-Orders will be save once the purchase is complete. 
+Orders will be save once the purchase is complete. However, here are some error conditions which might occur
 
 |Possible Scenarios|Expected Output|
 |:---:|:---:|

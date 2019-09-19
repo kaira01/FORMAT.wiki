@@ -96,6 +96,14 @@ Completing the delivery details store the information on Admin Textbook Sales. F
 
 ![purchase complete](https://gyazo.com/53ac888d582bfd3ad38e53bf1b17145a.png)
 
+***
+
+_Confirmation of Billing Details:_
+
+After textbook purchase is completed, order details will reflect on Confirmation of Billing details page: _(Example)_
+
+![confirm billing details](https://gyazo.com/2f6a1689176315401a58472e0623742c.png)
+
 </a>
 
 <br />

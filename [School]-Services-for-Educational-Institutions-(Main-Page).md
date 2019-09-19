@@ -1,6 +1,13 @@
-## LINKS 
+## LINKS
 
-1. [Services for Educational Institutions]()
+1. [Contact Quotation]()
+1. [Free Trial Application]()
+1. [Testimonials]()
+
+<br />
+
+**TABS**
+ 
 1. [8 reasons to choose NativeCamp Educational Services]()
 1. [Rate Plan]()
 1. [Campaign CSR Activities]()
@@ -9,13 +16,13 @@
 
 *** 
 
-## Services for Educational Institutions
+## Services for Educational Institutions tab
 
 Presents an overview of what the educational institutions can expect about the NativeCamp services.  
 
 **Controller Name:** `CorporateController/school` &nbsp; **Routes:** `/school`
 
-![school](https://gyazo.com/dcee813c528da46bc23fd77f6b985006.png)
+![school](https://gyazo.com/dcee813c528da46bc23fd77f6b985006.jpg)
 ![school](https://gyazo.com/143ffd40682765e422d37b3742c9d1c6.png)
 ![school](https://gyazo.com/da48ec08369bae8c259b1279e85f965d.png)
 ![school](https://gyazo.com/42fc191e070fc368bf82dcfd047a377e.png)

@@ -1,11 +1,14 @@
 ```
-1. stock quantity  ; order > stock quantity (what will happen?) //check textbook stock management on admin side 
-2. version (paperback and e-book)
-   > #should i separate books that are paperback and books that are e-book
-3. add screenshots esp on error messages 
-4. re-arrange 
-5. uniformity
+FOR NOW: 
+
+> on ADMIN, Corporate `History of purchasing materials` is inaccessible 
+> corporate users textbook history can be found on user manage `ORDER HISTORY` 
+> how will corporate rep divide/ rather share the books>? 
+> delivery information is stored in admin `TEXTBOOK ORDER HISTORY`
+> check admin for more details
+
 ```
+
 <a name="top">
 
 ## Purchase of Teaching Materials 
@@ -18,7 +21,7 @@
 
 *** 
 
-Displays all teaching materials in which the representative is also allowed to purchase teaching materials. 
+Displays all teaching materials in which representative can choose the type of teaching materials to purchase. 
 
 **Controller Name:** `CorporationController/textbook_purchase` &nbsp; **Routes:** `/corporation/textbook-purchase`
 
@@ -55,21 +58,18 @@ Order will not be settled unless the delivery address is SET. If there are no er
 ![purchase](https://gyazo.com/7b87d64df48bccf520b70a4937f8dea1.png)
 ![purchase](https://gyazo.com/2e090834b8a3d6a3dffb235266c1c131.png)
 
-```
 ***
 
-If order is save : save_order()
+Orders will be save once the purchase is complete. 
 
 |Possible Scenarios|Expected Output|
 |:---:|:---:|
 |_no session variables_|return error message: "missing_session_memcached_paramters"|
 |_no shopping cart and destination_|return error message: "missing_cart_information"|
 |_no new sales item was created_|return error message: "unable_to_create_new_sales"|
+|_storing corporate receivable payment was unsuccessful_|redirect to **`unable_to_save_receivable_payment`** |
 
-if storing corporate receivable payment was unsuccessful > redirect to unable_to_save_receivable_payment 
-
-```
-
+  
 *** 
 
 <a name="store">

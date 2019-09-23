@@ -11,6 +11,8 @@
 
 ***
 
+**Overview:** Counselor pages consist of pages linked directly from the Admin side. However, the access level is limited only to the list of members, management and lesson history logs. 
+
 <a name="register">
 
 ## 1. Administrator Registration 
@@ -27,7 +29,8 @@ An administrator registration is required to login to counselor pages. Admin Typ
 
 ## 2. Counselor Login 
 
-If STATUS is **`Disabled`** or there is no information, return error message **"Login ID or password is incorrect"**
+* If ADMIN information is available, but status is inactive, return error message : "Your account is not yet activated"
+* If there is no information available, return error message: "Login ID or password is incorrect"
 
 **Controller Name:** `CounselorController/login` &nbsp; Routes: `/counselor/login`
 

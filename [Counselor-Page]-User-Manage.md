@@ -10,7 +10,7 @@
 
 *** 
 
-Render this View after counselor user successfully logs in the counselor page.  
+Render this View after counselor admin successfully logs in the counselor page.  
 
 **Controller Name:** `CounselorController` &nbsp; Routes: `/counselor`
 
@@ -41,9 +41,9 @@ This is the default view of members search form, but can be updated with user-in
 
 ### 2. User Manage-Member 
 
-Counselors can check and update the contents of the users. As long there is no admin modification, counselor user can update and delete fields except the static ones. 
+Counselors can check and update the contents of the users. As long there is no admin modification, counselor admin can update and delete fields except the static ones. 
 
-* Admin made changes before the counselor user, return **"The content has already been changed and saved by the member or other administrator. Please check the content and make the change again"** flash message. 
+* Admin made changes before the counselor admin, return **"The content has already been changed and saved by the member or other administrator. Please check the content and make the change again"** flash message. 
 * If there are no errors, return **"Updated successfully"** message 
 
 *** 
@@ -63,7 +63,7 @@ Counselors can check and update the contents of the users. As long there is no a
 
 ### 3. User Point Manage
 
-Counselor user can add coins to a specific user. Displays the user ID, nickname and members current coin amount if the user is existing, else display nothing. 
+Counselor admin can add coins to a specific user. Displays the user ID, nickname and members current coin amount if the user is existing, else display nothing. 
 
 * Return **"Success"** setflash message if the transaction is ok, else return **"Failed"** message. 
 

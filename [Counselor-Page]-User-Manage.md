@@ -10,7 +10,7 @@
 
 *** 
 
-Redirect to this View after successfully logging in counselor page: 
+Render this View after counselor user successfully logs in the counselor page.  
 
 **Controller Name:** `CounselorController` &nbsp; Routes: `/counselor`
 
@@ -22,7 +22,7 @@ Redirect to this View after successfully logging in counselor page:
 
 ### 1. List of Members 
 
-This is the default view of search form, but can be updated with user-inputted values that would return specific results. Form validation errors would display for incorrect and invalid entry. 
+This is the default view of members search form, but can be updated with user-inputted values that would return specific results. Form validation errors would display for incorrect and invalid entries. 
 
 * Page displays 20 rows per page 
 * Results are arranged in DESCENDING ORDER based on Date and Time of Registration <br />
@@ -41,10 +41,10 @@ This is the default view of search form, but can be updated with user-inputted v
 
 ### 2. User Manage-Member 
 
-Counselors can check and update the contents of the users. As long there is no admin modification, counselor user can update and delete pages except the static fields. 
+Counselors can check and update the contents of the users. As long there is no admin modification, counselor user can update and delete fields except the static ones. 
 
-* Return **"The content has already been changed and saved by the member or other administrator. Please check the content and make the change again"** flash message when admin made changes before the counselor user.  
-* If there are no errors, return **"Updated successfully"** message: 
+* Admin made changes before the counselor user, return **"The content has already been changed and saved by the member or other administrator. Please check the content and make the change again"** flash message. 
+* If there are no errors, return **"Updated successfully"** message 
 
 *** 
 
@@ -63,9 +63,9 @@ Counselors can check and update the contents of the users. As long there is no a
 
 ### 3. User Point Manage
 
-Counselor user can add coins to a specific user. Displays the user ID, nickname and available coin if the user is existing, else display nothing. 
+Counselor user can add coins to a specific user. Displays the user ID, nickname and members current coin amount if the user is existing, else display nothing. 
 
-* Return 'Success' setflash message if the transaction is ok, else return 'Failed' message. 
+* Return **"Success"** setflash message if the transaction is ok, else return **"Failed"** message. 
 
 **Controller Name:** `CounselorUserManageController/userPointManage` &nbsp; **Routes:** `user/counselor/user-manage/user-point-manage/*`
 

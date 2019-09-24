@@ -44,7 +44,7 @@ An administrator registration is required to login to counselor pages. Admin Typ
 
 ## 3. Counselor Logout
 
-Logging out of the page redirects counselor to the main login page **`/counselor/login`**
+Logging out of the page redirects counselor admin to the main login page **`/counselor/login`**
 
 **Controller Name:** `CounselorController/logout` &nbsp; **Routes:** `/counselor/logout`
 

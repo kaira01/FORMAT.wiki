@@ -55,7 +55,7 @@ Changes have been made and saved.
 
 New admin registration can be done in this page. 
 
-* Once data is successfully save, reflect activity on Management Activity log and redirect to `/admin-manage/register`
+* Once data is successfully save, record activity on Management Activity log and redirect to `/admin-manage/register`
 * Display validation errors if there are errors on the fields 
 
 *** 

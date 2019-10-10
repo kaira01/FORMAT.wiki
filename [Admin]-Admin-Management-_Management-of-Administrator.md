@@ -1,13 +1,10 @@
-*** 
-## LINKS 
+```
+//different admin types display different side menus ; this means that while some are enabled, others are disabled 
+//re-check conditions or better yet redo your documentation for better representation of the data
 
-1. [Admin Management/ Management of Administrator](#admin)
-1. [Admin Registration](#register)
+```
 
-*** 
-<a name="admin">
-
-## 1. Admin Management/ Management of Administrator
+## Admin Management/ Management of Administrator
 
 New Admin can be enrolled in **Admin Management/ Management of Administrator**. A list of admins can also be found. 
 

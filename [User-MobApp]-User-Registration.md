@@ -23,8 +23,7 @@ Student enrolls in NC using their devices. Should display validation error messa
 
 **Controller Name:** `MobappController` &nbsp; **Routes:** `/mobapp/index`
 
-<img src="https://gyazo.com/5222a8d916cefd6852278ef7a99e0402.jpg" alt="mobappregister" width=800 height=1100 />
-
+<img src="https://gyazo.com/5222a8d916cefd6852278ef7a99e0402.jpg" alt="mobappregister" height=900 />
 
 
 </a>

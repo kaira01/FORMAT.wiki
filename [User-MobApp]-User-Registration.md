@@ -5,7 +5,7 @@
 1. [MobApp Student Registration](#register)
 1. [MobApp Register User Info](#registerinfo)
    * [With Complimentary Code](#complimentary)
-   * [Without Complimentary Code](#withouot)
+   * [Without Complimentary Code](#without)
 
 
 *** 
@@ -23,38 +23,62 @@ Student enrolls in NC using their devices. Should display validation error messa
 
 **Controller Name:** `MobappController` &nbsp; **Routes:** `/mobapp/index`
 
-<img src="https://gyazo.com/5222a8d916cefd6852278ef7a99e0402.jpg" alt="mobappregister" height=700 />
+<img src="https://gyazo.com/5222a8d916cefd6852278ef7a99e0402.jpg" alt="mobappregister" width=450 height=700 />
 
 
 </a>
 
 ***
 
+<a name="registerinfo">
 
-### MobApp Register User Info 
+## 2. MobApp Register User Info 
 
-**With Complimentary Code**
+User proceeds to the second step once they have enrolled a valid email address. Complimentary codes are optional. 
 
-Complimentary codes are only available for apps only. PC Users cannot use and enter codes. Display error message if the complimentary codes used are : 
+<a name="complimentary">
+
+### WITH COMPLIMENTARY CODE
+
+Complimentary codes are only available for apps only. PC Users cannot use and enter codes. Display error messages if the complimentary codes used are : 
 
 * Expired 
 * Reached the maximum number of accounts 
+* Does not exist 
 
 *** 
 
-**Controller Name:** `` &nbsp; **Routes:** `/mobapp/register/user_info`
+**Controller Name:** `MobappController/user_info` &nbsp; **Routes:** `/mobapp/register/user_info`
 
-![enter user information mobapp]()
+<img src="https://gyazo.com/d765631325c79786d5a011110e064e79.jpg" alt="secondstep" width=450 height=700 />
+
+*** 
+
+**Coupon Code Credit**
+
+Complimentary code is entered right before the user inputs card number. Target platforms are only for the apps and not for PC. The created account will no longer be available if any of the following conditions are met (re-enrollment / credit card registration required)
+
+* When the usage period has passed
+* When the lesson maximum limit has been reached
+
+<img src="https://gyazo.com/1da45b0b2eb55a9c6f9adfcaec5c9e48.jpg" alt="couponcode" width=450 height=700 />
 
 ```
+if this is successful, redirect user to notice to user and then to registration questionnaire 
 
-//WITHOUT COMPLIMENTARY CODE 
+```
+*** 
 
-Complimentary codes are optional. If user did not enter codes, then redirect to normal page where details about 7-day free trial are found. //same pattern with PC . 
+### WITHOUT COMPLIMENTARY CODE
 
-by default, set membership type to Temporary. then change to Premium Plan free 
+Users who did not enter a complimentary code will redirect to 7-day free trial. Set membership type to Temporary as default and then change to Premium Plan (Free) 
 
-1. page that displays 7 day free trial notice
+
+<img src="https://gyazo.com/d6b8a172932d54b6b3c32b0246088586.jpg" alt="without" width=450 height=700 />
+
+<img src="https://gyazo.com/554f829428ed04d3cd50d3b51e9e1562.jpg" alt="credit card" width=450 height=700 />
+
+
 2. page that displays the credit card info details of the student 
 3. 7 day free trial 
 4. Questionnaire 
@@ -63,10 +87,6 @@ by default, set membership type to Temporary. then change to Premium Plan free
 
 ## Coupon Code Credit 
 
-Complimentary code is entered right before the user inputs card number. Target platforms are only for the apps and not for PC. The created account will no longer available if any of the following conditions are met (re-enrollment / credit card registration required)
-
-・ When the usage period has passed
-・ When the lesson maximum limit has been reached
 
 *** 
 

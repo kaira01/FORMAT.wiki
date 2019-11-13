@@ -14,13 +14,9 @@
 
 ## 1. Main Login Page 
 
-This is the main login page for NC Android users. Registered email address and password are required, else show validation error messages. There are conditions set for different membership types: 
-
-
-*** 
+This is the main login page for NC Android users. Registered email address and password are required, else show validation error messages. 
 
 <img src="https://gyazo.com/2fe30010ea245ee61884d0e7b54b2423.png" alt="mobapplogin" width=450 height=700 />
-
 
 </a>
 

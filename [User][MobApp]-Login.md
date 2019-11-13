@@ -16,6 +16,8 @@
 
 This is the main login page for NC Android users. Registered email address and password are required, else show validation error messages. 
 
+* Redirect user to Register page if the registration process is incomplete. 
+
 <img src="https://gyazo.com/2fe30010ea245ee61884d0e7b54b2423.png" alt="mobapplogin" width=450 height=700 />
 
 </a>

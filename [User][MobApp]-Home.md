@@ -100,7 +100,6 @@ Shows top three comments from different age brackets.
 
 When opening the app, user is redirected to this page where they are asked to choose a language first before redirecting to home. If the user is not logged in, disable the menus. 
 
-
 <img src="https://gyazo.com/35e4cc9eaa9b467d9ec48ca11f74794b.png" alt="changelang" width=450 height=700 />
 <img src="https://gyazo.com/8813743da0f84376d855864b076736ce.png" alt="top of the page" width=450 height=700 /> 
 

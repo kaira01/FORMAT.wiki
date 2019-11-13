@@ -1,9 +1,12 @@
+<a name="top">
+
 ## LINKS 
 
 1. [Main Login Page](#login)
 1. [Forgot Password](#pass)
 1. [Inquiry](#inquiry)
-1. [Logout](#logout)
+
+</a>
 
 *** 
 
@@ -13,33 +16,12 @@
 
 This is the main login page for NC Android users. Registered email address and password are required, else show validation error messages. There are conditions set for different membership types: 
 
-|||
-|||
-|||
-||| 
 
-
+*** 
 
 <img src="https://gyazo.com/2fe30010ea245ee61884d0e7b54b2423.png" alt="mobapplogin" width=450 height=700 />
 
 
-```
-
-//conditions for different membership types 
-1. Premium Plan (Paid, free, complimentary) 
-2. Family Plan (paid and free)
-3. Paid (Failed Settlement)
-4. Free & Free (Trial Again)
-5. Temporary
-6. Withdrawn 
-7. Corporate
-
-
-//special case scenarios 
-restriction of login for users that have different currencies and language while the page language is set to another value. Example: app language is in JPY and the user currency is in USD. 
-
-
-```
 </a>
 
 ***
@@ -52,7 +34,7 @@ Users can reset their account by entering a valid and registered email address. 
 
 **Routes:**  `/mobapp/forgot` 
 
-<img src="https://gyazo.com/e6c6038d0e2bb61a8459b7deec5cb8e0.png" alt="mobappforgot" width=450 height=700 />
+![forgot password](https://gyazo.com/f1c43e7b7a784e6ff354e03cd6e9694c.png)
 
 *** 
 
@@ -62,8 +44,7 @@ An email is sent to the registered email address which contains activation code.
 
 **Controller Name:** `MobappController/forgotsent` &nbsp; **Routes:** `/mobapp/forgot/sent` 
 
-<img src="https://gyazo.com/7f437d06b5c45961d1571c4287a5d2fc.png" alt="forgotsent" width=450 height=700 />
-
+![forgot sent](https://gyazo.com/ea4fe504bf2e3d633fabc84ba812d732.png)
 
 *** 
 
@@ -73,7 +54,8 @@ Opening the link redirects the user in this page. Redirect to complete page if t
 
 **Controller Name:** `MobappController/forgotactivate` &nbsp; **Routes:** `/mobapp/forgot/activate/:code` 
 
-![forgot activate]()
+![forgot activate](https://gyazo.com/089fe06939571c99eac053cfa910056c.png)
+
 
 *** 
 
@@ -83,7 +65,7 @@ The process is completed and the user can login on their accounts using the newl
 
 **Controller Name:** `MobappController/forgotacomplete` &nbsp; **Routes:** `/mobapp/forgot/complete`  
 
-![forgot complete]()
+![forgot complete](https://gyazo.com/c329044e4c4868840c5a985a9377b1ce.png)
 
 </a>
 
@@ -99,14 +81,6 @@ For inquiries and other related concerns, user can access this page by clicking 
 
 </a>
 
-***  
+<br />
 
-<a name="logout">
-
-## 4. Logout 
-
-User logouts of the application. Redirect to login page and reset the language setting. 
-
-//screenshot or gif here
-
-</a>
+[Back to TOP](#top)

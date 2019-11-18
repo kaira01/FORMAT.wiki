@@ -22,7 +22,8 @@ Displays the lesson messages of the teachers sent to the students who attended t
 Shows more detailed description of the lesson message when clicked. Should display the course/category, lesson contents, page, word and comment from the teacher. 
 
 ```
-* Translate feature will only translate comment from one language to another and vice versa 
+* Translate feature will only translate comment from one language to
+  another and vice versa 
 * Hide previous or next button if there are no previous or next message 
 ```
 ***
